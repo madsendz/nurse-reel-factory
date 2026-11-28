@@ -6,16 +6,16 @@ Judged reels: **225** · score = views, followers gained, shares/saves
 
 | Score | Type | Follows | Views | Shares | Topic | Clip | Posted |
 |---|---|---|---|---|---|---|---|
-| +3.10 | trial | - | 1250757 | 22044 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
+| +3.10 | trial | - | 1251686 | 22077 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
 | +2.57 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
 | +2.26 | trial | - | 830877 | 106 | [pr-women-secretly-attractive](https://www.instagram.com/reel/DeN6oh_CjOO/) | clip71 | 2026-10-08 |
-| +2.22 | regular | - | 451909 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
-| +1.97 | trial | - | 261819 | 121 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
-| +1.96 | trial | - | 320421 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
-| +1.80 | trial | - | 350124 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
-| +1.64 | regular | - | 510151 | 4833 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
-| +1.59 | regular | - | 567035 | 512 | [nw-notice-first](https://www.instagram.com/reel/DeuU9sEjfCr/) | clip24 | 2026-10-20 |
-| +1.59 | trial | - | 645463 | 473 | [pr-backdoor-refuse](https://www.instagram.com/reel/De2iK24j0EL/) | clip59 | 2026-10-23 |
+| +2.22 | regular | - | 451917 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
+| +1.97 | trial | - | 262090 | 121 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
+| +1.96 | trial | - | 320425 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
+| +1.80 | trial | - | 350126 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
+| +1.64 | regular | - | 510321 | 4835 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
+| +1.59 | regular | - | 567045 | 512 | [nw-notice-first](https://www.instagram.com/reel/DeuU9sEjfCr/) | clip24 | 2026-10-20 |
+| +1.59 | trial | - | 645561 | 473 | [pr-backdoor-refuse](https://www.instagram.com/reel/De2iK24j0EL/) | clip59 | 2026-10-23 |
 
 ## Hook styles
 
@@ -91,7 +91,7 @@ Judged reels: **225** · score = views, followers gained, shares/saves
 | clip66 | -0.02 | 3 |
 | clip52 | -0.02 | 3 |
 | clip45 | -0.03 | 2 |
-| clip55 | -0.03 | 4 |
+| clip55 | -0.04 | 4 |
 | clip18 | -0.05 | 3 |
 | clip47 | -0.06 | 4 |
 | clip77 | -0.07 | 2 |
@@ -107,7 +107,7 @@ Judged reels: **225** · score = views, followers gained, shares/saves
 | clip69c | -0.15 | 3 |
 | clip54 | -0.17 | 1 |
 | clip57 | -0.18 | 2 |
-| clip89 | -0.21 | 3 |
+| clip89 | -0.20 | 3 |
 | clip43 | -0.21 | 2 |
 | clip83 | -0.22 | 2 |
 | clip50 | -0.22 | 3 |

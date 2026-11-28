@@ -1,35 +1,5 @@
 [
   {
-    "id": "f4c28d51",
-    "slot_key": "2026-11-18 14:30",
-    "slot_iso": "2026-11-18T19:30:00+00:00",
-    "slot_label": "Wed Nov 18, 2:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-women-testosterone",
-    "category": "anatomy",
-    "clip_id": "clip72",
-    "cta": 2,
-    "mode": "exploit",
-    "seconds": 8.12,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-384091",
-      "title": "Lazy beach breaks",
-      "creator": "K4MMERER",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/384091/mp32/",
-      "source": "jamendo",
-      "duration_ms": 327000,
-      "page": "https://www.jamendo.com/track/384091",
-      "genre": "lounge"
-    },
-    "msg_id": 1219,
-    "file_id": "BAACAgEAAxkDAAIEw2r6brkUU5zcKaTdYQ0n4HmmyjvmAAKZCgACNirRR5AbeQAB_qXmvT0E",
-    "decided_at": "2026-11-18T13:14:06.933090+00:00",
-    "permalink": "https://www.instagram.com/reel/Df5SIVLDcFM/"
-  },
-  {
     "id": "1ead7a70",
     "slot_key": "2026-11-18 16:00",
     "slot_iso": "2026-11-18T21:00:00+00:00",
@@ -3692,7 +3662,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 7.31,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-1945492",
       "title": "Do not disturb",
@@ -3716,7 +3686,8 @@
       "link": "https://www.instagram.com/reels/audio/552360985884236/"
     },
     "preview": true,
-    "decided_at": "2026-11-28T15:39:21.799807+00:00"
+    "decided_at": "2026-11-28T15:39:21.799807+00:00",
+    "permalink": "https://www.instagram.com/reel/DgTBhlTj_g3/"
   },
   {
     "id": "c8b5e54f",
