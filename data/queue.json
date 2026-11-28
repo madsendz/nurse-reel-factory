@@ -1,35 +1,5 @@
 [
   {
-    "id": "1ead7a70",
-    "slot_key": "2026-11-18 16:00",
-    "slot_iso": "2026-11-18T21:00:00+00:00",
-    "slot_label": "Wed Nov 18, 4:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-belly-fat-t",
-    "category": "mens_health",
-    "clip_id": "clip67",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 8.2,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1916401",
-      "title": "RnB Chill Trap",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1916401/mp32/",
-      "source": "jamendo",
-      "duration_ms": 123000,
-      "page": "https://www.jamendo.com/track/1916401",
-      "genre": "hiphop"
-    },
-    "msg_id": 1220,
-    "file_id": "BAACAgEAAxkDAAIExGr6btVuTu7B9ND-qPTM6K8q1kehAAKaCgACNirRRwTD7CbEuYQHPQQ",
-    "decided_at": "2026-11-18T13:14:06.933090+00:00",
-    "permalink": "https://www.instagram.com/reel/Df5br1HCGKi/"
-  },
-  {
     "id": "aaebca66",
     "slot_key": "2026-11-18 17:30",
     "slot_iso": "2026-11-18T22:30:00+00:00",
@@ -3701,7 +3671,7 @@
     "cta": 1,
     "mode": "exploit",
     "seconds": 6.48,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-2304778",
       "title": "Middle of the Night",
@@ -3725,7 +3695,8 @@
       "link": "https://www.instagram.com/reels/audio/960749826827858/"
     },
     "preview": true,
-    "decided_at": "2026-11-28T15:39:21.799807+00:00"
+    "decided_at": "2026-11-28T15:39:21.799807+00:00",
+    "permalink": "https://www.instagram.com/reel/DgTLcvjgL14/"
   },
   {
     "id": "8a549159",

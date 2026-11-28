@@ -526,5 +526,13 @@
     "tries": 2,
     "ratio": 1.73,
     "reason": "1.7x a typical reel"
+  },
+  "nw-ick": {
+    "v": 2,
+    "status": "retired",
+    "since": "2026-11-28T21:01:22.921157+00:00",
+    "tries": 2,
+    "ratio": 0.57,
+    "reason": "2 tries, 0.6x a typical reel"
   }
 }
