@@ -1,35 +1,5 @@
 [
   {
-    "id": "f0c65eca",
-    "slot_key": "2026-11-19 14:30",
-    "slot_iso": "2026-11-19T19:30:00+00:00",
-    "slot_label": "Thu Nov 19, 2:30 PM",
-    "post_type": "trial",
-    "item_id": "pr-period-sex",
-    "category": "sex_ed",
-    "clip_id": "clip20",
-    "cta": 2,
-    "mode": "exploit",
-    "seconds": 9.77,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-2037721",
-      "title": "Downtempo Delights (Lofi Hip-hop)",
-      "creator": "Moonwalk",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/2037721/mp32/",
-      "source": "jamendo",
-      "duration_ms": 144000,
-      "page": "https://www.jamendo.com/track/2037721",
-      "genre": "hiphop"
-    },
-    "msg_id": 1251,
-    "file_id": "BAACAgEAAxkDAAIE42r74RbWZoc1HBdec0iHVkH6DZn0AAI1CAACF-fgR1o3qzgl-tB7PQQ",
-    "decided_at": "2026-11-19T13:11:27.904298+00:00",
-    "permalink": "https://www.instagram.com/reel/Df72l1imYi6/"
-  },
-  {
     "id": "50f0775f",
     "slot_key": "2026-11-19 16:00",
     "slot_iso": "2026-11-19T21:00:00+00:00",
@@ -3873,7 +3843,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 5.12,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-1490752",
       "title": "Free Post Malone | RnB Type Beat",
@@ -3897,7 +3867,8 @@
       "link": "https://www.instagram.com/reels/audio/29681812238070064/"
     },
     "preview": true,
-    "decided_at": "2026-11-29T18:41:07.650025+00:00"
+    "decided_at": "2026-11-29T18:41:07.650025+00:00",
+    "permalink": "https://www.instagram.com/reel/DgVmbEaFbjO/"
   },
   {
     "id": "74d126bd",
