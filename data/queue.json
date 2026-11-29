@@ -1,35 +1,5 @@
 [
   {
-    "id": "50f0775f",
-    "slot_key": "2026-11-19 16:00",
-    "slot_iso": "2026-11-19T21:00:00+00:00",
-    "slot_label": "Thu Nov 19, 4:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-death-during",
-    "category": "health_bait",
-    "clip_id": "clip80",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 10.43,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1331970",
-      "title": "Faith",
-      "creator": "Neon NiteClub",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1331970/mp32/",
-      "source": "jamendo",
-      "duration_ms": 248000,
-      "page": "https://www.jamendo.com/track/1331970",
-      "genre": "pop"
-    },
-    "msg_id": 1252,
-    "file_id": "BAACAgEAAxkDAAIE5Gr74TfLig9SsOFEqxuUZUR68VymAAI2CAACF-fgRzZy1qnCmHgMPQQ",
-    "decided_at": "2026-11-19T13:12:41.967263+00:00",
-    "permalink": "https://www.instagram.com/reel/Df8AgkkFNI8/"
-  },
-  {
     "id": "fd0f6850",
     "slot_key": "2026-11-19 17:30",
     "slot_iso": "2026-11-19T22:30:00+00:00",
