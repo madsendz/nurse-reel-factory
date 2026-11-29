@@ -534,5 +534,21 @@
     "tries": 2,
     "ratio": 0.57,
     "reason": "2 tries, 0.6x a typical reel"
+  },
+  "nw-t-shots-fertility": {
+    "v": 2,
+    "status": "winner",
+    "since": "2026-11-29T18:41:28.915203+00:00",
+    "tries": 2,
+    "ratio": 2.58,
+    "reason": "2.6x a typical reel"
+  },
+  "nw-laughing-bait": {
+    "v": 2,
+    "status": "retired",
+    "since": "2026-11-29T18:41:28.915203+00:00",
+    "tries": 2,
+    "ratio": 0.34,
+    "reason": "2 tries, 0.3x a typical reel"
   }
 }
