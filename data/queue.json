@@ -1,65 +1,5 @@
 [
   {
-    "id": "a0871251",
-    "slot_key": "2026-11-20 09:30",
-    "slot_iso": "2026-11-20T14:30:00+00:00",
-    "slot_label": "Fri Nov 20, 9:30 AM",
-    "post_type": "regular",
-    "item_id": "nw-fertile-window",
-    "category": "sex_ed",
-    "clip_id": "clip84",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 9.16,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-43679",
-      "title": "Ocean fantasy",
-      "creator": "St Adam",
-      "license": "by",
-      "license_version": "",
-      "url": "https://prod-1.storage.jamendo.com/download/track/43679/mp32/",
-      "source": "jamendo",
-      "duration_ms": 186000,
-      "page": "https://www.jamendo.com/track/43679",
-      "genre": "electronic"
-    },
-    "msg_id": 1257,
-    "file_id": "BAACAgEAAxkDAAIE6Wr74dQLPGqYsV7aeGRBX0__v9GFAAI8CAACF-fgR7nYdR2zNWAmPQQ",
-    "decided_at": "2026-11-20T00:44:55.953676+00:00",
-    "permalink": "https://www.instagram.com/reel/Df950EOgCsg/"
-  },
-  {
-    "id": "23dd8938",
-    "slot_key": "2026-11-20 11:00",
-    "slot_iso": "2026-11-20T16:00:00+00:00",
-    "slot_label": "Fri Nov 20, 11:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-alcohol-her",
-    "category": "sexual_wellness",
-    "clip_id": "clip74",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 4.64,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-2176699",
-      "title": "Relax Chill Lofi",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/2176699/mp32/",
-      "source": "jamendo",
-      "duration_ms": 106000,
-      "page": "https://www.jamendo.com/track/2176699",
-      "genre": "rnb"
-    },
-    "msg_id": 1258,
-    "file_id": "BAACAgEAAxkDAAIE6mr74eSfYf7x9ODunGbW7PBklEEfAAI9CAACF-fgR46Qu9ajXceFPQQ",
-    "decided_at": "2026-11-20T16:01:09.005763+00:00",
-    "permalink": "https://www.instagram.com/reel/Df-C-AAnMPC/"
-  },
-  {
     "id": "15fd052b",
     "slot_key": "2026-11-20 12:00",
     "slot_iso": "2026-11-20T17:00:00+00:00",
@@ -3855,7 +3795,7 @@
     "cta": 5,
     "mode": "explore",
     "seconds": 8.1,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-43679",
       "title": "Ocean fantasy",
@@ -3884,7 +3824,8 @@
     },
     "preview": true,
     "decided_at": "2026-11-30T14:22:46.944181+00:00",
-    "post_now": true
+    "post_now": true,
+    "permalink": "https://www.instagram.com/reel/DgXzNeLjf9N/"
   },
   {
     "id": "decb48c2",
