@@ -1,35 +1,5 @@
 [
   {
-    "id": "c9249819",
-    "slot_key": "2026-11-20 13:00",
-    "slot_iso": "2026-11-20T18:00:00+00:00",
-    "slot_label": "Fri Nov 20, 1:00 PM",
-    "post_type": "regular",
-    "item_id": "nw-bp-meds-ed",
-    "category": "mens_health",
-    "clip_id": "clip22",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 9.0,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1961617",
-      "title": "Memoirs",
-      "creator": "John Vanick",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1961617/mp32/",
-      "source": "jamendo",
-      "duration_ms": 341000,
-      "page": "https://www.jamendo.com/track/1961617",
-      "genre": "dance"
-    },
-    "msg_id": 1260,
-    "file_id": "BAACAgEAAxkDAAIE7Gr74irkJ3E-DQQQYLGg8u9IZyOjAAI_CAACF-fgRzXzL-cwHFMWPQQ",
-    "decided_at": "2026-11-20T16:01:09.005763+00:00",
-    "permalink": "https://www.instagram.com/reel/Df-QxcdCBS4/"
-  },
-  {
     "id": "979915c9",
     "slot_key": "2026-11-20 14:30",
     "slot_iso": "2026-11-20T19:30:00+00:00",
@@ -3884,7 +3854,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 10.17,
-    "status": "approved",
+    "status": "missed",
     "music": {
       "id": "jamendo-2160840",
       "title": "Ambient Inspirational Music",
@@ -3922,7 +3892,7 @@
     "cta": 1,
     "mode": "exploit",
     "seconds": 10.96,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-1206517",
       "title": "DJ Smallest - Chill",
@@ -3947,7 +3917,8 @@
     },
     "preview": true,
     "caption_custom": true,
-    "decided_at": "2026-11-30T14:22:46.944181+00:00"
+    "decided_at": "2026-11-30T14:22:46.944181+00:00",
+    "permalink": "https://www.instagram.com/reel/DgYA2rHEkYB/"
   },
   {
     "id": "17559677",

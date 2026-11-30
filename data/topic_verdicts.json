@@ -193,11 +193,11 @@
   },
   "pr-release-often": {
     "v": 2,
-    "status": "active",
-    "since": "2026-11-22T22:17:05.121631+00:00",
-    "tries": 3,
-    "ratio": 0.43,
-    "reason": "last 3 reposts under typical"
+    "status": "winner",
+    "since": "2026-11-30T18:02:00.988957+00:00",
+    "tries": 1,
+    "ratio": 2.29,
+    "reason": "2.3x a typical reel"
   },
   "nw-t-decline-age": {
     "v": 2,
