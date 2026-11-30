@@ -1,35 +1,5 @@
 [
   {
-    "id": "626ad897",
-    "slot_key": "2026-11-20 08:00",
-    "slot_iso": "2026-11-20T13:00:00+00:00",
-    "slot_label": "Fri Nov 20, 8:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-kissing",
-    "category": "sexual_wellness",
-    "clip_id": "clip58",
-    "cta": 3,
-    "mode": "exploit",
-    "seconds": 6.17,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1992651",
-      "title": "Emotional Dancing",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1992651/mp32/",
-      "source": "jamendo",
-      "duration_ms": 126000,
-      "page": "https://www.jamendo.com/track/1992651",
-      "genre": "electronic"
-    },
-    "msg_id": 1256,
-    "file_id": "BAACAgEAAxkDAAIE6Gr74b_kdaAJl7TTlMBwa95PAdfqAAI7CAACF-fgR93FWanHPmvDPQQ",
-    "decided_at": "2026-11-20T00:44:55.953676+00:00",
-    "permalink": "https://www.instagram.com/reel/Df9uj4Vkq3q/"
-  },
-  {
     "id": "a0871251",
     "slot_key": "2026-11-20 09:30",
     "slot_iso": "2026-11-20T14:30:00+00:00",
@@ -3885,7 +3855,7 @@
     "cta": 5,
     "mode": "explore",
     "seconds": 8.1,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-43679",
       "title": "Ocean fantasy",
@@ -3912,7 +3882,9 @@
       "artist": "Bianca Case",
       "link": "https://www.instagram.com/reels/audio/888510671021141/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-11-30T14:22:46.944181+00:00",
+    "post_now": true
   },
   {
     "id": "decb48c2",
@@ -3963,7 +3935,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 11.12,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1992651",
       "title": "Emotional Dancing",
@@ -3986,7 +3958,8 @@
       "artist": "Rema, Wizkid",
       "link": "https://www.instagram.com/reels/audio/1451645629792430/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-11-30T14:22:46.944181+00:00"
   },
   {
     "id": "8d5960c2",
@@ -4000,7 +3973,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 10.17,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-2160840",
       "title": "Ambient Inspirational Music",
@@ -4023,7 +3996,8 @@
       "artist": "Neon Dust",
       "link": "https://www.instagram.com/reels/audio/552360985884236/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-11-30T14:22:46.944181+00:00"
   },
   {
     "id": "a30627ec",
@@ -4037,7 +4011,7 @@
     "cta": 1,
     "mode": "exploit",
     "seconds": 10.96,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1206517",
       "title": "DJ Smallest - Chill",
@@ -4050,7 +4024,7 @@
       "page": "https://www.jamendo.com/track/1206517",
       "genre": "chillout"
     },
-    "caption": "women say the ideal amount of 4play is... ⏱️\n\nSurvey research puts the ideal at roughly 15–20 minutes for both men and women — the wish is the same, the reality usually isn't.\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment the one that surprised you 👇",
+    "caption": "does any man even care about this anymore??? 👇 \n\nwomen say the ideal amount of 4play is….\n15–20 minutes for both men and women — the wish is the same, the reality usually isn't.\n\nrelationship + wellness facts from your favorite nurse 🩺",
     "caption_for": "regular",
     "hashtags": [],
     "audio": {
@@ -4060,7 +4034,9 @@
       "artist": "Wham!",
       "link": "https://www.instagram.com/reels/audio/183403658964987/"
     },
-    "preview": true
+    "preview": true,
+    "caption_custom": true,
+    "decided_at": "2026-11-30T14:22:46.944181+00:00"
   },
   {
     "id": "17559677",
@@ -4189,7 +4165,7 @@
     "cta": 1,
     "mode": "exploit",
     "seconds": 12,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1862341",
       "title": "The Last Day Of Summer",
@@ -4202,7 +4178,7 @@
       "page": "https://www.jamendo.com/track/1862341",
       "genre": "dance"
     },
-    "caption": "the FREE trick for lasting longer ⏱️🔥\n\n✔️ step 1: when you feel close, STOP completely\n✔️ step 2: wait 30 seconds, then keep going\n✔️ step 3: repeat 2-3 times before you finish\n✔️ it's called \"stop-start\" and sex therapists actually teach it\n\nmen's health facts from a nurse 🩺\n\ncomment the one that surprised you 👇",
+    "caption": "have you tried this yet????!!! aka edging :)\n\n#healthtips",
     "caption_for": "regular",
     "hashtags": [],
     "audio": {
@@ -4212,7 +4188,9 @@
       "artist": "Playboi Carti",
       "link": "https://www.instagram.com/reels/audio/960749826827858/"
     },
-    "preview": true
+    "preview": true,
+    "caption_custom": true,
+    "decided_at": "2026-11-30T14:22:46.944181+00:00"
   },
   {
     "id": "bd6cdcc5",
