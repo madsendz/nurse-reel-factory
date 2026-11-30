@@ -1,35 +1,5 @@
 [
   {
-    "id": "15fd052b",
-    "slot_key": "2026-11-20 12:00",
-    "slot_iso": "2026-11-20T17:00:00+00:00",
-    "slot_label": "Fri Nov 20, 12:00 PM",
-    "post_type": "trial",
-    "item_id": "pr-birth-control-ranked",
-    "category": "sex_ed",
-    "clip_id": "clip25",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 10.5,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1161940",
-      "title": "In Tune (J. Glaze Remix)",
-      "creator": "Kellee Maize",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1161940/mp32/",
-      "source": "jamendo",
-      "duration_ms": 346000,
-      "page": "https://www.jamendo.com/track/1161940",
-      "genre": "electronic"
-    },
-    "msg_id": 1259,
-    "file_id": "BAACAgEAAxkDAAIE62r74gfolAWyPhLxruhWKn2U4ei9AAI-CAACF-fgR1IcM5auE59LPQQ",
-    "decided_at": "2026-11-20T16:01:09.005763+00:00",
-    "permalink": "https://www.instagram.com/reel/Df-KDzhjHLd/"
-  },
-  {
     "id": "c9249819",
     "slot_key": "2026-11-20 13:00",
     "slot_iso": "2026-11-20T18:00:00+00:00",
@@ -3876,7 +3846,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 11.12,
-    "status": "approved",
+    "status": "missed",
     "music": {
       "id": "jamendo-1992651",
       "title": "Emotional Dancing",
