@@ -4013,7 +4013,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 6.63,
-    "status": "pending",
+    "status": "skipped",
     "music": {
       "id": "4b7f2727-e717-4992-9065-201694e92aa9",
       "title": "12 Heckenbraunelle ( Deep House Mix )",
@@ -4040,7 +4040,11 @@
       "artist": "Bianca Case",
       "link": "https://www.instagram.com/reels/audio/888510671021141/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-01T02:27:09.772057+00:00",
+    "redo": "new_clip",
+    "needs_replacement": false,
+    "replaced_by": "3671b85d"
   },
   {
     "id": "655736bd",
@@ -4632,5 +4636,31 @@
       "link": "https://www.instagram.com/reels/audio/29092244063731898/"
     },
     "preview": true
+  },
+  {
+    "id": "3671b85d",
+    "slot_key": "2026-12-01 08:00",
+    "slot_iso": "2026-12-01T13:00:00+00:00",
+    "slot_label": "Tue Dec 01, 8:00 AM",
+    "post_type": "trial",
+    "item_id": "nw-lube-types",
+    "category": "sexual_wellness",
+    "clip_id": "clip40",
+    "cta": 0,
+    "mode": "exploit",
+    "seconds": 10.17,
+    "status": "pending",
+    "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\n3 kinds of lube and when to use each 💧\n\n✔️ 1. water-based: safe with condoms + toys, dries fastest\n✔️ 2. silicone: lasts longest, great for shower (not with silicone toys)\n✔️ 3. oil-based: NEVER with latex condoms (they break)\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
+    "caption_for": "trial",
+    "hashtags": [],
+    "audio": {
+      "audio_id": "29681812238070064",
+      "type": "music",
+      "title": "COUNT UP",
+      "artist": "Gunna",
+      "link": "https://www.instagram.com/reels/audio/29681812238070064/"
+    },
+    "preview": true,
+    "replaces": "97860ce7"
   }
 ]
