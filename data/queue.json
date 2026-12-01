@@ -1,35 +1,5 @@
 [
   {
-    "id": "721121aa",
-    "slot_key": "2026-11-20 21:30",
-    "slot_iso": "2026-11-21T02:30:00+00:00",
-    "slot_label": "Fri Nov 20, 9:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-kegels-women",
-    "category": "sexual_wellness",
-    "clip_id": "clip18",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 6.8,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-247156",
-      "title": "Silence Apart",
-      "creator": "ZigiZigi",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/247156/mp32/",
-      "source": "jamendo",
-      "duration_ms": 326000,
-      "page": "https://www.jamendo.com/track/247156",
-      "genre": "pop"
-    },
-    "msg_id": 1265,
-    "file_id": "BAACAgEAAxkDAAIE8Wr74rVuzANY8dZKl6VQanFZcr9cAAJFCAACF-fgR1fNKkmyk5iwPQQ",
-    "decided_at": "2026-11-20T16:01:09.005763+00:00",
-    "permalink": "https://www.instagram.com/reel/Df_LebHnDPD/"
-  },
-  {
     "id": "72ac14c0",
     "slot_key": "2026-11-21 08:00",
     "slot_iso": "2026-11-21T13:00:00+00:00",
@@ -4642,14 +4612,14 @@
     "slot_key": "2026-12-01 08:00",
     "slot_iso": "2026-12-01T13:00:00+00:00",
     "slot_label": "Tue Dec 01, 8:00 AM",
-    "post_type": "trial",
+    "post_type": "regular",
     "item_id": "nw-lube-types",
     "category": "sexual_wellness",
     "clip_id": "clip40",
     "cta": 0,
     "mode": "exploit",
     "seconds": 10.17,
-    "status": "pending",
+    "status": "approved",
     "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\n3 kinds of lube and when to use each 💧\n\n✔️ 1. water-based: safe with condoms + toys, dries fastest\n✔️ 2. silicone: lasts longest, great for shower (not with silicone toys)\n✔️ 3. oil-based: NEVER with latex condoms (they break)\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
     "caption_for": "trial",
     "hashtags": [],
@@ -4661,6 +4631,7 @@
       "link": "https://www.instagram.com/reels/audio/29681812238070064/"
     },
     "preview": true,
-    "replaces": "97860ce7"
+    "replaces": "97860ce7",
+    "decided_at": "2026-12-01T04:08:17.822737+00:00"
   }
 ]
