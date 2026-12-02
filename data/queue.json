@@ -1,92 +1,5 @@
 [
   {
-    "id": "ac9df07d",
-    "slot_key": "2026-11-22 09:30",
-    "slot_iso": "2026-11-22T14:30:00+00:00",
-    "slot_label": "Sun Nov 22, 9:30 AM",
-    "post_type": "regular",
-    "item_id": "nw-refractory",
-    "category": "sex_ed",
-    "clip_id": "clip85",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 7.93,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1403270",
-      "title": "Just laugh at it",
-      "creator": "Buzzy Boys",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1403270/mp32/",
-      "source": "jamendo",
-      "duration_ms": 242000,
-      "page": "https://www.jamendo.com/track/1403270",
-      "genre": "rnb"
-    },
-    "msg_id": 1294,
-    "file_id": "BAACAgEAAxkDAAIFDmr_xjxRyRcdT-3X5TtnPO07N8nzAAI6CAACMIAAAUTyRN4pZewXxj0E",
-    "decided_at": "2026-11-22T22:16:31.735757+00:00",
-    "post_now": true,
-    "permalink": "https://www.instagram.com/reel/DgD3xDZjqIl/"
-  },
-  {
-    "id": "84db3bd4",
-    "slot_key": "2026-11-22 11:00",
-    "slot_iso": "2026-11-22T16:00:00+00:00",
-    "slot_label": "Sun Nov 22, 11:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-shaving-sti",
-    "category": "sex_ed",
-    "clip_id": "clip77",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 5.12,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1547998",
-      "title": "podnebo prod. - spark | FREE BEAT | 2018 | FULL | 96bpm",
-      "creator": "podnebo prod.",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1547998/mp32/",
-      "source": "jamendo",
-      "duration_ms": 181000,
-      "page": "https://www.jamendo.com/track/1547998",
-      "genre": "trap"
-    },
-    "msg_id": 1295,
-    "file_id": "BAACAgEAAxkDAAIFD2r_xl16w9i_GBQsu-s-wkQbHGE7AAI7CAACMIAAAUSHjf8eM6UElj0E"
-  },
-  {
-    "id": "02900f61",
-    "slot_key": "2026-11-22 12:00",
-    "slot_iso": "2026-11-22T17:00:00+00:00",
-    "slot_label": "Sun Nov 22, 12:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-afterplay",
-    "category": "sexual_wellness",
-    "clip_id": "clip56",
-    "cta": 2,
-    "mode": "exploit",
-    "seconds": 12,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1992651",
-      "title": "Emotional Dancing",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1992651/mp32/",
-      "source": "jamendo",
-      "duration_ms": 126000,
-      "page": "https://www.jamendo.com/track/1992651",
-      "genre": "hiphop"
-    },
-    "msg_id": 1296,
-    "file_id": "BAACAgEAAxkDAAIFEGr_xpCwClxkoMNxK5l6TPztEPZRAAI8CAACMIAAAUTPulXuJQlMaz0E"
-  },
-  {
     "id": "84c994bd",
     "slot_key": "2026-11-22 13:00",
     "slot_iso": "2026-11-22T18:00:00+00:00",
@@ -4018,7 +3931,7 @@
     "cta": 2,
     "mode": "exploit",
     "seconds": 6.03,
-    "status": "pending",
+    "status": "posted",
     "music": {
       "id": "780f1d52-2ec4-41b1-990c-ab0a45ea83c6",
       "title": "07 Fitis ( Deep House Mix )",
@@ -4041,7 +3954,10 @@
       "artist": "Latto",
       "link": "https://www.instagram.com/reels/audio/1822529622118930/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-02T17:11:13.296184+00:00",
+    "post_now": true,
+    "permalink": "https://www.instagram.com/reel/DgdEluDD47v/"
   },
   {
     "id": "9a4242aa",
@@ -4055,7 +3971,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 10.6,
-    "status": "pending",
+    "status": "approved",
     "caption": "most men who think they're small... aren't 👀\n\na lot of men who believe they're unusually small are actually within a typical size range, and online comparisons can seriously skew what normal looks like.\n\nmen's health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
     "caption_for": "regular",
     "hashtags": [],
@@ -4066,7 +3982,8 @@
       "artist": "Dua Lipa, Grand Theft Auto VI",
       "link": "https://www.instagram.com/reels/audio/1105832515616055/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-02T17:11:13.296184+00:00"
   },
   {
     "id": "6e10aa85",
@@ -4080,7 +3997,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 12,
-    "status": "pending",
+    "status": "approved",
     "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\nhere's why she says NO to trying that 😱🚪\n\nComfort, timing, patience and lots of lube. That's the whole secret.\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
     "caption_for": "trial",
     "hashtags": [],
@@ -4091,7 +4008,8 @@
       "artist": "Lana Del Rey",
       "link": "https://www.instagram.com/reels/audio/1924822242216699/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-02T17:11:13.296184+00:00"
   },
   {
     "id": "bda0f759",
@@ -4105,7 +4023,7 @@
     "cta": 4,
     "mode": "exploit",
     "seconds": 6.17,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "7aca8ab4-2920-4a48-b935-3ee9a961f485",
       "title": "17 Rauchschwalbe ( Deep House Mix )",
@@ -4128,7 +4046,8 @@
       "artist": "YFN Lucci, Belly Gang Kushington, Breskii",
       "link": "https://www.instagram.com/reels/audio/1892027292014627/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-02T17:11:13.296184+00:00"
   },
   {
     "id": "f39943e4",
@@ -4142,7 +4061,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 6.13,
-    "status": "pending",
+    "status": "approved",
     "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\nhealth benefits of doing it OUTSIDE 😳☀️\n\nwalking. outside. in the sun. that's it 😁 follow if you thought this was something else\n\neveryday health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new\n\n#healthfacts #nurselexi #nursetok",
     "caption_for": "trial",
     "hashtags": [
@@ -4157,7 +4076,8 @@
       "artist": "Rema, Wizkid",
       "link": "https://www.instagram.com/reels/audio/1451645629792430/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-02T17:11:13.296184+00:00"
   },
   {
     "id": "24b4ec90",
@@ -4171,7 +4091,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 6.9,
-    "status": "pending",
+    "status": "approved",
     "caption": "the average man thinks needing lube = not into it 👀\n\nNatural lubrication varies with hormones, medications and stress — it's not a measure of desire. Lube is a tool, not a verdict.\n\nthe health class you never got, from a nurse 🩺\n\nfollow for more nurse-approved facts 🩺",
     "caption_for": "regular",
     "hashtags": [],
@@ -4182,7 +4102,8 @@
       "artist": "Bianca Case",
       "link": "https://www.instagram.com/reels/audio/888510671021141/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-02T17:11:13.296184+00:00"
   },
   {
     "id": "103d92b7",
