@@ -598,5 +598,13 @@
     "tries": 2,
     "ratio": 0,
     "reason": "flagged by Instagram 2 times — reword it"
+  },
+  "nw-erections-vary": {
+    "v": 2,
+    "status": "retired",
+    "since": "2026-12-02T02:31:44.098089+00:00",
+    "tries": 2,
+    "ratio": 0.58,
+    "reason": "2 tries, 0.6x a typical reel"
   }
 }
