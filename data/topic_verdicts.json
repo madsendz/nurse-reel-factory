@@ -606,5 +606,13 @@
     "tries": 2,
     "ratio": 0.58,
     "reason": "2 tries, 0.6x a typical reel"
+  },
+  "nw-shaving-sti": {
+    "v": 2,
+    "status": "winner",
+    "since": "2026-12-02T22:31:37.624046+00:00",
+    "tries": 1,
+    "ratio": 2.85,
+    "reason": "2.9x a typical reel"
   }
 }

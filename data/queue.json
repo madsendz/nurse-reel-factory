@@ -1,92 +1,5 @@
 [
   {
-    "id": "25651970",
-    "slot_key": "2026-11-22 14:30",
-    "slot_iso": "2026-11-22T19:30:00+00:00",
-    "slot_label": "Sun Nov 22, 2:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-chlamydia-silent",
-    "category": "sex_ed",
-    "clip_id": "clip11",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 9.2,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-43679",
-      "title": "Ocean fantasy",
-      "creator": "St Adam",
-      "license": "by",
-      "license_version": "",
-      "url": "https://prod-1.storage.jamendo.com/download/track/43679/mp32/",
-      "source": "jamendo",
-      "duration_ms": 186000,
-      "page": "https://www.jamendo.com/track/43679",
-      "genre": "chillout"
-    },
-    "msg_id": 1298,
-    "file_id": "BAACAgEAAxkDAAIFEmr_xwFrQ0tj1_HXJ4hrt3sctPOcAAI-CAACMIAAAUQ9UYH6Y02cbD0E"
-  },
-  {
-    "id": "8d3a618d",
-    "slot_key": "2026-11-22 16:00",
-    "slot_iso": "2026-11-22T21:00:00+00:00",
-    "slot_label": "Sun Nov 22, 4:00 PM",
-    "post_type": "trial",
-    "item_id": "pr-harden-foods",
-    "category": "mens_health",
-    "clip_id": "clip30",
-    "cta": 2,
-    "mode": "exploit",
-    "seconds": 7.59,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-384091",
-      "title": "Lazy beach breaks",
-      "creator": "K4MMERER",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/384091/mp32/",
-      "source": "jamendo",
-      "duration_ms": 327000,
-      "page": "https://www.jamendo.com/track/384091",
-      "genre": "lounge"
-    },
-    "msg_id": 1299,
-    "file_id": "BAACAgEAAxkDAAIFE2r_x1HHUF8q5yyLGvdPBAksLvnzAAI_CAACMIAAAUQkQtxKgrmuAz0E",
-    "decided_at": "2026-11-23T00:07:30.475356+00:00",
-    "post_now": true,
-    "permalink": "https://www.instagram.com/reel/DgEEF1lAbyp/"
-  },
-  {
-    "id": "f256caaa",
-    "slot_key": "2026-11-22 17:30",
-    "slot_iso": "2026-11-22T22:30:00+00:00",
-    "slot_label": "Sun Nov 22, 5:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-t-morning",
-    "category": "mens_health",
-    "clip_id": "clip70",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 12,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1945492",
-      "title": "Do not disturb",
-      "creator": "zero-project",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1945492/mp32/",
-      "source": "jamendo",
-      "duration_ms": 280000,
-      "page": "https://www.jamendo.com/track/1945492",
-      "genre": "chillout"
-    },
-    "msg_id": 1311,
-    "file_id": "BAACAgEAAxkDAAIFH2sBFv-P1NtA546OsKwudoWYC5oDAALuCAACMIAIRBROs0aSUGxnPQQ"
-  },
-  {
     "id": "17ba1f94",
     "slot_key": "2026-11-22 19:30",
     "slot_iso": "2026-11-23T00:30:00+00:00",
@@ -3995,7 +3908,7 @@
     "cta": 4,
     "mode": "exploit",
     "seconds": 6.17,
-    "status": "approved",
+    "status": "missed",
     "music": {
       "id": "7aca8ab4-2920-4a48-b935-3ee9a961f485",
       "title": "17 Rauchschwalbe ( Deep House Mix )",
@@ -4033,7 +3946,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 6.13,
-    "status": "approved",
+    "status": "posted",
     "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\nhealth benefits of doing it OUTSIDE 😳☀️\n\nwalking. outside. in the sun. that's it 😁 follow if you thought this was something else\n\neveryday health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new\n\n#healthfacts #nurselexi #nursetok",
     "caption_for": "trial",
     "hashtags": [
@@ -4049,7 +3962,8 @@
       "link": "https://www.instagram.com/reels/audio/1451645629792430/"
     },
     "preview": true,
-    "decided_at": "2026-12-02T17:11:13.296184+00:00"
+    "decided_at": "2026-12-02T17:11:13.296184+00:00",
+    "permalink": "https://www.instagram.com/reel/DgdpB6MkpfT/"
   },
   {
     "id": "24b4ec90",
