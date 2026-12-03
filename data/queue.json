@@ -1,34 +1,5 @@
 [
   {
-    "id": "91d735f0",
-    "slot_key": "2026-11-23 12:00",
-    "slot_iso": "2026-11-23T17:00:00+00:00",
-    "slot_label": "Mon Nov 23, 12:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-laughing-bait",
-    "category": "health_bait",
-    "clip_id": "clip65",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 8.1,
-    "status": "missed",
-    "music": {
-      "id": "jamendo-1320534",
-      "title": "Neith",
-      "creator": "CyberSDF",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1320534/mp32/",
-      "source": "jamendo",
-      "duration_ms": 269000,
-      "page": "https://www.jamendo.com/track/1320534",
-      "genre": "trap"
-    },
-    "msg_id": 1349,
-    "file_id": "BAACAgEAAxkDAAIFRWsDlsKXYBDd-XyerfuqEcd6h1BHAAIjCgACKY8YREiRBsHeQ_x4PQQ",
-    "decided_at": "2026-11-23T11:08:38.063994+00:00"
-  },
-  {
     "id": "c5a95a95",
     "slot_key": "2026-11-23 13:00",
     "slot_iso": "2026-11-23T18:00:00+00:00",
@@ -3856,7 +3827,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 6.86,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "418725fe-0f09-4645-9767-fa2399da5840",
       "title": "09 Girlitz ( Deep House Mix )",
@@ -3879,7 +3850,8 @@
       "artist": "YFN Lucci",
       "link": "https://www.instagram.com/reels/audio/29092244063731898/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-03T17:30:51.957751+00:00"
   },
   {
     "id": "3671b85d",
@@ -3921,7 +3893,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 5.6,
-    "status": "pending",
+    "status": "posted",
     "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\nthe average age people lose it is... 👀\n\n✔️ about 17 in the US\n✔️ and it's been getting LATER, not earlier\n✔️ a lot of people wait until their 20s\n\nthe health class you never got, from a nurse 🩺\n\ncomment 🩺 if you learned something new\n\n#sexed #sexualhealth #nursetok",
     "caption_for": "trial",
     "hashtags": [
@@ -3936,7 +3908,10 @@
       "artist": "Mashify",
       "link": "https://www.instagram.com/reels/audio/1594706651702721/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-03T17:24:50.183783+00:00",
+    "post_now": true,
+    "permalink": "https://www.instagram.com/reel/DgfrCOpjzDe/"
   },
   {
     "id": "0068790d",
@@ -3950,7 +3925,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 11.12,
-    "status": "pending",
+    "status": "approved",
     "caption": "how long most couples wait after having a baby 👶\n\n✔️ doctors say about 6 weeks\n✔️ most couples wait longer (and that's fine)\n✔️ exhaustion, healing and low estrogen all play a part\n\nthe health class you never got, from a nurse 🩺\n\nfollow if you'd rather hear it from a nurse 🩺",
     "caption_for": "regular",
     "hashtags": [],
@@ -3961,7 +3936,8 @@
       "artist": "Drake",
       "link": "https://www.instagram.com/reels/audio/1507163888001441/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-03T17:30:51.957751+00:00"
   },
   {
     "id": "ad9ccf64",
@@ -4037,7 +4013,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 6.8,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "09a011f4-d517-4c74-8355-66dd41278651",
       "title": "10 Goldammer ( Deep House Mix )",
@@ -4064,7 +4040,8 @@
       "artist": "Linkin Park",
       "link": "https://www.instagram.com/reels/audio/952888523126223/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-03T17:30:51.957751+00:00"
   },
   {
     "id": "bd5b2aad",
@@ -4103,7 +4080,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 9.03,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "2e0cf897-fd81-46b6-9228-44bed9e0efb3",
       "title": "15 Mauersegler ( Deep House Mix )",
@@ -4126,7 +4103,8 @@
       "artist": "Fleet Foxes",
       "link": "https://www.instagram.com/reels/audio/28873916588887821/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-03T17:30:51.957751+00:00"
   },
   {
     "id": "ece652ec",
@@ -4140,7 +4118,7 @@
     "cta": 1,
     "mode": "exploit",
     "seconds": 9.6,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "d995e1bb-5918-4687-8df7-df1431a3c97b",
       "title": "13 Kleiber ( Deep House Mix )",
@@ -4163,7 +4141,8 @@
       "artist": "YFN Lucci",
       "link": "https://www.instagram.com/reels/audio/29092244063731898/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-03T17:30:51.957751+00:00"
   },
   {
     "id": "d3273cbc",
