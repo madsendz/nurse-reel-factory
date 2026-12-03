@@ -1,35 +1,5 @@
 [
   {
-    "id": "62c89ab5",
-    "slot_key": "2026-11-23 17:30",
-    "slot_iso": "2026-11-23T22:30:00+00:00",
-    "slot_label": "Mon Nov 23, 5:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-blue-balls",
-    "category": "mens_health",
-    "clip_id": "clip69c",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 9.97,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-2290117",
-      "title": "Soul Hop Music",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/2290117/mp32/",
-      "source": "jamendo",
-      "duration_ms": 120000,
-      "page": "https://www.jamendo.com/track/2290117",
-      "genre": "hiphop"
-    },
-    "msg_id": 1353,
-    "file_id": "BAACAgEAAxkDAAIFSWsDl0T5xUxJG7HRxQUDwJIFi07OAAInCgACKY8YRO103GRefJE-PQQ",
-    "decided_at": "2026-11-23T21:18:00.159355+00:00",
-    "permalink": "https://www.instagram.com/reel/DgGdxX3CPJJ/"
-  },
-  {
     "id": "7deea8d3",
     "slot_key": "2026-11-23 19:30",
     "slot_iso": "2026-11-24T00:30:00+00:00",
@@ -3922,7 +3892,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 9.03,
-    "status": "approved",
+    "status": "missed",
     "music": {
       "id": "2e0cf897-fd81-46b6-9228-44bed9e0efb3",
       "title": "15 Mauersegler ( Deep House Mix )",
@@ -3960,7 +3930,7 @@
     "cta": 1,
     "mode": "exploit",
     "seconds": 9.6,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "d995e1bb-5918-4687-8df7-df1431a3c97b",
       "title": "13 Kleiber ( Deep House Mix )",
@@ -3984,7 +3954,8 @@
       "link": "https://www.instagram.com/reels/audio/29092244063731898/"
     },
     "preview": true,
-    "decided_at": "2026-12-03T17:30:51.957751+00:00"
+    "decided_at": "2026-12-03T17:30:51.957751+00:00",
+    "permalink": "https://www.instagram.com/reel/DggOA9gDvjg/"
   },
   {
     "id": "d3273cbc",
