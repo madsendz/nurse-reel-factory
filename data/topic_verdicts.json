@@ -622,5 +622,13 @@
     "tries": 2,
     "ratio": 1.58,
     "reason": "1.6x a typical reel"
+  },
+  "nw-women-time": {
+    "v": 2,
+    "status": "winner",
+    "since": "2026-12-04T17:11:23.210517+00:00",
+    "tries": 1,
+    "ratio": 2.66,
+    "reason": "2.7x a typical reel"
   }
 }

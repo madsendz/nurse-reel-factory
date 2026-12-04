@@ -1,67 +1,5 @@
 [
   {
-    "id": "d7009678",
-    "slot_key": "2026-11-24 11:00",
-    "slot_iso": "2026-11-24T16:00:00+00:00",
-    "slot_label": "Tue Nov 24, 11:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-partner-count",
-    "category": "sex_ed",
-    "clip_id": "clip07",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 10.4,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1129271",
-      "title": "Energy",
-      "creator": "Pokki DJ",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1129271/mp32/",
-      "source": "jamendo",
-      "duration_ms": 230000,
-      "page": "https://www.jamendo.com/track/1129271",
-      "genre": "dance"
-    },
-    "msg_id": 1358,
-    "file_id": "BAACAgEAAxkDAAIFTmsDl7LrcvWhAAFXK-gabmH9wdFcZwACLAoAAimPGERWkscjF_nCLz0E",
-    "decided_at": "2026-11-24T16:42:03.698575+00:00",
-    "post_now": true,
-    "permalink": "https://www.instagram.com/reel/DgIbMqfmsMx/"
-  },
-  {
-    "id": "56674cc5",
-    "slot_key": "2026-11-24 12:00",
-    "slot_iso": "2026-11-24T17:00:00+00:00",
-    "slot_label": "Tue Nov 24, 12:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-online-not-normal",
-    "category": "sex_ed",
-    "clip_id": "clip57",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 4.73,
-    "status": "skipped",
-    "music": {
-      "id": "jamendo-2026412",
-      "title": "In For Future Bass",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/2026412/mp32/",
-      "source": "jamendo",
-      "duration_ms": 105000,
-      "page": "https://www.jamendo.com/track/2026412",
-      "genre": "rnb"
-    },
-    "msg_id": 1359,
-    "file_id": "BAACAgEAAxkDAAIFT2sDl7_lraSXgRpA4hhieCdM3FXMAAItCgACKY8YRNw07D9E8ozHPQQ",
-    "decided_at": "2026-11-24T16:42:03.698575+00:00",
-    "redo": "new_topic",
-    "needs_replacement": false
-  },
-  {
     "id": "e55941de",
     "slot_key": "2026-11-24 13:00",
     "slot_iso": "2026-11-24T18:00:00+00:00",
@@ -4023,7 +3961,7 @@
     "cta": 4,
     "mode": "exploit",
     "seconds": 4.33,
-    "status": "approved",
+    "status": "posted",
     "caption": "follow me if nobody taught you this in school 📚\n\nthe average man thinks THIS can hurt the baby 👀\n\nIn a healthy pregnancy, intimacy is safe — the baby is protected by the uterus, amniotic fluid and a closed cervix. Complications are the exception; ask the OB.\n\nthe health class you never got, from a nurse 🩺\n\ncomment the one that surprised you 👇\n\n#sexed #sexualhealth #nurselexi",
     "caption_for": "trial",
     "hashtags": [
@@ -4039,7 +3977,8 @@
       "link": "https://www.instagram.com/reels/audio/786348501796071/"
     },
     "preview": true,
-    "decided_at": "2026-12-04T14:17:18.053859+00:00"
+    "decided_at": "2026-12-04T14:17:18.053859+00:00",
+    "permalink": "https://www.instagram.com/reel/DgiODZQkjmg/"
   },
   {
     "id": "b5ac3615",
