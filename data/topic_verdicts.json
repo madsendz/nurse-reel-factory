@@ -614,5 +614,13 @@
     "tries": 1,
     "ratio": 2.85,
     "reason": "2.9x a typical reel"
+  },
+  "nw-stop-start-hack": {
+    "v": 2,
+    "status": "winner",
+    "since": "2026-12-04T14:11:13.351983+00:00",
+    "tries": 2,
+    "ratio": 1.58,
+    "reason": "1.6x a typical reel"
   }
 }
