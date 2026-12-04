@@ -1,37 +1,5 @@
 [
   {
-    "id": "582b0953",
-    "slot_key": "2026-11-24 16:00",
-    "slot_iso": "2026-11-24T21:00:00+00:00",
-    "slot_label": "Tue Nov 24, 4:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-throat-sti",
-    "category": "sex_ed",
-    "clip_id": "clip69b",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 10.0,
-    "status": "skipped",
-    "music": {
-      "id": "jamendo-1992651",
-      "title": "Emotional Dancing",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1992651/mp32/",
-      "source": "jamendo",
-      "duration_ms": 126000,
-      "page": "https://www.jamendo.com/track/1992651",
-      "genre": "hiphop"
-    },
-    "msg_id": 1362,
-    "file_id": "BAACAgEAAxkDAAIFUmsDmAIJDfk1WboV-fkrOsPUrvBbAAIwCgACKY8YRPJtzfjDese3PQQ",
-    "decided_at": "2026-11-24T16:42:03.698575+00:00",
-    "redo": "text_edit",
-    "needs_replacement": false,
-    "replaced_by": "39d753a6"
-  },
-  {
     "id": "944f3715",
     "slot_key": "2026-11-24 17:30",
     "slot_iso": "2026-11-24T22:30:00+00:00",
@@ -1368,37 +1336,6 @@
       "artist": "Gunna",
       "link": "https://www.instagram.com/reels/audio/29681812238070064/"
     }
-  },
-  {
-    "id": "39d753a6",
-    "slot_key": "2026-11-24 16:00",
-    "slot_iso": "2026-11-24T21:00:00+00:00",
-    "slot_label": "Tue Nov 24, 4:00 PM",
-    "post_type": "regular",
-    "item_id": "nw-throat-sti",
-    "category": "sex_ed",
-    "clip_id": "clip69b",
-    "cta": 0,
-    "mode": "edited",
-    "seconds": 10.0,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1992651",
-      "title": "Emotional Dancing",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1992651/mp32/",
-      "source": "jamendo",
-      "duration_ms": 126000,
-      "page": "https://www.jamendo.com/track/1992651",
-      "genre": "hiphop"
-    },
-    "msg_id": 1416,
-    "file_id": "BAACAgEAAxkDAAIFiGsFwMyP0qzV8PKz8k0hzzgTwia3AAI5CQACMvEwRB3qDL3beeh0PQQ",
-    "replaces": "582b0953",
-    "decided_at": "2026-11-24T21:01:09.810289+00:00",
-    "permalink": "https://www.instagram.com/reel/DgI4d7QAf2A/"
   },
   {
     "id": "1d9b8516",
