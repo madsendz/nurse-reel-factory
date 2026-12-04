@@ -1,33 +1,5 @@
 [
   {
-    "id": "0b646b82",
-    "slot_key": "2026-11-24 09:30",
-    "slot_iso": "2026-11-24T14:30:00+00:00",
-    "slot_label": "Tue Nov 24, 9:30 AM",
-    "post_type": "regular",
-    "item_id": "nw-women-time",
-    "category": "sex_ed",
-    "clip_id": "clip20",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 9.77,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-43679",
-      "title": "Ocean fantasy",
-      "creator": "St Adam",
-      "license": "by",
-      "license_version": "",
-      "url": "https://prod-1.storage.jamendo.com/download/track/43679/mp32/",
-      "source": "jamendo",
-      "duration_ms": 186000,
-      "page": "https://www.jamendo.com/track/43679",
-      "genre": "lounge"
-    },
-    "msg_id": 1357,
-    "file_id": "BAACAgEAAxkDAAIFTWsDl5iiP5_qf2k6OXuH8e7RIEYZAAIrCgACKY8YRBo1hXYaviObPQQ"
-  },
-  {
     "id": "d7009678",
     "slot_key": "2026-11-24 11:00",
     "slot_iso": "2026-11-24T16:00:00+00:00",
