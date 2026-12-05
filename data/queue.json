@@ -1,47 +1,5 @@
 [
   {
-    "id": "6620f98f",
-    "slot_key": "2026-11-25 16:00",
-    "slot_iso": "2026-11-25T21:00:00+00:00",
-    "slot_label": "Wed Nov 25, 4:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-male-bio-clock",
-    "category": "mens_health",
-    "clip_id": "clip44",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 7.31,
-    "status": "skipped",
-    "music": {
-      "id": "jamendo-1076858",
-      "title": "Something a Little Different",
-      "creator": "TheBlackParrot",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1076858/mp32/",
-      "source": "jamendo",
-      "duration_ms": 315000,
-      "page": "https://www.jamendo.com/track/1076858",
-      "genre": "dance"
-    },
-    "msg_id": 1373,
-    "file_id": "BAACAgEAAxkDAAIFXWsDtu5-PAKbVrK-KKkIfBwXhmz7AAKVCAACKY8gRDe9s53DxxeAPQQ",
-    "hashtags": [],
-    "caption": "follow me if you'd rather hear it from a nurse than from the internet 💉\n\nthe average man thinks only women have a biological clock 👀\n\nMen's fertility declines too — sperm DNA fragmentation increases with age and conception takes longer on average after 40.\n\nmen's health facts from a nurse 🩺\n\ncomment the one that surprised you 👇",
-    "caption_for": "trial",
-    "audio": {
-      "audio_id": "552360985884236",
-      "type": "music",
-      "title": "Vice City",
-      "artist": "Neon Dust",
-      "link": "https://www.instagram.com/reels/audio/552360985884236/"
-    },
-    "decided_at": "2026-11-25T16:20:59.012445+00:00",
-    "redo": "new_topic",
-    "needs_replacement": false,
-    "replaced_by": "936fe8c6"
-  },
-  {
     "id": "5ec23892",
     "slot_key": "2026-11-25 17:30",
     "slot_iso": "2026-11-25T22:30:00+00:00",
@@ -1378,44 +1336,6 @@
     },
     "preview": true,
     "decided_at": "2026-11-28T15:39:21.799807+00:00"
-  },
-  {
-    "id": "936fe8c6",
-    "slot_key": "2026-11-25 16:00",
-    "slot_iso": "2026-11-25T21:00:00+00:00",
-    "slot_label": "Wed Nov 25, 4:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-sunlight-bait",
-    "category": "health_bait",
-    "clip_id": "clip44",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 7.31,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1182292",
-      "title": "Spasm",
-      "creator": "Suedey",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1182292/mp32/",
-      "source": "jamendo",
-      "duration_ms": 208000,
-      "page": "https://www.jamendo.com/track/1182292",
-      "genre": "hiphop"
-    },
-    "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\nhealth benefits of doing it OUTSIDE 😳☀️\n\nwalking. outside. in the sun. that's it 😁 follow if you thought this was something else\n\neveryday health facts from a nurse 🩺\n\ncomment the one that surprised you 👇",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "183403658964987",
-      "type": "music",
-      "title": "Last Christmas",
-      "artist": "Wham!",
-      "link": "https://www.instagram.com/reels/audio/183403658964987/"
-    },
-    "preview": true,
-    "replaces": "6620f98f"
   },
   {
     "id": "ab947ab9",
