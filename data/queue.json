@@ -1,50 +1,5 @@
 [
   {
-    "id": "fc2d78dc",
-    "slot_key": "2026-11-26 08:00",
-    "slot_iso": "2026-11-26T13:00:00+00:00",
-    "slot_label": "Thu Nov 26, 8:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-laughing-bait",
-    "category": "health_bait",
-    "clip_id": "clip59",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 12,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1239318",
-      "title": "PoerMusic - My Energy",
-      "creator": "PoerMusic",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1239318/mp32/",
-      "source": "jamendo",
-      "duration_ms": 172000,
-      "page": "https://www.jamendo.com/track/1239318",
-      "genre": "rnb"
-    },
-    "msg_id": 1387,
-    "file_id": "BAACAgEAAxkDAAIFa2sFNXsvES7QAAFbF_C37MUJZW9eegAC_AoAAimPKEQ56fT1TPp9Vj0E",
-    "hashtags": [
-      "#sexualhealth",
-      "#nursetok",
-      "#nurselexi"
-    ],
-    "caption": "follow me if you'd rather hear it from a nurse than from the internet 💉\n\ndoing THIS with your partner every night is good for your heart ❤️\n\nlaughing together. that's the secret 😂 follow if you had a different idea\n\neveryday health facts from a nurse 🩺\n\ncomment the one that surprised you 👇\n\n#sexualhealth #nursetok #nurselexi",
-    "caption_for": "trial",
-    "audio": {
-      "audio_id": "552360985884236",
-      "type": "music",
-      "title": "Vice City",
-      "artist": "Neon Dust",
-      "link": "https://www.instagram.com/reels/audio/552360985884236/"
-    },
-    "decided_at": "2026-11-26T14:40:15.438578+00:00",
-    "post_now": true,
-    "permalink": "https://www.instagram.com/reel/DgNWdyxFy6H/"
-  },
-  {
     "id": "e19b435e",
     "slot_key": "2026-11-26 09:30",
     "slot_iso": "2026-11-26T14:30:00+00:00",
@@ -3745,7 +3700,7 @@
     "cta": 1,
     "mode": "exploit",
     "seconds": 11.17,
-    "status": "pending",
+    "status": "posted",
     "music": {
       "id": "jamendo-665112",
       "title": "Ender",
@@ -3768,7 +3723,10 @@
       "artist": "Neon Dust",
       "link": "https://www.instagram.com/reels/audio/552360985884236/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-06T13:54:59.142900+00:00",
+    "post_now": true,
+    "permalink": "https://www.instagram.com/reel/DgnBLIbKxh0/"
   },
   {
     "id": "996c32a4",
@@ -3819,7 +3777,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 4.73,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1555541",
       "title": "FREE Juice Wrld Type Beat",
@@ -3842,7 +3800,8 @@
       "artist": "Lana Del Rey",
       "link": "https://www.instagram.com/reels/audio/1924822242216699/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-06T13:58:43.931301+00:00"
   },
   {
     "id": "17d17de0",
@@ -3856,7 +3815,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 9.17,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-2173154",
       "title": "Coffee Lounge",
@@ -3883,7 +3842,8 @@
       "artist": "Wham!",
       "link": "https://www.instagram.com/reels/audio/183403658964987/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-06T13:58:43.931301+00:00"
   },
   {
     "id": "dfebb30d",
@@ -3897,7 +3857,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 8.21,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-2037713",
       "title": "Jazzy Nights (Lofi Hip-hop)",
@@ -3920,7 +3880,8 @@
       "artist": "Dua Lipa, Grand Theft Auto VI",
       "link": "https://www.instagram.com/reels/audio/1105832515616055/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-06T13:58:43.931301+00:00"
   },
   {
     "id": "43daa505",
@@ -3934,7 +3895,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 10.52,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-2151100",
       "title": "Deep Fashion Electronic",
@@ -3957,7 +3918,8 @@
       "artist": "Wham!",
       "link": "https://www.instagram.com/reels/audio/183403658964987/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-06T13:58:43.931301+00:00"
   },
   {
     "id": "7131df39",
