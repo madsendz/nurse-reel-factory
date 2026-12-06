@@ -1,45 +1,5 @@
 [
   {
-    "id": "c6816f37",
-    "slot_key": "2026-11-26 13:00",
-    "slot_iso": "2026-11-26T18:00:00+00:00",
-    "slot_label": "Thu Nov 26, 1:00 PM",
-    "post_type": "regular",
-    "item_id": "nw-t-shots-fertility",
-    "category": "mens_health",
-    "clip_id": "clip68",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 8.4,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1363926",
-      "title": "Drake- Still Here instrumental (reprod. J Blanked On This Beat)",
-      "creator": "JBlanked",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1363926/mp32/",
-      "source": "jamendo",
-      "duration_ms": 241000,
-      "page": "https://www.jamendo.com/track/1363926",
-      "genre": "trap"
-    },
-    "msg_id": 1391,
-    "file_id": "BAACAgEAAxkDAAIFb2sFNdfInHu494eCUwEuteWuxqymAAIBCwACKY8oRF7azGcM2Of8PQQ",
-    "hashtags": [],
-    "caption": "testosterone shots can do THIS to your swimmers 😳\n\nTestosterone therapy shuts down the signal that tells the testicles to make sperm. Anyone wanting kids later needs to know this first.\n\nmen's health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "regular",
-    "audio": {
-      "audio_id": "552360985884236",
-      "type": "music",
-      "title": "Vice City",
-      "artist": "Neon Dust",
-      "link": "https://www.instagram.com/reels/audio/552360985884236/"
-    },
-    "decided_at": "2026-11-26T14:40:15.438578+00:00",
-    "permalink": "https://www.instagram.com/reel/DgNuPvYFUFJ/"
-  },
-  {
     "id": "4826aa6a",
     "slot_key": "2026-11-26 14:30",
     "slot_iso": "2026-11-26T19:30:00+00:00",
@@ -3741,7 +3701,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 8.21,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-2037713",
       "title": "Jazzy Nights (Lofi Hip-hop)",
@@ -3765,7 +3725,8 @@
       "link": "https://www.instagram.com/reels/audio/1105832515616055/"
     },
     "preview": true,
-    "decided_at": "2026-12-06T13:58:43.931301+00:00"
+    "decided_at": "2026-12-06T13:58:43.931301+00:00",
+    "permalink": "https://www.instagram.com/reel/DgndXFGDVSw/"
   },
   {
     "id": "43daa505",
