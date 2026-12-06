@@ -6,16 +6,16 @@ Judged reels: **251** · score = views, followers gained, shares/saves
 
 | Score | Type | Follows | Views | Shares | Topic | Clip | Posted |
 |---|---|---|---|---|---|---|---|
-| +3.20 | trial | - | 1363484 | 25893 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
+| +3.20 | trial | - | 1364205 | 25893 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
 | +2.60 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
-| +2.30 | regular | - | 455005 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
+| +2.30 | regular | - | 455010 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.29 | trial | - | 830877 | 106 | [pr-women-secretly-attractive](https://www.instagram.com/reel/DeN6oh_CjOO/) | clip71 | 2026-10-08 |
-| +2.08 | trial | - | 289968 | 135 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
-| +2.01 | trial | - | 320896 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
+| +2.08 | trial | - | 290064 | 135 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
+| +2.01 | trial | - | 320900 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
 | +1.84 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
 | +1.73 | regular | - | 527801 | 5226 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
 | +1.65 | regular | - | 567523 | 512 | [nw-notice-first](https://www.instagram.com/reel/DeuU9sEjfCr/) | clip24 | 2026-10-20 |
-| +1.63 | trial | - | 653212 | 487 | [pr-backdoor-refuse](https://www.instagram.com/reel/De2iK24j0EL/) | clip59 | 2026-10-23 |
+| +1.63 | trial | - | 653245 | 487 | [pr-backdoor-refuse](https://www.instagram.com/reel/De2iK24j0EL/) | clip59 | 2026-10-23 |
 
 ## Hook styles
 
@@ -25,7 +25,7 @@ Judged reels: **251** · score = views, followers gained, shares/saves
 | stat_reveal | +0.12 | 9 |
 | hack_steps | -0.01 | 22 |
 | did_you_know | -0.02 | 4 |
-| stat_men | -0.03 | 31 |
+| stat_men | -0.04 | 31 |
 | average_man_thinks | -0.11 | 42 |
 | average_stat | -0.12 | 20 |
 | warning_sign | -0.13 | 2 |
@@ -61,7 +61,7 @@ Judged reels: **251** · score = views, followers gained, shares/saves
 | clip34 | +0.32 | 2 |
 | clip85 | +0.28 | 3 |
 | clip88 | +0.27 | 2 |
-| clip08 | +0.24 | 4 |
+| clip08 | +0.23 | 4 |
 | clip29 | +0.23 | 1 |
 | clip23 | +0.23 | 2 |
 | clip87 | +0.22 | 4 |
