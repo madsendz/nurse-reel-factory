@@ -1,44 +1,5 @@
 [
   {
-    "id": "dcf33583",
-    "slot_key": "2026-11-26 12:00",
-    "slot_iso": "2026-11-26T17:00:00+00:00",
-    "slot_label": "Thu Nov 26, 12:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-clit-nerves",
-    "category": "anatomy",
-    "clip_id": "clip65",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 8.1,
-    "status": "missed",
-    "music": {
-      "id": "jamendo-384173",
-      "title": "Mind drifting back (Leaving paradise)",
-      "creator": "K4MMERER",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/384173/mp32/",
-      "source": "jamendo",
-      "duration_ms": 312000,
-      "page": "https://www.jamendo.com/track/384173",
-      "genre": "chillout"
-    },
-    "msg_id": 1390,
-    "file_id": "BAACAgEAAxkDAAIFbmsFNcGIBxlUkN_oLhVrq4USLn4hAAL_CgACKY8oRI68T_m47WiuPQQ",
-    "hashtags": [],
-    "caption": "follow me if nobody taught you this in school 📚\n\nmost men don't know THIS about female anatomy 🤯\n\nthe visible tip is only a small part of it. the rest extends inside the body, about 4 inches, which is why so much more than \"one spot\" can feel good.\n\nanatomy facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "audio": {
-      "audio_id": "552360985884236",
-      "type": "music",
-      "title": "Vice City",
-      "artist": "Neon Dust",
-      "link": "https://www.instagram.com/reels/audio/552360985884236/"
-    },
-    "decided_at": "2026-11-26T14:40:15.438578+00:00"
-  },
-  {
     "id": "c6816f37",
     "slot_key": "2026-11-26 13:00",
     "slot_iso": "2026-11-26T18:00:00+00:00",
@@ -3737,7 +3698,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 9.17,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-2173154",
       "title": "Coffee Lounge",
@@ -3765,7 +3726,8 @@
       "link": "https://www.instagram.com/reels/audio/183403658964987/"
     },
     "preview": true,
-    "decided_at": "2026-12-06T13:58:43.931301+00:00"
+    "decided_at": "2026-12-06T13:58:43.931301+00:00",
+    "permalink": "https://www.instagram.com/reel/DgnWo8OD_ib/"
   },
   {
     "id": "dfebb30d",
