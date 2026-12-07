@@ -1,89 +1,5 @@
 [
   {
-    "id": "eb7daedc",
-    "slot_key": "2026-11-27 08:00",
-    "slot_iso": "2026-11-27T13:00:00+00:00",
-    "slot_label": "Fri Nov 27, 8:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-her-mood-why",
-    "category": "sexual_wellness",
-    "clip_id": "clip04",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 12,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-2290118",
-      "title": "Fashion Week",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/2290118/mp32/",
-      "source": "jamendo",
-      "duration_ms": 94000,
-      "page": "https://www.jamendo.com/track/2290118",
-      "genre": "electronic"
-    },
-    "msg_id": 1397,
-    "file_id": "BAACAgEAAxkDAAIFdWsFNmiO6BlHc6blgXbmtU4xqK7cAAIHCwACKY8oRI4pwoWqe7wjPQQ",
-    "hashtags": [],
-    "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\nhere's why she's not in the mood lately 😮‍💨\n\n✔️ 1. stress (cortisol lowers desire)\n✔️ 2. exhaustion (mental load counts)\n✔️ 3. certain medications (the pill, antidepressants)\n✔️ 4. feeling like a roommate, not a partner\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment if you already knew this 😏",
-    "caption_for": "trial",
-    "audio": {
-      "audio_id": "960749826827858",
-      "type": "music",
-      "title": "AHH YEA",
-      "artist": "Playboi Carti",
-      "link": "https://www.instagram.com/reels/audio/960749826827858/"
-    },
-    "decided_at": "2026-11-27T13:10:30.172774+00:00",
-    "post_now": true,
-    "permalink": "https://www.instagram.com/reel/DgPw6cuAHF-/"
-  },
-  {
-    "id": "82c21929",
-    "slot_key": "2026-11-27 09:30",
-    "slot_iso": "2026-11-27T14:30:00+00:00",
-    "slot_label": "Fri Nov 27, 9:30 AM",
-    "post_type": "regular",
-    "item_id": "nw-ed-heart",
-    "category": "mens_health",
-    "clip_id": "clip48",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 7.85,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1930818",
-      "title": "Wonderful Time",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1930818/mp32/",
-      "source": "jamendo",
-      "duration_ms": 132000,
-      "page": "https://www.jamendo.com/track/1930818",
-      "genre": "electronic"
-    },
-    "msg_id": 1398,
-    "file_id": "BAACAgEAAxkDAAIFdmsFNnuadhRRgTpRYUPnrOj7o8MSAAIICwACKY8oRFQFVDgjZz5iPQQ",
-    "hashtags": [],
-    "caption": "ED can be an early warning sign of THIS ❤️\n\nerectile problems can show up years before heart symptoms because the blood vessels are smaller. it's worth a checkup, not embarrassment.\n\nmen's health facts from a nurse 🩺\n\nfollow if you'd rather hear it from a nurse 🩺",
-    "caption_for": "regular",
-    "audio": {
-      "audio_id": "1131276776292967",
-      "type": "music",
-      "title": "Yellow",
-      "artist": "Coldplay",
-      "link": "https://www.instagram.com/reels/audio/1131276776292967/"
-    },
-    "decided_at": "2026-11-27T14:31:09.405661+00:00",
-    "redo": "text_edit",
-    "needs_replacement": false,
-    "replaced_by": "a0af6e9d",
-    "permalink": "https://www.instagram.com/reel/DgP6euADCh0/"
-  },
-  {
     "id": "f64772c1",
     "slot_key": "2026-11-27 11:00",
     "slot_iso": "2026-11-27T16:00:00+00:00",
@@ -1578,44 +1494,6 @@
       "link": "https://www.instagram.com/reels/audio/1451645629792430/"
     },
     "preview": true
-  },
-  {
-    "id": "a0af6e9d",
-    "slot_key": "2026-11-27 09:30",
-    "slot_iso": "2026-11-27T14:30:00+00:00",
-    "slot_label": "Fri Nov 27, 9:30 AM",
-    "post_type": "regular",
-    "item_id": "nw-ed-heart",
-    "category": "mens_health",
-    "clip_id": "clip48",
-    "cta": 5,
-    "mode": "edited",
-    "seconds": 7.85,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1930818",
-      "title": "Wonderful Time",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1930818/mp32/",
-      "source": "jamendo",
-      "duration_ms": 132000,
-      "page": "https://www.jamendo.com/track/1930818",
-      "genre": "electronic"
-    },
-    "caption": "ED can be an early warning sign of THIS ❤️\n\nerectile problems can show up years before heart symptoms because the blood vessels are smaller. it's worth a checkup, not embarrassment.\n\nmen's health facts from a nurse 🩺\n\nfollow if you'd rather hear it from a nurse 🩺",
-    "caption_for": "regular",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1131276776292967",
-      "type": "music",
-      "title": "Yellow",
-      "artist": "Coldplay",
-      "link": "https://www.instagram.com/reels/audio/1131276776292967/"
-    },
-    "preview": true,
-    "replaces": "82c21929"
   },
   {
     "id": "97860ce7",
@@ -3727,7 +3605,7 @@
     "cta": 4,
     "mode": "exploit",
     "seconds": 7.8,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-2037757",
       "title": "Density (Background Ambient Techno)",
@@ -3750,7 +3628,8 @@
       "artist": "Linkin Park",
       "link": "https://www.instagram.com/reels/audio/952888523126223/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-07T14:48:49.747674+00:00"
   },
   {
     "id": "fe552675",
@@ -3842,7 +3721,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 6.9,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-384173",
       "title": "Mind drifting back (Leaving paradise)",
@@ -3869,7 +3748,8 @@
       "artist": "Linkin Park",
       "link": "https://www.instagram.com/reels/audio/952888523126223/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-07T14:48:49.747674+00:00"
   },
   {
     "id": "e3a6c699",
@@ -3883,7 +3763,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 6.04,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1916401",
       "title": "RnB Chill Trap",
@@ -3910,7 +3790,8 @@
       "artist": "Playboi Carti",
       "link": "https://www.instagram.com/reels/audio/960749826827858/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-07T14:48:49.747674+00:00"
   },
   {
     "id": "cab2be56",
@@ -3961,7 +3842,7 @@
     "cta": 1,
     "mode": "exploit",
     "seconds": 10.0,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1961617",
       "title": "Memoirs",
@@ -3984,7 +3865,8 @@
       "artist": "Cardi B, Grand Theft Auto VI",
       "link": "https://www.instagram.com/reels/audio/1063945633300611/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-07T14:48:49.747674+00:00"
   },
   {
     "id": "1daf1f18",
@@ -3998,7 +3880,7 @@
     "cta": 1,
     "mode": "exploit",
     "seconds": 8.4,
-    "status": "pending",
+    "status": "skipped",
     "music": {
       "id": "jamendo-20231",
       "title": "Ambient Voyager",
@@ -4021,7 +3903,11 @@
       "artist": "Justice, Michael McDonald, Grand Theft Auto VI",
       "link": "https://www.instagram.com/reels/audio/2197129844511747/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-07T14:48:49.747674+00:00",
+    "redo": "text_edit",
+    "needs_replacement": false,
+    "replaced_by": "6eb5a15e"
   },
   {
     "id": "d4bed8d0",
@@ -4844,5 +4730,43 @@
       "link": "https://www.instagram.com/reels/audio/1131276776292967/"
     },
     "preview": true
+  },
+  {
+    "id": "6eb5a15e",
+    "slot_key": "2026-12-07 17:30",
+    "slot_iso": "2026-12-07T22:30:00+00:00",
+    "slot_label": "Mon Dec 07, 5:30 PM",
+    "post_type": "trial",
+    "item_id": "nw-kegels-women",
+    "category": "sexual_wellness",
+    "clip_id": "clip68",
+    "cta": 1,
+    "mode": "edited",
+    "seconds": 8.4,
+    "status": "pending",
+    "music": {
+      "id": "jamendo-20231",
+      "title": "Ambient Voyager",
+      "creator": "Zeropage",
+      "license": "by",
+      "license_version": "3.0",
+      "url": "https://prod-1.storage.jamendo.com/download/track/20231/mp32/",
+      "source": "jamendo",
+      "duration_ms": 235000,
+      "page": "https://www.jamendo.com/track/20231",
+      "genre": "chillout"
+    },
+    "caption": "follow me if you learned something new today ✅\n\nthis tiny exercise can make your O's stronger 🔥\n\nthe pelvic floor muscles are the ones that contract during an orgasm. training them is linked to better sensation and better bladder control too.\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment the one that surprised you 👇",
+    "caption_for": "trial",
+    "hashtags": [],
+    "audio": {
+      "audio_id": "2197129844511747",
+      "type": "music",
+      "title": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
+      "artist": "Justice, Michael McDonald, Grand Theft Auto VI",
+      "link": "https://www.instagram.com/reels/audio/2197129844511747/"
+    },
+    "preview": true,
+    "replaces": "1daf1f18"
   }
 ]
