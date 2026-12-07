@@ -1,81 +1,5 @@
 [
   {
-    "id": "072c7255",
-    "slot_key": "2026-11-27 14:30",
-    "slot_iso": "2026-11-27T19:30:00+00:00",
-    "slot_label": "Fri Nov 27, 2:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-condom-expiry",
-    "category": "sex_ed",
-    "clip_id": "clip19",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 9.57,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1702676",
-      "title": "Daydream",
-      "creator": "zero-project",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1702676/mp32/",
-      "source": "jamendo",
-      "duration_ms": 258000,
-      "page": "https://www.jamendo.com/track/1702676",
-      "genre": "chillout"
-    },
-    "msg_id": 1402,
-    "file_id": "BAACAgEAAxkDAAIFemsFNvbH9ajbCfWu2TyC64uQzXzxAAINCwACKY8oRLVheiyaS4mMPQQ",
-    "hashtags": [],
-    "caption": "follow me if you'd rather hear it from a nurse than from the internet 💉\n\nthe average man never checks THIS on a condom 👀\n\ncomment the one that surprised you 👇",
-    "caption_for": "trial",
-    "audio": {
-      "audio_id": "1063945633300611",
-      "type": "music",
-      "title": "Don’t Chart (from GTAVI: The Album)",
-      "artist": "Cardi B, Grand Theft Auto VI",
-      "link": "https://www.instagram.com/reels/audio/1063945633300611/"
-    }
-  },
-  {
-    "id": "9c7ad7b0",
-    "slot_key": "2026-11-27 16:00",
-    "slot_iso": "2026-11-27T21:00:00+00:00",
-    "slot_label": "Fri Nov 27, 4:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-ssri-libido",
-    "category": "sexual_wellness",
-    "clip_id": "clip34",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 10.96,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-2037757",
-      "title": "Density (Background Ambient Techno)",
-      "creator": "Moonwalk",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/2037757/mp32/",
-      "source": "jamendo",
-      "duration_ms": 272000,
-      "page": "https://www.jamendo.com/track/2037757",
-      "genre": "dance"
-    },
-    "msg_id": 1403,
-    "file_id": "BAACAgEAAxkDAAIFe2sFNwzkdYTWkHF9gaMDKcudienyAAIOCwACKY8oRIx9HcEEWlDUPQQ",
-    "hashtags": [],
-    "caption": "follow me if you want more nurse-approved facts like this 🩺\n\nthis common medication kills your drive 😳💊\n\nSexual side effects from SSRIs are very common — lower desire, trouble finishing. Dose changes or switching can help; never stop suddenly.\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment if you already knew this 😏",
-    "caption_for": "trial",
-    "audio": {
-      "audio_id": "2197129844511747",
-      "type": "music",
-      "title": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
-      "artist": "Justice, Michael McDonald, Grand Theft Auto VI",
-      "link": "https://www.instagram.com/reels/audio/2197129844511747/"
-    }
-  },
-  {
     "id": "380947c8",
     "slot_key": "2026-11-27 17:30",
     "slot_iso": "2026-11-27T22:30:00+00:00",
@@ -3724,7 +3648,7 @@
     "cta": 1,
     "mode": "exploit",
     "seconds": 10.0,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-1961617",
       "title": "Memoirs",
@@ -3748,7 +3672,8 @@
       "link": "https://www.instagram.com/reels/audio/1063945633300611/"
     },
     "preview": true,
-    "decided_at": "2026-12-07T14:48:49.747674+00:00"
+    "decided_at": "2026-12-07T14:48:49.747674+00:00",
+    "permalink": "https://www.instagram.com/reel/DgqXKVIjp2I/"
   },
   {
     "id": "1daf1f18",
