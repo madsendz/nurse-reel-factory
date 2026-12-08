@@ -1,43 +1,5 @@
 [
   {
-    "id": "ca17fd25",
-    "slot_key": "2026-11-28 11:00",
-    "slot_iso": "2026-11-28T16:00:00+00:00",
-    "slot_label": "Sat Nov 28, 11:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-cycle-desire",
-    "category": "sex_ed",
-    "clip_id": "clip15",
-    "cta": 3,
-    "mode": "exploit",
-    "seconds": 6.63,
-    "status": "missed",
-    "music": {
-      "id": "jamendo-1892348",
-      "title": "Georgetown Cafe",
-      "creator": "Popoi",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1892348/mp32/",
-      "source": "jamendo",
-      "duration_ms": 148000,
-      "page": "https://www.jamendo.com/track/1892348",
-      "genre": "hiphop"
-    },
-    "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\nthe average man doesn't know THIS about her cycle 📅\n\nMany women notice higher desire around ovulation, mid-cycle — which is also the most fertile window. Good to know either way.\n\nthe health class you never got, from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "552360985884236",
-      "type": "music",
-      "title": "Vice City",
-      "artist": "Neon Dust",
-      "link": "https://www.instagram.com/reels/audio/552360985884236/"
-    },
-    "preview": true,
-    "decided_at": "2026-11-28T15:39:21.799807+00:00"
-  },
-  {
     "id": "246a8e63",
     "slot_key": "2026-11-28 12:00",
     "slot_iso": "2026-11-28T17:00:00+00:00",
@@ -3676,7 +3638,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 7.31,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-1506800",
       "title": "Andrey  Ran - Lotus",
@@ -3704,7 +3666,8 @@
       "link": "https://www.instagram.com/reels/audio/28873916588887821/"
     },
     "preview": true,
-    "decided_at": "2026-12-08T14:26:08.768709+00:00"
+    "decided_at": "2026-12-08T14:26:08.768709+00:00",
+    "permalink": "https://www.instagram.com/reel/DgsZWX5Ect0/"
   },
   {
     "id": "7aa06259",
