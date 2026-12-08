@@ -1,44 +1,5 @@
 [
   {
-    "id": "49190f34",
-    "slot_key": "2026-11-28 14:30",
-    "slot_iso": "2026-11-28T19:30:00+00:00",
-    "slot_label": "Sat Nov 28, 2:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-online-not-normal",
-    "category": "sex_ed",
-    "clip_id": "clip44",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 7.31,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1945492",
-      "title": "Do not disturb",
-      "creator": "zero-project",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1945492/mp32/",
-      "source": "jamendo",
-      "duration_ms": 280000,
-      "page": "https://www.jamendo.com/track/1945492",
-      "genre": "chillout"
-    },
-    "caption": "follow me if you want more nurse-approved facts like this 🩺\n\nwhat you see online in terms of size is NOT normal 😳\n\nwhat you see online isn't a representative sample of male anatomy, which is probably why so many completely normal men feel insecure.\n\nthe health class you never got, from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "552360985884236",
-      "type": "music",
-      "title": "Vice City",
-      "artist": "Neon Dust",
-      "link": "https://www.instagram.com/reels/audio/552360985884236/"
-    },
-    "preview": true,
-    "decided_at": "2026-11-28T15:39:21.799807+00:00",
-    "permalink": "https://www.instagram.com/reel/DgTBhlTj_g3/"
-  },
-  {
     "id": "c8b5e54f",
     "slot_key": "2026-11-28 16:00",
     "slot_iso": "2026-11-28T21:00:00+00:00",
@@ -3676,7 +3637,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 5.6,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-1179546",
       "title": "Born Free",
@@ -3700,7 +3661,8 @@
       "link": "https://www.instagram.com/reels/audio/552360985884236/"
     },
     "preview": true,
-    "decided_at": "2026-12-08T14:26:08.768709+00:00"
+    "decided_at": "2026-12-08T14:26:08.768709+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgsy3KBBFhg/"
   },
   {
     "id": "fa132ef1",
