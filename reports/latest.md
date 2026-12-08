@@ -6,11 +6,11 @@ Judged reels: **255** · score = views, followers gained, shares/saves
 
 | Score | Type | Follows | Views | Shares | Topic | Clip | Posted |
 |---|---|---|---|---|---|---|---|
-| +3.22 | trial | - | 1406935 | 27473 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
+| +3.22 | trial | - | 1407863 | 27473 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
 | +2.60 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
-| +2.31 | regular | - | 455215 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
+| +2.31 | regular | - | 455220 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.30 | trial | - | 830877 | 106 | [pr-women-secretly-attractive](https://www.instagram.com/reel/DeN6oh_CjOO/) | clip71 | 2026-10-08 |
-| +2.09 | trial | - | 291632 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
+| +2.09 | trial | - | 291637 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
 | +2.02 | trial | - | 320982 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
 | +1.84 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
 | +1.73 | regular | - | 527801 | 5226 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
@@ -114,8 +114,8 @@ Judged reels: **255** · score = views, followers gained, shares/saves
 | clip25 | -0.21 | 5 |
 | clip69b | -0.24 | 3 |
 | clip38 | -0.24 | 3 |
-| clip80 | -0.26 | 3 |
 | clip58 | -0.26 | 4 |
+| clip80 | -0.26 | 3 |
 | clip53 | -0.26 | 1 |
 | clip21 | -0.26 | 4 |
 | clip15 | -0.27 | 1 |
