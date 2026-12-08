@@ -1,45 +1,5 @@
 [
   {
-    "id": "1d9b8516",
-    "slot_key": "2026-11-28 08:00",
-    "slot_iso": "2026-11-28T13:00:00+00:00",
-    "slot_label": "Sat Nov 28, 8:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-cold-shower-bait",
-    "category": "health_bait",
-    "clip_id": "clip17",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 6.5,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1580397",
-      "title": "Slow motion",
-      "creator": "zero-project",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1580397/mp32/",
-      "source": "jamendo",
-      "duration_ms": 267000,
-      "page": "https://www.jamendo.com/track/1580397",
-      "genre": "chillout"
-    },
-    "caption": "follow me if you'd rather hear it from a nurse than from the internet 💉\n\nbenefits of doing THIS first thing in the morning 🚿\n\nyes this is about cold showers 🚿 give me a follow if you thought something else 😁\n\neveryday health facts from a nurse 🩺\n\ncomment if you already knew this 😏",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "29681812238070064",
-      "type": "music",
-      "title": "COUNT UP",
-      "artist": "Gunna",
-      "link": "https://www.instagram.com/reels/audio/29681812238070064/"
-    },
-    "preview": true,
-    "decided_at": "2026-11-28T15:33:50.563843+00:00",
-    "post_now": true,
-    "permalink": "https://www.instagram.com/reel/DgSmPEBFB60/"
-  },
-  {
     "id": "9cb455aa",
     "slot_key": "2026-11-28 09:30",
     "slot_iso": "2026-11-28T14:30:00+00:00",
@@ -3758,7 +3718,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 7.31,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1506800",
       "title": "Andrey  Ran - Lotus",
@@ -3785,7 +3745,8 @@
       "artist": "Fleet Foxes",
       "link": "https://www.instagram.com/reels/audio/28873916588887821/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-08T14:26:08.768709+00:00"
   },
   {
     "id": "7aa06259",
@@ -3799,7 +3760,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 10.1,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1538118",
       "title": "Sadboyfun - Oxygen",
@@ -3822,7 +3783,8 @@
       "artist": "1NOVYX",
       "link": "https://www.instagram.com/reels/audio/1958989035018026/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-08T14:26:08.768709+00:00"
   },
   {
     "id": "19ccdae0",
@@ -3836,7 +3798,7 @@
     "cta": 1,
     "mode": "exploit",
     "seconds": 12,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1862341",
       "title": "The Last Day Of Summer",
@@ -3859,7 +3821,8 @@
       "artist": "Dua Lipa, Grand Theft Auto VI",
       "link": "https://www.instagram.com/reels/audio/1105832515616055/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-08T14:26:08.768709+00:00"
   },
   {
     "id": "0c6c945f",
@@ -3873,7 +3836,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 5.6,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1179546",
       "title": "Born Free",
@@ -3896,7 +3859,8 @@
       "artist": "Neon Dust",
       "link": "https://www.instagram.com/reels/audio/552360985884236/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-08T14:26:08.768709+00:00"
   },
   {
     "id": "fa132ef1",
@@ -3910,7 +3874,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 6.17,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1129271",
       "title": "Energy",
@@ -3933,7 +3897,8 @@
       "artist": "Bing Crosby, London Symphony Orchestra",
       "link": "https://www.instagram.com/reels/audio/786348501796071/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-08T14:26:08.768709+00:00"
   },
   {
     "id": "0cc140c4",
@@ -3947,7 +3912,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 9.4,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1856950",
       "title": "RnB Chill Trap",
@@ -3970,7 +3935,8 @@
       "artist": "YFN Lucci",
       "link": "https://www.instagram.com/reels/audio/29092244063731898/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-08T14:26:08.768709+00:00"
   },
   {
     "id": "cca6a93e",
