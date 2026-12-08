@@ -1,87 +1,5 @@
 [
   {
-    "id": "246a8e63",
-    "slot_key": "2026-11-28 12:00",
-    "slot_iso": "2026-11-28T17:00:00+00:00",
-    "slot_label": "Sat Nov 28, 12:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-smoking-ed",
-    "category": "mens_health",
-    "clip_id": "clip57",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 4.73,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1320534",
-      "title": "Neith",
-      "creator": "CyberSDF",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1320534/mp32/",
-      "source": "jamendo",
-      "duration_ms": 269000,
-      "page": "https://www.jamendo.com/track/1320534",
-      "genre": "trap"
-    },
-    "caption": "follow me if you want more nurse-approved facts like this 🩺\n\nsmoking does THIS to your erections 🚬\n\nsmoking narrows and damages blood vessels, and erections are all about blood flow. men who quit often see improvement.\n\nmen's health facts from a nurse 🩺\n\ncomment if you already knew this 😏\n\n#menshealth #sexualhealth #nursetok",
-    "caption_for": "trial",
-    "hashtags": [
-      "#menshealth",
-      "#sexualhealth",
-      "#nursetok"
-    ],
-    "audio": {
-      "audio_id": "1063945633300611",
-      "type": "music",
-      "title": "Don’t Chart (from GTAVI: The Album)",
-      "artist": "Cardi B, Grand Theft Auto VI",
-      "link": "https://www.instagram.com/reels/audio/1063945633300611/"
-    },
-    "preview": true,
-    "decided_at": "2026-11-28T15:39:21.799807+00:00",
-    "permalink": "https://www.instagram.com/reel/DgSwYETk64J/"
-  },
-  {
-    "id": "3007f6a3",
-    "slot_key": "2026-11-28 13:00",
-    "slot_iso": "2026-11-28T18:00:00+00:00",
-    "slot_label": "Sat Nov 28, 1:00 PM",
-    "post_type": "regular",
-    "item_id": "nw-vasectomy-vs-tubal",
-    "category": "sex_ed",
-    "clip_id": "clip87",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 12,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1076858",
-      "title": "Something a Little Different",
-      "creator": "TheBlackParrot",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1076858/mp32/",
-      "source": "jamendo",
-      "duration_ms": 315000,
-      "page": "https://www.jamendo.com/track/1076858",
-      "genre": "dance"
-    },
-    "caption": "the safest permanent birth control is the one men avoid 👀\n\nVasectomy is faster, safer and cheaper than tubal ligation, yet far more women get sterilized than men.\n\nthe health class you never got, from a nurse 🩺\n\nfollow if you'd rather hear it from a nurse 🩺",
-    "caption_for": "regular",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1131276776292967",
-      "type": "music",
-      "title": "Yellow",
-      "artist": "Coldplay",
-      "link": "https://www.instagram.com/reels/audio/1131276776292967/"
-    },
-    "preview": true,
-    "decided_at": "2026-11-28T15:39:21.799807+00:00",
-    "permalink": "https://www.instagram.com/reel/DgS2-BAgfAm/"
-  },
-  {
     "id": "49190f34",
     "slot_key": "2026-11-28 14:30",
     "slot_iso": "2026-11-28T19:30:00+00:00",
@@ -3681,7 +3599,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 10.1,
-    "status": "approved",
+    "status": "missed",
     "music": {
       "id": "jamendo-1538118",
       "title": "Sadboyfun - Oxygen",
@@ -3719,7 +3637,7 @@
     "cta": 1,
     "mode": "exploit",
     "seconds": 12,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-1862341",
       "title": "The Last Day Of Summer",
@@ -3743,7 +3661,8 @@
       "link": "https://www.instagram.com/reels/audio/1105832515616055/"
     },
     "preview": true,
-    "decided_at": "2026-12-08T14:26:08.768709+00:00"
+    "decided_at": "2026-12-08T14:26:08.768709+00:00",
+    "permalink": "https://www.instagram.com/reel/DgsoLLTimQ8/"
   },
   {
     "id": "0c6c945f",
