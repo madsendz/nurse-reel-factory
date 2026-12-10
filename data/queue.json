@@ -1,46 +1,5 @@
 [
   {
-    "id": "17559677",
-    "slot_key": "2026-11-30 14:30",
-    "slot_iso": "2026-11-30T19:30:00+00:00",
-    "slot_label": "Mon Nov 30, 2:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-alcohol-her",
-    "category": "sexual_wellness",
-    "clip_id": "clip23",
-    "cta": 3,
-    "mode": "exploit",
-    "seconds": 10.03,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1403270",
-      "title": "Just laugh at it",
-      "creator": "Buzzy Boys",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1403270/mp32/",
-      "source": "jamendo",
-      "duration_ms": 242000,
-      "page": "https://www.jamendo.com/track/1403270",
-      "genre": "rnb"
-    },
-    "caption": "follow me if nobody taught you this in school 📚\n\nalcohol does THIS to HER too 🍷😳\n\ncomment 🩺 if you learned something new\n\n#sexualwellness #healthfacts #nursetok",
-    "caption_for": "trial",
-    "hashtags": [
-      "#sexualwellness",
-      "#healthfacts",
-      "#nursetok"
-    ],
-    "audio": {
-      "audio_id": "1822529622118930",
-      "type": "music",
-      "title": "Okayyy (Solo)",
-      "artist": "Latto",
-      "link": "https://www.instagram.com/reels/audio/1822529622118930/"
-    },
-    "preview": true
-  },
-  {
     "id": "136627a1",
     "slot_key": "2026-11-30 16:00",
     "slot_iso": "2026-11-30T21:00:00+00:00",
@@ -3650,7 +3609,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 5.46,
-    "status": "approved",
+    "status": "missed",
     "music": {
       "id": "jamendo-1930818",
       "title": "Wonderful Time",
@@ -3688,7 +3647,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 7.35,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-1892348",
       "title": "Georgetown Cafe",
@@ -3712,7 +3671,8 @@
       "link": "https://www.instagram.com/reels/audio/1105832515616055/"
     },
     "preview": true,
-    "decided_at": "2026-12-10T16:01:23.988877+00:00"
+    "decided_at": "2026-12-10T16:01:23.988877+00:00",
+    "permalink": "https://www.instagram.com/reel/Dgx69E7MkfW/"
   },
   {
     "id": "e4e15d54",
