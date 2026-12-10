@@ -686,5 +686,13 @@
     "tries": 2,
     "ratio": 0.93,
     "reason": "2 tries, 0.9x a typical reel"
+  },
+  "nw-alcohol-her": {
+    "v": 2,
+    "status": "retired",
+    "since": "2026-12-10T22:36:27.199961+00:00",
+    "tries": 2,
+    "ratio": 0.27,
+    "reason": "2 tries, 0.3x a typical reel"
   }
 }
