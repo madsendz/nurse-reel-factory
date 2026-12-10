@@ -670,5 +670,21 @@
     "tries": 2,
     "ratio": 0.17,
     "reason": "2 tries, 0.2x a typical reel"
+  },
+  "nw-afterplay": {
+    "v": 2,
+    "status": "winner",
+    "since": "2026-12-10T00:54:10.668172+00:00",
+    "tries": 2,
+    "ratio": 7.22,
+    "reason": "7.2x a typical reel"
+  },
+  "nw-weight-ed": {
+    "v": 2,
+    "status": "retired",
+    "since": "2026-12-10T00:54:10.668172+00:00",
+    "tries": 2,
+    "ratio": 0.93,
+    "reason": "2 tries, 0.9x a typical reel"
   }
 }
