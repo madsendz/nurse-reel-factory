@@ -1,83 +1,5 @@
 [
   {
-    "id": "8d5960c2",
-    "slot_key": "2026-11-30 12:00",
-    "slot_iso": "2026-11-30T17:00:00+00:00",
-    "slot_label": "Mon Nov 30, 12:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-t-morning",
-    "category": "mens_health",
-    "clip_id": "clip40",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 10.17,
-    "status": "missed",
-    "music": {
-      "id": "jamendo-2160840",
-      "title": "Ambient Inspirational Music",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/2160840/mp32/",
-      "source": "jamendo",
-      "duration_ms": 93000,
-      "page": "https://www.jamendo.com/track/2160840",
-      "genre": "pop"
-    },
-    "caption": "follow me if you'd rather hear it from a nurse than from the internet 💉\n\nyour testosterone is highest at THIS time ⏰\n\ntestosterone follows a daily rhythm, highest in the early morning. that's part of why mornings can feel... different 😏\n\nmen's health facts from a nurse 🩺\n\ncomment if you already knew this 😏",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "552360985884236",
-      "type": "music",
-      "title": "Vice City",
-      "artist": "Neon Dust",
-      "link": "https://www.instagram.com/reels/audio/552360985884236/"
-    },
-    "preview": true,
-    "decided_at": "2026-11-30T14:22:46.944181+00:00"
-  },
-  {
-    "id": "a30627ec",
-    "slot_key": "2026-11-30 13:00",
-    "slot_iso": "2026-11-30T18:00:00+00:00",
-    "slot_label": "Mon Nov 30, 1:00 PM",
-    "post_type": "regular",
-    "item_id": "nw-foreplay-time",
-    "category": "sexual_wellness",
-    "clip_id": "clip34",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 10.96,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1206517",
-      "title": "DJ Smallest - Chill",
-      "creator": "Smallest",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1206517/mp32/",
-      "source": "jamendo",
-      "duration_ms": 170000,
-      "page": "https://www.jamendo.com/track/1206517",
-      "genre": "chillout"
-    },
-    "caption": "does any man even care about this anymore??? 👇 \n\nwomen say the ideal amount of 4play is….\n15–20 minutes for both men and women — the wish is the same, the reality usually isn't.\n\nrelationship + wellness facts from your favorite nurse 🩺",
-    "caption_for": "regular",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "183403658964987",
-      "type": "music",
-      "title": "Last Christmas",
-      "artist": "Wham!",
-      "link": "https://www.instagram.com/reels/audio/183403658964987/"
-    },
-    "preview": true,
-    "caption_custom": true,
-    "decided_at": "2026-11-30T14:22:46.944181+00:00",
-    "permalink": "https://www.instagram.com/reel/DgYA2rHEkYB/"
-  },
-  {
     "id": "17559677",
     "slot_key": "2026-11-30 14:30",
     "slot_iso": "2026-11-30T19:30:00+00:00",
@@ -3576,7 +3498,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 9.57,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-2176699",
       "title": "Relax Chill Lofi",
@@ -3601,7 +3523,8 @@
     },
     "preview": true,
     "decided_at": "2026-12-10T16:01:23.988877+00:00",
-    "post_now": true
+    "post_now": true,
+    "permalink": "https://www.instagram.com/reel/DgxwmmsBRcF/"
   },
   {
     "id": "a0d296ea",
