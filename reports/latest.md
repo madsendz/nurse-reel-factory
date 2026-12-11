@@ -1,21 +1,21 @@
 # Nurse Reel Factory — performance report
 
-Judged reels: **262** · score = views, followers gained, shares/saves
+Judged reels: **263** · score = views, followers gained, shares/saves
 
 ## Top reels
 
 | Score | Type | Follows | Views | Shares | Topic | Clip | Posted |
 |---|---|---|---|---|---|---|---|
-| +3.26 | trial | - | 1442734 | 28899 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
+| +3.27 | trial | - | 1442796 | 28901 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
 | +2.62 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
-| +2.33 | regular | - | 455285 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
+| +2.33 | regular | - | 455286 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.31 | trial | - | 830877 | 106 | [pr-women-secretly-attractive](https://www.instagram.com/reel/DeN6oh_CjOO/) | clip71 | 2026-10-08 |
-| +2.11 | trial | - | 291897 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
-| +2.04 | trial | - | 321055 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
-| +1.85 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
+| +2.12 | trial | - | 291901 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
+| +2.04 | trial | - | 321060 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
+| +1.86 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
 | +1.74 | regular | - | 527801 | 5226 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
 | +1.67 | regular | - | 567523 | 512 | [nw-notice-first](https://www.instagram.com/reel/DeuU9sEjfCr/) | clip24 | 2026-10-20 |
-| +1.64 | trial | - | 654487 | 490 | [pr-backdoor-refuse](https://www.instagram.com/reel/De2iK24j0EL/) | clip59 | 2026-10-23 |
+| +1.65 | trial | - | 654487 | 490 | [pr-backdoor-refuse](https://www.instagram.com/reel/De2iK24j0EL/) | clip59 | 2026-10-23 |
 
 ## Hook styles
 
@@ -27,7 +27,7 @@ Judged reels: **262** · score = views, followers gained, shares/saves
 | hack_steps | -0.00 | 22 |
 | average_stat | -0.01 | 20 |
 | did_you_know | -0.03 | 4 |
-| average_man_thinks | -0.07 | 43 |
+| average_man_thinks | -0.07 | 44 |
 | stat_men | -0.08 | 32 |
 | warning_sign | -0.12 | 2 |
 | here_why_she | -0.21 | 15 |
@@ -40,7 +40,7 @@ Judged reels: **262** · score = views, followers gained, shares/saves
 |---|---|---|
 | sex_ed | -0.02 | 67 |
 | sexual_wellness | -0.02 | 60 |
-| mens_health | -0.09 | 115 |
+| mens_health | -0.09 | 116 |
 | anatomy | -0.17 | 4 |
 | health_bait | -0.26 | 16 |
 
@@ -57,7 +57,7 @@ Judged reels: **262** · score = views, followers gained, shares/saves
 | clip37 | +0.39 | 4 |
 | clip84 | +0.38 | 3 |
 | clip81 | +0.37 | 5 |
-| clip56 | +0.36 | 3 |
+| clip56 | +0.37 | 3 |
 | clip34 | +0.31 | 2 |
 | clip88 | +0.26 | 2 |
 | clip85 | +0.26 | 3 |
@@ -83,10 +83,10 @@ Judged reels: **262** · score = views, followers gained, shares/saves
 | clip35 | +0.04 | 3 |
 | clip31 | +0.04 | 4 |
 | clip66 | +0.03 | 3 |
-| clip45 | +0.02 | 2 |
+| clip45 | +0.03 | 2 |
 | clip71 | +0.02 | 5 |
 | clip27 | +0.02 | 3 |
-| clip55 | -0.01 | 4 |
+| clip55 | -0.00 | 4 |
 | clip18 | -0.01 | 3 |
 | clip65 | -0.01 | 1 |
 | clip15 | -0.02 | 1 |
@@ -123,27 +123,27 @@ Judged reels: **262** · score = views, followers gained, shares/saves
 | clip39 | -0.26 | 2 |
 | clip41 | -0.27 | 3 |
 | clip73 | -0.27 | 2 |
+| clip44 | -0.31 | 4 |
 | clip46 | -0.33 | 3 |
 | clip72 | -0.34 | 3 |
-| clip52 | -0.35 | 4 |
+| clip52 | -0.36 | 4 |
 | clip75 | -0.36 | 3 |
 | clip61 | -0.36 | 4 |
 | clip06 | -0.37 | 3 |
-| clip44 | -0.38 | 3 |
 | clip17 | -0.41 | 2 |
 | clip14 | -0.41 | 3 |
-| clip51 | -0.48 | 4 |
 | clip22 | -0.48 | 4 |
+| clip51 | -0.48 | 4 |
 | clip57 | -0.51 | 3 |
 | clip74 | -0.51 | 3 |
-| clip49 | -0.57 | 3 |
+| clip49 | -0.58 | 3 |
 
 ## CTAs
 
 | Value | Strength | Reels |
 |---|---|---|
 | 0 | -0.00 | 83 |
-| 5 | -0.04 | 33 |
+| 5 | -0.05 | 34 |
 | 3 | -0.09 | 30 |
 | 1 | -0.11 | 73 |
 | 2 | -0.12 | 35 |
@@ -151,6 +151,6 @@ Judged reels: **262** · score = views, followers gained, shares/saves
 
 ## Weakest recent reels
 
-- nw-women-testosterone (-1.76)
-- nw-online-not-normal (-1.93)
-- nw-vibrators (-1.99)
+- nw-women-testosterone (-1.77)
+- nw-online-not-normal (-1.94)
+- nw-vibrators (-2.00)
