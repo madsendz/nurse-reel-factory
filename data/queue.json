@@ -1,87 +1,5 @@
 [
   {
-    "id": "97860ce7",
-    "slot_key": "2026-12-01 08:00",
-    "slot_iso": "2026-12-01T13:00:00+00:00",
-    "slot_label": "Tue Dec 01, 8:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-lube-types",
-    "category": "sexual_wellness",
-    "clip_id": "clip15",
-    "cta": 3,
-    "mode": "exploit",
-    "seconds": 6.63,
-    "status": "skipped",
-    "music": {
-      "id": "4b7f2727-e717-4992-9065-201694e92aa9",
-      "title": "12 Heckenbraunelle ( Deep House Mix )",
-      "creator": "Hasenchat",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/?trackid=1215469&format=mp32",
-      "source": "jamendo",
-      "duration_ms": 498000,
-      "page": "https://www.jamendo.com/track/1215469",
-      "genre": "deep house"
-    },
-    "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\n3 kinds of lube and when to use each 💧\n\n✔️ 1. water-based: safe with condoms + toys, dries fastest\n✔️ 2. silicone: lasts longest, great for shower (not with silicone toys)\n✔️ 3. oil-based: NEVER with latex condoms (they break)\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment 🩺 if you learned something new\n\n#sexualwellness #nursetok #nurselexi",
-    "caption_for": "trial",
-    "hashtags": [
-      "#sexualwellness",
-      "#nursetok",
-      "#nurselexi"
-    ],
-    "audio": {
-      "audio_id": "888510671021141",
-      "type": "music",
-      "title": "Low budget Vagina(LBVA)Amanda",
-      "artist": "Bianca Case",
-      "link": "https://www.instagram.com/reels/audio/888510671021141/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-01T02:27:09.772057+00:00",
-    "redo": "new_clip",
-    "needs_replacement": false,
-    "replaced_by": "3671b85d"
-  },
-  {
-    "id": "655736bd",
-    "slot_key": "2026-12-01 09:30",
-    "slot_iso": "2026-12-01T14:30:00+00:00",
-    "slot_label": "Tue Dec 01, 9:30 AM",
-    "post_type": "regular",
-    "item_id": "nw-condom-size",
-    "category": "sex_ed",
-    "clip_id": "clip07",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 10.4,
-    "status": "pending",
-    "music": {
-      "id": "ba1956a6-2a83-49c6-b0d2-45c0587e5602",
-      "title": "08 Gimpel ( Deep House Mix )",
-      "creator": "Hasenchat",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/?trackid=1215443&format=mp32",
-      "source": "jamendo",
-      "duration_ms": 517000,
-      "page": "https://www.jamendo.com/track/1215443",
-      "genre": "deep house"
-    },
-    "caption": "the average man thinks condoms are one size 👀\n\nCondoms come in different widths. The wrong size is a top reason they break or slip — measure and match.\n\nthe health class you never got, from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "regular",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1822529622118930",
-      "type": "music",
-      "title": "Okayyy (Solo)",
-      "artist": "Latto",
-      "link": "https://www.instagram.com/reels/audio/1822529622118930/"
-    },
-    "preview": true
-  },
-  {
     "id": "c4f7bd8a",
     "slot_key": "2026-12-01 11:00",
     "slot_iso": "2026-12-01T16:00:00+00:00",
@@ -653,34 +571,6 @@
     },
     "preview": true,
     "decided_at": "2026-12-03T17:30:51.957751+00:00"
-  },
-  {
-    "id": "3671b85d",
-    "slot_key": "2026-12-01 08:00",
-    "slot_iso": "2026-12-01T13:00:00+00:00",
-    "slot_label": "Tue Dec 01, 8:00 AM",
-    "post_type": "regular",
-    "item_id": "nw-lube-types",
-    "category": "sexual_wellness",
-    "clip_id": "clip40",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 10.17,
-    "status": "posted",
-    "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\n3 kinds of lube and when to use each 💧\n\n✔️ 1. water-based: safe with condoms + toys, dries fastest\n✔️ 2. silicone: lasts longest, great for shower (not with silicone toys)\n✔️ 3. oil-based: NEVER with latex condoms (they break)\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "29681812238070064",
-      "type": "music",
-      "title": "COUNT UP",
-      "artist": "Gunna",
-      "link": "https://www.instagram.com/reels/audio/29681812238070064/"
-    },
-    "preview": true,
-    "replaces": "97860ce7",
-    "decided_at": "2026-12-01T04:08:17.822737+00:00",
-    "permalink": "https://www.instagram.com/reel/DgaDRWMiLtJ/"
   },
   {
     "id": "ea737ce5",
@@ -3681,7 +3571,7 @@
     "cta": 2,
     "mode": "exploit",
     "seconds": 9.77,
-    "status": "pending",
+    "status": "posted",
     "music": {
       "id": "jamendo-1129271",
       "title": "Energy",
@@ -3704,7 +3594,10 @@
       "artist": "YFN Lucci, Belly Gang Kushington, Breskii",
       "link": "https://www.instagram.com/reels/audio/1892027292014627/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-11T14:35:43.364174+00:00",
+    "post_now": true,
+    "permalink": "https://www.instagram.com/reel/Dgz9z0MNiiX/"
   },
   {
     "id": "c624e826",
@@ -3755,7 +3648,7 @@
     "cta": 2,
     "mode": "exploit",
     "seconds": 9.46,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-2026412",
       "title": "In For Future Bass",
@@ -3778,7 +3671,8 @@
       "artist": "Linkin Park",
       "link": "https://www.instagram.com/reels/audio/952888523126223/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-11T14:35:43.364174+00:00"
   },
   {
     "id": "2c038542",
