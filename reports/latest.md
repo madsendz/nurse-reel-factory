@@ -6,12 +6,12 @@ Judged reels: **267** · score = views, followers gained, shares/saves
 
 | Score | Type | Follows | Views | Shares | Topic | Clip | Posted |
 |---|---|---|---|---|---|---|---|
-| +3.30 | trial | - | 1442976 | 28908 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
+| +3.30 | trial | - | 1443050 | 28913 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
 | +2.64 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
-| +2.33 | regular | - | 455294 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
+| +2.33 | regular | - | 455295 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.33 | trial | - | 830877 | 106 | [pr-women-secretly-attractive](https://www.instagram.com/reel/DeN6oh_CjOO/) | clip71 | 2026-10-08 |
-| +2.14 | trial | - | 291911 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
-| +2.06 | trial | - | 321068 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
+| +2.14 | trial | - | 291918 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
+| +2.06 | trial | - | 321075 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
 | +1.87 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
 | +1.74 | regular | - | 527801 | 5226 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
 | +1.67 | regular | - | 567523 | 512 | [nw-notice-first](https://www.instagram.com/reel/DeuU9sEjfCr/) | clip24 | 2026-10-20 |
@@ -41,7 +41,7 @@ Judged reels: **267** · score = views, followers gained, shares/saves
 | sex_ed | -0.02 | 69 |
 | sexual_wellness | -0.06 | 62 |
 | mens_health | -0.08 | 116 |
-| anatomy | -0.17 | 4 |
+| anatomy | -0.16 | 4 |
 | health_bait | -0.26 | 16 |
 
 ## Clips
@@ -51,7 +51,7 @@ Judged reels: **267** · score = views, followers gained, shares/saves
 | clip79 | +0.87 | 2 |
 | clip63 | +0.65 | 3 |
 | clip62 | +0.49 | 2 |
-| clip24 | +0.47 | 3 |
+| clip24 | +0.46 | 3 |
 | clip59 | +0.45 | 3 |
 | clip07 | +0.45 | 3 |
 | clip37 | +0.39 | 4 |
@@ -109,7 +109,7 @@ Judged reels: **267** · score = views, followers gained, shares/saves
 | clip42 | -0.17 | 5 |
 | clip83 | -0.18 | 4 |
 | clip01 | -0.18 | 1 |
-| clip10 | -0.19 | 1 |
+| clip10 | -0.18 | 1 |
 | clip28 | -0.20 | 2 |
 | clip58 | -0.21 | 5 |
 | clip38 | -0.22 | 3 |
@@ -130,10 +130,10 @@ Judged reels: **267** · score = views, followers gained, shares/saves
 | clip75 | -0.35 | 3 |
 | clip52 | -0.35 | 4 |
 | clip06 | -0.37 | 3 |
-| clip17 | -0.41 | 2 |
+| clip17 | -0.40 | 2 |
 | clip14 | -0.41 | 3 |
 | clip22 | -0.47 | 4 |
-| clip51 | -0.48 | 4 |
+| clip51 | -0.47 | 4 |
 | clip74 | -0.51 | 3 |
 | clip57 | -0.51 | 3 |
 | clip49 | -0.57 | 3 |
