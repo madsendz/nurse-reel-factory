@@ -7,11 +7,11 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 | Score | Type | Follows | Views | Shares | Topic | Clip | Posted |
 |---|---|---|---|---|---|---|---|
 | +3.29 | trial | - | 1443050 | 28913 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
-| +2.64 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
-| +2.33 | regular | - | 455353 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
+| +2.63 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
+| +2.34 | regular | - | 455357 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.32 | trial | - | 830877 | 106 | [pr-women-secretly-attractive](https://www.instagram.com/reel/DeN6oh_CjOO/) | clip71 | 2026-10-08 |
-| +2.13 | trial | - | 291960 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
-| +2.05 | trial | - | 321083 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
+| +2.13 | trial | - | 291979 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
+| +2.05 | trial | - | 321094 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
 | +1.87 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
 | +1.74 | regular | - | 527801 | 5226 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
 | +1.67 | regular | - | 567523 | 512 | [nw-notice-first](https://www.instagram.com/reel/DeuU9sEjfCr/) | clip24 | 2026-10-20 |
@@ -48,11 +48,11 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 
 | Value | Strength | Reels |
 |---|---|---|
-| clip79 | +0.86 | 2 |
+| clip79 | +0.85 | 2 |
 | clip63 | +0.64 | 3 |
 | clip56 | +0.54 | 4 |
 | clip62 | +0.48 | 2 |
-| clip24 | +0.46 | 3 |
+| clip24 | +0.45 | 3 |
 | clip59 | +0.44 | 3 |
 | clip07 | +0.44 | 3 |
 | clip37 | +0.38 | 4 |
@@ -63,19 +63,19 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 | clip85 | +0.26 | 3 |
 | clip08 | +0.23 | 4 |
 | clip29 | +0.22 | 1 |
-| clip87 | +0.22 | 4 |
-| clip23 | +0.21 | 2 |
+| clip87 | +0.21 | 4 |
+| clip23 | +0.20 | 2 |
 | clip02 | +0.19 | 4 |
-| clip67 | +0.19 | 2 |
+| clip67 | +0.18 | 2 |
 | clip68 | +0.16 | 2 |
 | clip04 | +0.16 | 5 |
 | clip03 | +0.16 | 4 |
 | clip26 | +0.13 | 4 |
 | clip86 | +0.11 | 1 |
 | clip70 | +0.10 | 2 |
-| clip30 | +0.09 | 3 |
 | clip40 | +0.09 | 3 |
-| clip60 | +0.09 | 4 |
+| clip30 | +0.09 | 3 |
+| clip60 | +0.08 | 4 |
 | clip32 | +0.07 | 2 |
 | clip47 | +0.07 | 5 |
 | clip19 | +0.05 | 1 |
@@ -92,15 +92,15 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 | clip48 | -0.03 | 2 |
 | clip64 | -0.05 | 2 |
 | clip16 | -0.05 | 3 |
-| clip77 | -0.06 | 3 |
 | clip11 | -0.06 | 1 |
+| clip77 | -0.06 | 3 |
 | clip82 | -0.10 | 5 |
 | clip15 | -0.11 | 2 |
 | clip89 | -0.11 | 4 |
+| clip09 | -0.11 | 4 |
 | clip69c | -0.12 | 3 |
 | clip25 | -0.12 | 5 |
 | clip54 | -0.12 | 2 |
-| clip09 | -0.12 | 4 |
 | clip76 | -0.13 | 2 |
 | clip43 | -0.13 | 2 |
 | clip05 | -0.15 | 1 |
@@ -111,18 +111,18 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 | clip01 | -0.18 | 1 |
 | clip10 | -0.18 | 1 |
 | clip28 | -0.20 | 2 |
-| clip58 | -0.22 | 5 |
+| clip58 | -0.21 | 5 |
 | clip38 | -0.22 | 3 |
 | clip69a | -0.23 | 3 |
-| clip53 | -0.24 | 1 |
+| clip53 | -0.23 | 1 |
 | clip80 | -0.24 | 3 |
 | clip69b | -0.24 | 3 |
-| clip12 | -0.24 | 3 |
 | clip73 | -0.24 | 2 |
+| clip12 | -0.24 | 3 |
 | clip21 | -0.25 | 4 |
 | clip13 | -0.25 | 4 |
 | clip39 | -0.25 | 2 |
-| clip41 | -0.27 | 3 |
+| clip41 | -0.26 | 3 |
 | clip44 | -0.31 | 4 |
 | clip46 | -0.32 | 3 |
 | clip72 | -0.33 | 3 |
@@ -132,10 +132,10 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 | clip06 | -0.37 | 3 |
 | clip17 | -0.40 | 2 |
 | clip14 | -0.40 | 3 |
-| clip22 | -0.47 | 4 |
+| clip22 | -0.46 | 4 |
 | clip51 | -0.47 | 4 |
 | clip74 | -0.50 | 3 |
-| clip57 | -0.51 | 3 |
+| clip57 | -0.50 | 3 |
 | clip49 | -0.57 | 3 |
 
 ## CTAs
