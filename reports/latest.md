@@ -8,9 +8,9 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 |---|---|---|---|---|---|---|---|
 | +3.29 | trial | - | 1443050 | 28913 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
 | +2.63 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
-| +2.34 | regular | - | 455357 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
+| +2.34 | regular | - | 455364 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.32 | trial | - | 830877 | 106 | [pr-women-secretly-attractive](https://www.instagram.com/reel/DeN6oh_CjOO/) | clip71 | 2026-10-08 |
-| +2.13 | trial | - | 291979 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
+| +2.13 | trial | - | 291980 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
 | +2.05 | trial | - | 321094 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
 | +1.87 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
 | +1.74 | regular | - | 527801 | 5226 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
@@ -62,7 +62,7 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 | clip88 | +0.26 | 2 |
 | clip85 | +0.26 | 3 |
 | clip08 | +0.23 | 4 |
-| clip29 | +0.22 | 1 |
+| clip29 | +0.21 | 1 |
 | clip87 | +0.21 | 4 |
 | clip23 | +0.20 | 2 |
 | clip02 | +0.19 | 4 |
@@ -78,9 +78,9 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 | clip60 | +0.08 | 4 |
 | clip32 | +0.07 | 2 |
 | clip47 | +0.07 | 5 |
+| clip71 | +0.06 | 5 |
 | clip19 | +0.05 | 1 |
 | clip35 | +0.04 | 3 |
-| clip71 | +0.04 | 5 |
 | clip31 | +0.04 | 4 |
 | clip66 | +0.03 | 3 |
 | clip45 | +0.03 | 2 |
@@ -88,8 +88,8 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 | clip55 | -0.00 | 4 |
 | clip18 | -0.01 | 3 |
 | clip65 | -0.01 | 1 |
-| clip36 | -0.02 | 4 |
-| clip48 | -0.03 | 2 |
+| clip36 | -0.03 | 4 |
+| clip48 | -0.04 | 2 |
 | clip64 | -0.05 | 2 |
 | clip16 | -0.05 | 3 |
 | clip11 | -0.06 | 1 |
@@ -98,16 +98,16 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 | clip15 | -0.11 | 2 |
 | clip89 | -0.11 | 4 |
 | clip09 | -0.11 | 4 |
-| clip69c | -0.12 | 3 |
 | clip25 | -0.12 | 5 |
 | clip54 | -0.12 | 2 |
+| clip69c | -0.12 | 3 |
 | clip76 | -0.13 | 2 |
 | clip43 | -0.13 | 2 |
 | clip05 | -0.15 | 1 |
-| clip42 | -0.17 | 5 |
+| clip83 | -0.15 | 4 |
 | clip33 | -0.17 | 5 |
+| clip42 | -0.17 | 5 |
 | clip50 | -0.17 | 3 |
-| clip83 | -0.18 | 4 |
 | clip01 | -0.18 | 1 |
 | clip10 | -0.18 | 1 |
 | clip28 | -0.20 | 2 |
@@ -116,8 +116,8 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 | clip69a | -0.23 | 3 |
 | clip53 | -0.23 | 1 |
 | clip80 | -0.24 | 3 |
-| clip69b | -0.24 | 3 |
 | clip73 | -0.24 | 2 |
+| clip69b | -0.24 | 3 |
 | clip12 | -0.24 | 3 |
 | clip21 | -0.25 | 4 |
 | clip13 | -0.25 | 4 |
@@ -135,8 +135,8 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 | clip22 | -0.46 | 4 |
 | clip51 | -0.47 | 4 |
 | clip74 | -0.50 | 3 |
-| clip57 | -0.50 | 3 |
-| clip49 | -0.57 | 3 |
+| clip57 | -0.51 | 3 |
+| clip49 | -0.55 | 3 |
 
 ## CTAs
 
@@ -144,13 +144,13 @@ Judged reels: **268** · score = views, followers gained, shares/saves
 |---|---|---|
 | 0 | +0.00 | 84 |
 | 5 | -0.01 | 36 |
-| 3 | -0.11 | 31 |
+| 3 | -0.10 | 31 |
 | 2 | -0.12 | 35 |
-| 1 | -0.12 | 74 |
+| 1 | -0.13 | 74 |
 | 4 | -0.29 | 8 |
 
 ## Weakest recent reels
 
 - nw-women-testosterone (-1.77)
 - nw-online-not-normal (-1.96)
-- nw-vibrators (-2.03)
+- nw-vibrators (-2.04)

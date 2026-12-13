@@ -1,31 +1,5 @@
 [
   {
-    "id": "0068790d",
-    "slot_key": "2026-12-03 09:30",
-    "slot_iso": "2026-12-03T14:30:00+00:00",
-    "slot_label": "Thu Dec 03, 9:30 AM",
-    "post_type": "regular",
-    "item_id": "nw-after-baby",
-    "category": "sex_ed",
-    "clip_id": "clip45",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 11.12,
-    "status": "approved",
-    "caption": "how long most couples wait after having a baby 👶\n\n✔️ doctors say about 6 weeks\n✔️ most couples wait longer (and that's fine)\n✔️ exhaustion, healing and low estrogen all play a part\n\nthe health class you never got, from a nurse 🩺\n\nfollow if you'd rather hear it from a nurse 🩺",
-    "caption_for": "regular",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1507163888001441",
-      "type": "music",
-      "title": "Make Me Proud (feat. Nicki Minaj)",
-      "artist": "Drake",
-      "link": "https://www.instagram.com/reels/audio/1507163888001441/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-03T17:30:51.957751+00:00"
-  },
-  {
     "id": "ad9ccf64",
     "slot_key": "2026-12-03 11:00",
     "slot_iso": "2026-12-03T16:00:00+00:00",
@@ -3770,7 +3744,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 10.96,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-20231",
       "title": "Ambient Voyager",
@@ -3794,7 +3768,8 @@
       "link": "https://www.instagram.com/reels/audio/28873916588887821/"
     },
     "preview": true,
-    "decided_at": "2026-12-13T12:13:11.069554+00:00"
+    "decided_at": "2026-12-13T12:13:11.069554+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg5G9ZlsqLy/"
   },
   {
     "id": "a56bb5e5",
