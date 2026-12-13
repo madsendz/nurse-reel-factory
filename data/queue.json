@@ -1,67 +1,5 @@
 [
   {
-    "id": "ad9ccf64",
-    "slot_key": "2026-12-03 11:00",
-    "slot_iso": "2026-12-03T16:00:00+00:00",
-    "slot_label": "Thu Dec 03, 11:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-headache-myth",
-    "category": "health_bait",
-    "clip_id": "clip14",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 6.6,
-    "status": "pending",
-    "caption": "follow me if you'd rather hear it from a nurse than from the internet 💉\n\n\"not tonight, I have a headache\"? 🤕\n\n✔️ for some people, intimacy can actually ease migraines\n✔️ about 60% felt relief in one study\n\neveryday health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "2231187643788000",
-      "type": "music",
-      "title": "Hollaback Girl",
-      "artist": "Gwen Stefani",
-      "link": "https://www.instagram.com/reels/audio/2231187643788000/"
-    },
-    "preview": true
-  },
-  {
-    "id": "cbb94bc4",
-    "slot_key": "2026-12-03 12:00",
-    "slot_iso": "2026-12-03T17:00:00+00:00",
-    "slot_label": "Thu Dec 03, 12:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-chlamydia-silent",
-    "category": "sex_ed",
-    "clip_id": "clip24",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 12,
-    "status": "pending",
-    "music": {
-      "id": "7084e0aa-fea3-4340-8125-767f9c3eab64",
-      "title": "11 Haussperling ( Deep House Mix )",
-      "creator": "Hasenchat",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/?trackid=1215471&format=mp32",
-      "source": "jamendo",
-      "duration_ms": 481000,
-      "page": "https://www.jamendo.com/track/1215471",
-      "genre": "deep house"
-    },
-    "caption": "follow me if you learned something new today ✅\n\n7 in 10 women with THIS have no symptoms 😶\n\nMost chlamydia infections are silent, and untreated ones can cause permanent fertility damage. Testing is simple.\n\nthe health class you never got, from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "2150999229139277",
-      "type": "music",
-      "title": "My Moon My Man",
-      "artist": "speetha",
-      "link": "https://www.instagram.com/reels/audio/2150999229139277/"
-    },
-    "preview": true
-  },
-  {
     "id": "bd784e5e",
     "slot_key": "2026-12-03 13:00",
     "slot_iso": "2026-12-03T18:00:00+00:00",
@@ -3824,7 +3762,7 @@
     "cta": 2,
     "mode": "exploit",
     "seconds": 4.73,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-1471574",
       "title": "palaguna - amc (Hip Hop Beat)",
@@ -3848,7 +3786,8 @@
       "link": "https://www.instagram.com/reels/audio/1958989035018026/"
     },
     "preview": true,
-    "decided_at": "2026-12-13T12:13:50.922010+00:00"
+    "decided_at": "2026-12-13T12:13:50.922010+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg5X-pvhaqo/"
   },
   {
     "id": "9c9e3013",
