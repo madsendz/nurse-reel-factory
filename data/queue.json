@@ -3763,7 +3763,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 6.03,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1992651",
       "title": "Emotional Dancing",
@@ -3786,7 +3786,8 @@
       "artist": "YFN Lucci, Belly Gang Kushington, Breskii",
       "link": "https://www.instagram.com/reels/audio/1892027292014627/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-13T12:13:11.069554+00:00"
   },
   {
     "id": "8a3e6105",
@@ -3800,7 +3801,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 10.96,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-20231",
       "title": "Ambient Voyager",
@@ -3823,7 +3824,8 @@
       "artist": "Fleet Foxes",
       "link": "https://www.instagram.com/reels/audio/28873916588887821/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-13T12:13:11.069554+00:00"
   },
   {
     "id": "a56bb5e5",
@@ -3837,7 +3839,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 12,
-    "status": "pending",
+    "status": "skipped",
     "music": {
       "id": "jamendo-2160840",
       "title": "Ambient Inspirational Music",
@@ -3860,7 +3862,11 @@
       "artist": "speetha",
       "link": "https://www.instagram.com/reels/audio/2150999229139277/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-13T12:13:11.069554+00:00",
+    "redo": "new_topic",
+    "needs_replacement": false,
+    "replaced_by": "9e6722d2"
   },
   {
     "id": "ae573d2a",
@@ -3874,7 +3880,7 @@
     "cta": 2,
     "mode": "exploit",
     "seconds": 4.73,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1471574",
       "title": "palaguna - amc (Hip Hop Beat)",
@@ -3897,7 +3903,8 @@
       "artist": "1NOVYX",
       "link": "https://www.instagram.com/reels/audio/1958989035018026/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-13T12:13:50.922010+00:00"
   },
   {
     "id": "9c9e3013",
@@ -3911,7 +3918,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 6.04,
-    "status": "pending",
+    "status": "skipped",
     "music": {
       "id": "jamendo-1580355",
       "title": "SLOW BLUES",
@@ -3934,7 +3941,11 @@
       "artist": "Playboi Carti",
       "link": "https://www.instagram.com/reels/audio/960749826827858/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-13T12:13:50.922010+00:00",
+    "redo": "new_topic",
+    "needs_replacement": false,
+    "replaced_by": "7274f5d8"
   },
   {
     "id": "af8fb13e",
@@ -3948,7 +3959,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 6.03,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1892348",
       "title": "Georgetown Cafe",
@@ -3971,7 +3982,8 @@
       "artist": "Travis Scott",
       "link": "https://www.instagram.com/reels/audio/29982976461385866/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-13T12:13:50.922010+00:00"
   },
   {
     "id": "c5370a4a",
@@ -5246,5 +5258,85 @@
       "link": "https://www.instagram.com/reels/audio/1594706651702721/"
     },
     "preview": true
+  },
+  {
+    "id": "9e6722d2",
+    "slot_key": "2026-12-13 11:00",
+    "slot_iso": "2026-12-13T16:00:00+00:00",
+    "slot_label": "Sun Dec 13, 11:00 AM",
+    "post_type": "trial",
+    "item_id": "nw-night-erections",
+    "category": "mens_health",
+    "clip_id": "clip02",
+    "cta": 0,
+    "mode": "exploit",
+    "seconds": 12,
+    "status": "pending",
+    "music": {
+      "id": "jamendo-1340797",
+      "title": "West Coast (with Malk)",
+      "creator": "Starjam",
+      "license": "by",
+      "license_version": "3.0",
+      "url": "https://prod-1.storage.jamendo.com/download/track/1340797/mp32/",
+      "source": "jamendo",
+      "duration_ms": 271000,
+      "page": "https://www.jamendo.com/track/1340797",
+      "genre": "trap"
+    },
+    "caption": "follow me if you learned something new today ✅\n\nmen get THIS many erections every night 😴\n\nNighttime erections are your body's maintenance check — 3 to 5 a night is normal. If they stop, it's worth telling a doctor.\n\nmen's health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new\n\n#menshealth #nurselexi #nursetok",
+    "caption_for": "trial",
+    "hashtags": [
+      "#menshealth",
+      "#nurselexi",
+      "#nursetok"
+    ],
+    "audio": {
+      "audio_id": "28873916588887821",
+      "type": "music",
+      "title": "White Winter Hymnal",
+      "artist": "Fleet Foxes",
+      "link": "https://www.instagram.com/reels/audio/28873916588887821/"
+    },
+    "preview": true,
+    "replaces": "a56bb5e5"
+  },
+  {
+    "id": "7274f5d8",
+    "slot_key": "2026-12-13 13:00",
+    "slot_iso": "2026-12-13T18:00:00+00:00",
+    "slot_label": "Sun Dec 13, 1:00 PM",
+    "post_type": "regular",
+    "item_id": "pr-backdoor-refuse",
+    "category": "sexual_wellness",
+    "clip_id": "clip73",
+    "cta": 0,
+    "mode": "exploit",
+    "seconds": 6.04,
+    "status": "pending",
+    "music": {
+      "id": "jamendo-1892348",
+      "title": "Georgetown Cafe",
+      "creator": "Popoi",
+      "license": "by",
+      "license_version": "3.0",
+      "url": "https://prod-1.storage.jamendo.com/download/track/1892348/mp32/",
+      "source": "jamendo",
+      "duration_ms": 148000,
+      "page": "https://www.jamendo.com/track/1892348",
+      "genre": "lounge"
+    },
+    "caption": "here's why she says NO to trying that 😱🚪\n\nComfort, timing, patience and lots of lube. That's the whole secret.\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
+    "caption_for": "regular",
+    "hashtags": [],
+    "audio": {
+      "audio_id": "1772170784474361",
+      "type": "music",
+      "title": "My Moon My Man",
+      "artist": "FINNEAS",
+      "link": "https://www.instagram.com/reels/audio/1772170784474361/"
+    },
+    "preview": true,
+    "replaces": "9c9e3013"
   }
 ]
