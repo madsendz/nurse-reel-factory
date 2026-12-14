@@ -694,5 +694,13 @@
     "tries": 2,
     "ratio": 0.27,
     "reason": "2 tries, 0.3x a typical reel"
+  },
+  "nw-boxers-briefs": {
+    "v": 2,
+    "status": "retired",
+    "since": "2026-12-14T01:54:03.840358+00:00",
+    "tries": 2,
+    "ratio": 0.36,
+    "reason": "2 tries, 0.4x a typical reel"
   }
 }
