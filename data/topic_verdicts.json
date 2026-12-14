@@ -702,5 +702,13 @@
     "tries": 2,
     "ratio": 0.36,
     "reason": "2 tries, 0.4x a typical reel"
+  },
+  "nw-women-testosterone": {
+    "v": 2,
+    "status": "retired",
+    "since": "2026-12-14T18:01:42.511692+00:00",
+    "tries": 2,
+    "ratio": 0.21,
+    "reason": "2 tries, 0.2x a typical reel"
   }
 }
