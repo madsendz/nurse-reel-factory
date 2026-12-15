@@ -8,9 +8,9 @@ Judged reels: **274** · score = views, followers gained, shares/saves
 |---|---|---|---|---|---|---|---|
 | +3.30 | trial | - | 1443050 | 28913 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
 | +2.65 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
-| +2.35 | regular | - | 455402 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
+| +2.35 | regular | - | 455407 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.33 | trial | - | 830877 | 106 | [pr-women-secretly-attractive](https://www.instagram.com/reel/DeN6oh_CjOO/) | clip71 | 2026-10-08 |
-| +2.14 | trial | - | 292051 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
+| +2.14 | trial | - | 292054 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
 | +2.07 | trial | - | 321098 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
 | +1.87 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
 | +1.76 | regular | - | 527801 | 5226 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
@@ -84,7 +84,7 @@ Judged reels: **274** · score = views, followers gained, shares/saves
 | clip66 | +0.03 | 3 |
 | clip45 | +0.03 | 2 |
 | clip27 | +0.02 | 3 |
-| clip55 | +0.00 | 4 |
+| clip55 | -0.00 | 4 |
 | clip65 | -0.01 | 1 |
 | clip18 | -0.02 | 3 |
 | clip36 | -0.04 | 4 |
@@ -130,13 +130,13 @@ Judged reels: **274** · score = views, followers gained, shares/saves
 | clip61 | -0.35 | 4 |
 | clip52 | -0.35 | 4 |
 | clip06 | -0.37 | 3 |
-| clip14 | -0.40 | 3 |
+| clip14 | -0.39 | 3 |
 | clip17 | -0.40 | 2 |
 | clip22 | -0.46 | 4 |
 | clip51 | -0.47 | 4 |
 | clip74 | -0.49 | 3 |
 | clip57 | -0.50 | 3 |
-| clip49 | -0.55 | 3 |
+| clip49 | -0.54 | 3 |
 
 ## CTAs
 

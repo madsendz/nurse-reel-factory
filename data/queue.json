@@ -1,30 +1,5 @@
 [
   {
-    "id": "e4dabbb4",
-    "slot_key": "2026-12-04 21:30",
-    "slot_iso": "2026-12-05T02:30:00+00:00",
-    "slot_label": "Fri Dec 04, 9:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-condom-expiry",
-    "category": "sex_ed",
-    "clip_id": "clip74",
-    "cta": 3,
-    "mode": "exploit",
-    "seconds": 4.64,
-    "status": "pending",
-    "caption": "follow me if you'd rather hear it from a nurse than from the internet 💉\n\nthe average man never checks THIS on a condom 👀\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "29092244063731898",
-      "type": "music",
-      "title": "4th & 1.",
-      "artist": "YFN Lucci",
-      "link": "https://www.instagram.com/reels/audio/29092244063731898/"
-    },
-    "preview": true
-  },
-  {
     "id": "e323ef06",
     "slot_key": "2026-12-05 08:00",
     "slot_iso": "2026-12-05T13:00:00+00:00",
@@ -3879,7 +3854,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 10.43,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-1992651",
       "title": "Emotional Dancing",
@@ -3907,7 +3882,8 @@
       "link": "https://www.instagram.com/reels/audio/1924822242216699/"
     },
     "preview": true,
-    "decided_at": "2026-12-14T16:34:40.513400+00:00"
+    "decided_at": "2026-12-14T16:34:40.513400+00:00",
+    "permalink": "https://www.instagram.com/reel/Dg8-BI4BuyD/"
   },
   {
     "id": "80dfb741",
