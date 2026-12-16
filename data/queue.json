@@ -1,42 +1,5 @@
 [
   {
-    "id": "a502b60f",
-    "slot_key": "2026-12-06 17:30",
-    "slot_iso": "2026-12-06T22:30:00+00:00",
-    "slot_label": "Sun Dec 06, 5:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-swimmer-nutrients",
-    "category": "mens_health",
-    "clip_id": "clip22",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 9.0,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-628319",
-      "title": "Cherry (Instrumental Version)",
-      "creator": "Josh Woodward (Instrumental Versions)",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/628319/mp32/",
-      "source": "jamendo",
-      "duration_ms": 251000,
-      "page": "https://www.jamendo.com/track/628319",
-      "genre": "pop"
-    },
-    "caption": "follow me if you want more nurse-approved facts like this 🩺\n\n3 nutrients your swimmers need 🥜\n\nZinc, folate and omega-3s all show up in sperm-quality research. Food first — supplements only fill gaps.\n\nmen's health facts from a nurse 🩺\n\ncomment if you already knew this 😏",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "2231187643788000",
-      "type": "music",
-      "title": "Hollaback Girl",
-      "artist": "Gwen Stefani",
-      "link": "https://www.instagram.com/reels/audio/2231187643788000/"
-    },
-    "preview": true
-  },
-  {
     "id": "49bbd367",
     "slot_key": "2026-12-06 19:30",
     "slot_iso": "2026-12-07T00:30:00+00:00",
