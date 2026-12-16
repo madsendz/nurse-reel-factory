@@ -710,5 +710,21 @@
     "tries": 2,
     "ratio": 0.21,
     "reason": "2 tries, 0.2x a typical reel"
+  },
+  "nw-shower-grower": {
+    "v": 2,
+    "status": "winner",
+    "since": "2026-12-16T19:55:09.793871+00:00",
+    "tries": 2,
+    "ratio": 2.75,
+    "reason": "2.7x a typical reel"
+  },
+  "nw-sperm-per-second": {
+    "v": 2,
+    "status": "retired",
+    "since": "2026-12-16T19:55:09.793871+00:00",
+    "tries": 2,
+    "ratio": 0.27,
+    "reason": "2 tries, 0.3x a typical reel"
   }
 }
