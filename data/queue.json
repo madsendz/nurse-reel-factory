@@ -3656,7 +3656,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 6.16,
-    "status": "pending",
+    "status": "posted",
     "music": {
       "id": "jamendo-1471574",
       "title": "palaguna - amc (Hip Hop Beat)",
@@ -3679,7 +3679,10 @@
       "artist": "Bianca Case",
       "link": "https://www.instagram.com/reels/audio/888510671021141/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-16T22:04:36.739921+00:00",
+    "post_now": true,
+    "permalink": "https://www.instagram.com/reel/DhBpRt6xGdz/"
   },
   {
     "id": "64337901",
@@ -3878,7 +3881,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 12,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1916401",
       "title": "RnB Chill Trap",
@@ -3901,7 +3904,8 @@
       "artist": "Coldplay",
       "link": "https://www.instagram.com/reels/audio/1131276776292967/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-16T22:09:55.472525+00:00"
   },
   {
     "id": "771e24c7",
@@ -3915,7 +3919,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 12,
-    "status": "pending",
+    "status": "skipped",
     "music": {
       "id": "jamendo-1992651",
       "title": "Emotional Dancing",
@@ -3938,7 +3942,11 @@
       "artist": "Fleet Foxes",
       "link": "https://www.instagram.com/reels/audio/28873916588887821/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-16T22:09:55.472525+00:00",
+    "redo": "text_edit",
+    "needs_replacement": false,
+    "replaced_by": "c1d07bbb"
   },
   {
     "id": "74ad9f27",
@@ -3952,7 +3960,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 12,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-43679",
       "title": "Ocean fantasy",
@@ -3975,7 +3983,8 @@
       "artist": "Mashify",
       "link": "https://www.instagram.com/reels/audio/1594706651702721/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-16T22:09:55.472525+00:00"
   },
   {
     "id": "9e6722d2",
@@ -5236,5 +5245,43 @@
       "link": "https://www.instagram.com/reels/audio/1772170784474361/"
     },
     "preview": true
+  },
+  {
+    "id": "c1d07bbb",
+    "slot_key": "2026-12-16 19:30",
+    "slot_iso": "2026-12-17T00:30:00+00:00",
+    "slot_label": "Wed Dec 16, 7:30 PM",
+    "post_type": "regular",
+    "item_id": "nw-sunlight-bait",
+    "category": "health_bait",
+    "clip_id": "clip59",
+    "cta": 5,
+    "mode": "edited",
+    "seconds": 12,
+    "status": "pending",
+    "music": {
+      "id": "jamendo-1992651",
+      "title": "Emotional Dancing",
+      "creator": "Sevennotes",
+      "license": "by",
+      "license_version": "3.0",
+      "url": "https://prod-1.storage.jamendo.com/download/track/1992651/mp32/",
+      "source": "jamendo",
+      "duration_ms": 126000,
+      "page": "https://www.jamendo.com/track/1992651",
+      "genre": "hiphop"
+    },
+    "caption": "health benefits of doing it OUTSIDE 😳☀️\n\nwalking. outside. in the sun. that's it 😁 follow if you thought this was something else\n\neveryday health facts from a nurse 🩺\n\nfollow if you'd rather hear it from a nurse 🩺",
+    "caption_for": "regular",
+    "hashtags": [],
+    "audio": {
+      "audio_id": "28873916588887821",
+      "type": "music",
+      "title": "White Winter Hymnal",
+      "artist": "Fleet Foxes",
+      "link": "https://www.instagram.com/reels/audio/28873916588887821/"
+    },
+    "preview": true,
+    "replaces": "771e24c7"
   }
 ]
