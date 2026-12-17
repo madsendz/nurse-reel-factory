@@ -1,46 +1,5 @@
 [
   {
-    "id": "1daf1f18",
-    "slot_key": "2026-12-07 17:30",
-    "slot_iso": "2026-12-07T22:30:00+00:00",
-    "slot_label": "Mon Dec 07, 5:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-kegels-women",
-    "category": "sexual_wellness",
-    "clip_id": "clip68",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 8.4,
-    "status": "skipped",
-    "music": {
-      "id": "jamendo-20231",
-      "title": "Ambient Voyager",
-      "creator": "Zeropage",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/20231/mp32/",
-      "source": "jamendo",
-      "duration_ms": 235000,
-      "page": "https://www.jamendo.com/track/20231",
-      "genre": "chillout"
-    },
-    "caption": "follow me if you learned something new today ✅\n\nthis tiny exercise can make HER O's stronger 🔥\n\nthe pelvic floor muscles are the ones that contract during an orgasm. training them is linked to better sensation and better bladder control too.\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment the one that surprised you 👇",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "2197129844511747",
-      "type": "music",
-      "title": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
-      "artist": "Justice, Michael McDonald, Grand Theft Auto VI",
-      "link": "https://www.instagram.com/reels/audio/2197129844511747/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-07T14:48:49.747674+00:00",
-    "redo": "text_edit",
-    "needs_replacement": false,
-    "replaced_by": "6eb5a15e"
-  },
-  {
     "id": "d4bed8d0",
     "slot_key": "2026-12-07 19:30",
     "slot_iso": "2026-12-08T00:30:00+00:00",
@@ -876,44 +835,6 @@
       "link": "https://www.instagram.com/reels/audio/1131276776292967/"
     },
     "preview": true
-  },
-  {
-    "id": "6eb5a15e",
-    "slot_key": "2026-12-07 17:30",
-    "slot_iso": "2026-12-07T22:30:00+00:00",
-    "slot_label": "Mon Dec 07, 5:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-kegels-women",
-    "category": "sexual_wellness",
-    "clip_id": "clip68",
-    "cta": 1,
-    "mode": "edited",
-    "seconds": 8.4,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-20231",
-      "title": "Ambient Voyager",
-      "creator": "Zeropage",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/20231/mp32/",
-      "source": "jamendo",
-      "duration_ms": 235000,
-      "page": "https://www.jamendo.com/track/20231",
-      "genre": "chillout"
-    },
-    "caption": "follow me if you learned something new today ✅\n\nthis tiny exercise can make your O's stronger 🔥\n\nthe pelvic floor muscles are the ones that contract during an orgasm. training them is linked to better sensation and better bladder control too.\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment the one that surprised you 👇",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "2197129844511747",
-      "type": "music",
-      "title": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
-      "artist": "Justice, Michael McDonald, Grand Theft Auto VI",
-      "link": "https://www.instagram.com/reels/audio/2197129844511747/"
-    },
-    "preview": true,
-    "replaces": "1daf1f18"
   },
   {
     "id": "b3e1b389",
@@ -3972,7 +3893,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 6.6,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-1185392",
       "title": "Jingle Bells",
@@ -3996,7 +3917,8 @@
       "link": "https://www.instagram.com/reels/audio/888510671021141/"
     },
     "preview": true,
-    "decided_at": "2026-12-17T16:01:06.235941+00:00"
+    "decided_at": "2026-12-17T16:01:06.235941+00:00",
+    "permalink": "https://www.instagram.com/reel/DhESE0Fvfg8/"
   },
   {
     "id": "b35c02ae",
