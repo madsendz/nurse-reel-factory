@@ -1,44 +1,5 @@
 [
   {
-    "id": "459ca13a",
-    "slot_key": "2026-12-07 16:00",
-    "slot_iso": "2026-12-07T21:00:00+00:00",
-    "slot_label": "Mon Dec 07, 4:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-alcohol-her",
-    "category": "sexual_wellness",
-    "clip_id": "clip69a",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 10.0,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1961617",
-      "title": "Memoirs",
-      "creator": "John Vanick",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1961617/mp32/",
-      "source": "jamendo",
-      "duration_ms": 341000,
-      "page": "https://www.jamendo.com/track/1961617",
-      "genre": "dance"
-    },
-    "caption": "follow me if nobody taught you this in school 📚\n\nalcohol does THIS to HER too 🍷😳\n\ncomment the one that surprised you 👇",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1063945633300611",
-      "type": "music",
-      "title": "Don’t Chart (from GTAVI: The Album)",
-      "artist": "Cardi B, Grand Theft Auto VI",
-      "link": "https://www.instagram.com/reels/audio/1063945633300611/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-07T14:48:49.747674+00:00",
-    "permalink": "https://www.instagram.com/reel/DgqXKVIjp2I/"
-  },
-  {
     "id": "1daf1f18",
     "slot_key": "2026-12-07 17:30",
     "slot_iso": "2026-12-07T22:30:00+00:00",
@@ -3972,7 +3933,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 9.4,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-986521",
       "title": "Springtime",
@@ -3996,7 +3957,8 @@
       "link": "https://www.instagram.com/reels/audio/29982976461385866/"
     },
     "preview": true,
-    "decided_at": "2026-12-17T16:01:06.235941+00:00"
+    "decided_at": "2026-12-17T16:01:06.235941+00:00",
+    "permalink": "https://www.instagram.com/reel/DhEGpZrBff0/"
   },
   {
     "id": "d73dc7a1",
