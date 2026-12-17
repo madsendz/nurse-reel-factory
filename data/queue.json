@@ -1,121 +1,5 @@
 [
   {
-    "id": "df6e642c",
-    "slot_key": "2026-12-07 08:00",
-    "slot_iso": "2026-12-07T13:00:00+00:00",
-    "slot_label": "Mon Dec 07, 8:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-laughing-bait",
-    "category": "health_bait",
-    "clip_id": "clip26",
-    "cta": 4,
-    "mode": "exploit",
-    "seconds": 7.8,
-    "status": "approved",
-    "music": {
-      "id": "jamendo-2037757",
-      "title": "Density (Background Ambient Techno)",
-      "creator": "Moonwalk",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/2037757/mp32/",
-      "source": "jamendo",
-      "duration_ms": 272000,
-      "page": "https://www.jamendo.com/track/2037757",
-      "genre": "dance"
-    },
-    "caption": "follow me if you'd rather hear it from a nurse than from the internet 💉\n\ndoing THIS with your partner every night is good for your heart ❤️\n\nlaughing together. that's the secret 😂 follow if you had a different idea\n\neveryday health facts from a nurse 🩺\n\ncomment the one that surprised you 👇",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "952888523126223",
-      "type": "music",
-      "title": "Numb",
-      "artist": "Linkin Park",
-      "link": "https://www.instagram.com/reels/audio/952888523126223/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-07T14:48:49.747674+00:00"
-  },
-  {
-    "id": "fe552675",
-    "slot_key": "2026-12-07 09:30",
-    "slot_iso": "2026-12-07T14:30:00+00:00",
-    "slot_label": "Mon Dec 07, 9:30 AM",
-    "post_type": "regular",
-    "item_id": "nw-wet-dreams",
-    "category": "mens_health",
-    "clip_id": "clip32",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 9.33,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1702676",
-      "title": "Daydream",
-      "creator": "zero-project",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1702676/mp32/",
-      "source": "jamendo",
-      "duration_ms": 258000,
-      "page": "https://www.jamendo.com/track/1702676",
-      "genre": "lounge"
-    },
-    "caption": "the average man thinks THIS stops after puberty 😴\n\nnocturnal emissions can happen at any age, especially after a while without ejaculating. totally normal.\n\nmen's health facts from a nurse 🩺\n\nfollow if you'd rather hear it from a nurse 🩺",
-    "caption_for": "regular",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "2231187643788000",
-      "type": "music",
-      "title": "Hollaback Girl",
-      "artist": "Gwen Stefani",
-      "link": "https://www.instagram.com/reels/audio/2231187643788000/"
-    },
-    "preview": true
-  },
-  {
-    "id": "c1dab46b",
-    "slot_key": "2026-12-07 11:00",
-    "slot_iso": "2026-12-07T16:00:00+00:00",
-    "slot_label": "Mon Dec 07, 11:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-smoking-ed",
-    "category": "mens_health",
-    "clip_id": "clip51",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 11.3,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1917024",
-      "title": "Dorila y Mello",
-      "creator": "Popoi",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1917024/mp32/",
-      "source": "jamendo",
-      "duration_ms": 165000,
-      "page": "https://www.jamendo.com/track/1917024",
-      "genre": "hiphop"
-    },
-    "caption": "follow me if you want more nurse-approved facts like this 🩺\n\nsmoking does THIS to your erections 🚬\n\nsmoking narrows and damages blood vessels, and erections are all about blood flow. men who quit often see improvement.\n\nmen's health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new\n\n#menshealth #healthfacts #nurselexi",
-    "caption_for": "trial",
-    "hashtags": [
-      "#menshealth",
-      "#healthfacts",
-      "#nurselexi"
-    ],
-    "audio": {
-      "audio_id": "2150999229139277",
-      "type": "music",
-      "title": "My Moon My Man",
-      "artist": "speetha",
-      "link": "https://www.instagram.com/reels/audio/2150999229139277/"
-    },
-    "preview": true
-  },
-  {
     "id": "2a87ae6e",
     "slot_key": "2026-12-07 12:00",
     "slot_iso": "2026-12-07T17:00:00+00:00",
@@ -4042,7 +3926,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 6.6,
-    "status": "pending",
+    "status": "posted",
     "music": {
       "id": "jamendo-1961617",
       "title": "Memoirs",
@@ -4069,7 +3953,9 @@
       "artist": "Myuu",
       "link": "https://www.instagram.com/reels/audio/1709843904136723/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-17T16:01:06.235941+00:00",
+    "permalink": "https://www.instagram.com/reel/DhDkLeLKTIo/"
   },
   {
     "id": "0f6c5f8e",
@@ -4083,7 +3969,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 9.16,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1206517",
       "title": "DJ Smallest - Chill",
@@ -4110,21 +3996,22 @@
       "artist": "Peaceful Reveries",
       "link": "https://www.instagram.com/reels/audio/1162230486265554/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-17T16:01:06.235941+00:00"
   },
   {
     "id": "bc272988",
     "slot_key": "2026-12-17 13:00",
     "slot_iso": "2026-12-17T18:00:00+00:00",
     "slot_label": "Thu Dec 17, 1:00 PM",
-    "post_type": "regular",
+    "post_type": "trial",
     "item_id": "nw-chlamydia-silent",
     "category": "sex_ed",
     "clip_id": "clip11",
     "cta": 0,
     "mode": "exploit",
     "seconds": 9.2,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1449270",
       "title": "Distracted",
@@ -4147,7 +4034,8 @@
       "artist": "Kelly Price",
       "link": "https://www.instagram.com/reels/audio/186127715489353/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-17T16:01:06.235941+00:00"
   },
   {
     "id": "698ed871",
@@ -4161,7 +4049,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 11.12,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1529752",
       "title": "PURPLE (PRODBYSVG)",
@@ -4188,7 +4076,8 @@
       "artist": "ACE aqugounk",
       "link": "https://www.instagram.com/reels/audio/1619590552945205/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-17T16:01:06.235941+00:00"
   },
   {
     "id": "48f62b1c",
@@ -4202,7 +4091,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 9.4,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-986521",
       "title": "Springtime",
@@ -4225,7 +4114,8 @@
       "artist": "Travis Scott",
       "link": "https://www.instagram.com/reels/audio/29982976461385866/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-17T16:01:06.235941+00:00"
   },
   {
     "id": "d73dc7a1",
@@ -4239,7 +4129,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 6.6,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1185392",
       "title": "Jingle Bells",
@@ -4262,21 +4152,22 @@
       "artist": "Bianca Case",
       "link": "https://www.instagram.com/reels/audio/888510671021141/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-17T16:01:06.235941+00:00"
   },
   {
     "id": "b35c02ae",
     "slot_key": "2026-12-17 19:30",
     "slot_iso": "2026-12-18T00:30:00+00:00",
     "slot_label": "Thu Dec 17, 7:30 PM",
-    "post_type": "regular",
+    "post_type": "trial",
     "item_id": "nw-coffee-ed",
     "category": "mens_health",
     "clip_id": "clip25",
     "cta": 3,
     "mode": "exploit",
     "seconds": 10.5,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-2290117",
       "title": "Soul Hop Music",
@@ -4303,7 +4194,8 @@
       "artist": "YFN Lucci",
       "link": "https://www.instagram.com/reels/audio/29092244063731898/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-17T16:01:06.235941+00:00"
   },
   {
     "id": "8ca0be52",
