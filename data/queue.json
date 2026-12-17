@@ -1,47 +1,5 @@
 [
   {
-    "id": "2a87ae6e",
-    "slot_key": "2026-12-07 12:00",
-    "slot_iso": "2026-12-07T17:00:00+00:00",
-    "slot_label": "Mon Dec 07, 12:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-clit-nerves",
-    "category": "anatomy",
-    "clip_id": "clip05",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 6.9,
-    "status": "missed",
-    "music": {
-      "id": "jamendo-384173",
-      "title": "Mind drifting back (Leaving paradise)",
-      "creator": "K4MMERER",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/384173/mp32/",
-      "source": "jamendo",
-      "duration_ms": 312000,
-      "page": "https://www.jamendo.com/track/384173",
-      "genre": "lounge"
-    },
-    "caption": "follow me if nobody taught you this in school 📚\n\nmost men don't know THIS about female anatomy 🤯\n\nthe visible tip is only a small part of it. the rest extends inside the body, about 4 inches, which is why so much more than \"one spot\" can feel good.\n\nanatomy facts from a nurse 🩺\n\ncomment if you already knew this 😏\n\n#anatomy #nurselexi #nursetok",
-    "caption_for": "trial",
-    "hashtags": [
-      "#anatomy",
-      "#nurselexi",
-      "#nursetok"
-    ],
-    "audio": {
-      "audio_id": "952888523126223",
-      "type": "music",
-      "title": "Numb",
-      "artist": "Linkin Park",
-      "link": "https://www.instagram.com/reels/audio/952888523126223/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-07T14:48:49.747674+00:00"
-  },
-  {
     "id": "e3a6c699",
     "slot_key": "2026-12-07 13:00",
     "slot_iso": "2026-12-07T18:00:00+00:00",
@@ -3969,7 +3927,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 9.16,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-1206517",
       "title": "DJ Smallest - Chill",
@@ -3997,7 +3955,8 @@
       "link": "https://www.instagram.com/reels/audio/1162230486265554/"
     },
     "preview": true,
-    "decided_at": "2026-12-17T16:01:06.235941+00:00"
+    "decided_at": "2026-12-17T16:01:06.235941+00:00",
+    "permalink": "https://www.instagram.com/reel/DhDw0AzPPKE/"
   },
   {
     "id": "bc272988",
