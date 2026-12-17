@@ -10,12 +10,12 @@ Judged reels: **278** · score = views, followers gained, shares/saves
 | +2.63 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
 | +2.38 | regular | - | 455499 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.32 | trial | - | 830877 | 106 | [pr-women-secretly-attractive](https://www.instagram.com/reel/DeN6oh_CjOO/) | clip71 | 2026-10-08 |
-| +2.13 | trial | - | 292212 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
+| +2.13 | trial | - | 292214 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
 | +2.05 | trial | - | 321098 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
 | +1.87 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
 | +1.78 | regular | - | 527801 | 5226 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
 | +1.71 | regular | - | 567523 | 512 | [nw-notice-first](https://www.instagram.com/reel/DeuU9sEjfCr/) | clip24 | 2026-10-20 |
-| +1.68 | regular | - | 238356 | 56 | [nw-girth-vs-length](https://www.instagram.com/reel/Df5z0M2FQjV/) | clip79 | 2026-11-19 |
+| +1.68 | regular | - | 238359 | 56 | [nw-girth-vs-length](https://www.instagram.com/reel/Df5z0M2FQjV/) | clip79 | 2026-11-19 |
 
 ## Hook styles
 
@@ -31,7 +31,7 @@ Judged reels: **278** · score = views, followers gained, shares/saves
 | what_they_dont_tell | -0.18 | 71 |
 | did_you_know | -0.18 | 5 |
 | here_why_she | -0.20 | 15 |
-| warning_sign | -0.23 | 3 |
+| warning_sign | -0.22 | 3 |
 | bait_reveal | -0.29 | 13 |
 
 ## Categories
@@ -122,7 +122,7 @@ Judged reels: **278** · score = views, followers gained, shares/saves
 | clip69b | -0.23 | 3 |
 | clip13 | -0.23 | 4 |
 | clip41 | -0.24 | 3 |
-| clip39 | -0.26 | 2 |
+| clip39 | -0.25 | 2 |
 | clip44 | -0.26 | 4 |
 | clip46 | -0.31 | 3 |
 | clip72 | -0.31 | 3 |
