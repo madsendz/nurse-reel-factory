@@ -1,42 +1,5 @@
 [
   {
-    "id": "a5820289",
-    "slot_key": "2026-12-06 21:30",
-    "slot_iso": "2026-12-07T02:30:00+00:00",
-    "slot_label": "Sun Dec 06, 9:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-heat-sperm",
-    "category": "mens_health",
-    "clip_id": "clip62",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 11.55,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1395648",
-      "title": "Mission Baby (prod. Suspekt)",
-      "creator": "Aisha Sal Diri",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1395648/mp32/",
-      "source": "jamendo",
-      "duration_ms": 188000,
-      "page": "https://www.jamendo.com/track/1395648",
-      "genre": "rnb"
-    },
-    "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\nyour laptop could be hurting your swimmers 😳\n\nsperm production works best a few degrees below body temperature. the good news is it usually bounces back once the heat stops.\n\nmen's health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1594706651702721",
-      "type": "music",
-      "title": "Overboard x Just a Dream (Deep House)",
-      "artist": "Mashify",
-      "link": "https://www.instagram.com/reels/audio/1594706651702721/"
-    },
-    "preview": true
-  },
-  {
     "id": "df6e642c",
     "slot_key": "2026-12-07 08:00",
     "slot_iso": "2026-12-07T13:00:00+00:00",
@@ -3886,7 +3849,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 12,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-43679",
       "title": "Ocean fantasy",
@@ -3910,7 +3873,8 @@
       "link": "https://www.instagram.com/reels/audio/1594706651702721/"
     },
     "preview": true,
-    "decided_at": "2026-12-16T22:09:55.472525+00:00"
+    "decided_at": "2026-12-16T22:09:55.472525+00:00",
+    "permalink": "https://www.instagram.com/reel/DhCHmawBlJL/"
   },
   {
     "id": "9e6722d2",
