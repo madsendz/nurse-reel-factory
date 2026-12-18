@@ -1,42 +1,5 @@
 [
   {
-    "id": "d4bed8d0",
-    "slot_key": "2026-12-07 19:30",
-    "slot_iso": "2026-12-08T00:30:00+00:00",
-    "slot_label": "Mon Dec 07, 7:30 PM",
-    "post_type": "regular",
-    "item_id": "nw-sleep-t",
-    "category": "mens_health",
-    "clip_id": "clip69c",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 9.97,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1342479",
-      "title": "Breathe",
-      "creator": "Axl &amp; Arth",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1342479/mp32/",
-      "source": "jamendo",
-      "duration_ms": 233000,
-      "page": "https://www.jamendo.com/track/1342479",
-      "genre": "hiphop"
-    },
-    "caption": "skipping sleep does THIS to your testosterone 😴\n\na study of young healthy men found that just one week of short sleep dropped their testosterone 10-15%. protect your sleep.\n\nmen's health facts from a nurse 🩺\n\nfollow if you'd rather hear it from a nurse 🩺",
-    "caption_for": "regular",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1822529622118930",
-      "type": "music",
-      "title": "Okayyy (Solo)",
-      "artist": "Latto",
-      "link": "https://www.instagram.com/reels/audio/1822529622118930/"
-    },
-    "preview": true
-  },
-  {
     "id": "8e981557",
     "slot_key": "2026-12-07 21:30",
     "slot_iso": "2026-12-08T02:30:00+00:00",
@@ -3932,7 +3895,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 10.5,
-    "status": "approved",
+    "status": "posted",
     "music": {
       "id": "jamendo-2290117",
       "title": "Soul Hop Music",
@@ -3960,7 +3923,8 @@
       "link": "https://www.instagram.com/reels/audio/29092244063731898/"
     },
     "preview": true,
-    "decided_at": "2026-12-17T16:01:06.235941+00:00"
+    "decided_at": "2026-12-17T16:01:06.235941+00:00",
+    "permalink": "https://www.instagram.com/reel/DhEensLMMl4/"
   },
   {
     "id": "8ca0be52",
