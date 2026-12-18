@@ -1,83 +1,5 @@
 [
   {
-    "id": "0c6c945f",
-    "slot_key": "2026-12-08 14:30",
-    "slot_iso": "2026-12-08T19:30:00+00:00",
-    "slot_label": "Tue Dec 08, 2:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-cycle-desire",
-    "category": "sex_ed",
-    "clip_id": "clip15",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 5.6,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1179546",
-      "title": "Born Free",
-      "creator": "Pokki DJ",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1179546/mp32/",
-      "source": "jamendo",
-      "duration_ms": 212000,
-      "page": "https://www.jamendo.com/track/1179546",
-      "genre": "dance"
-    },
-    "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\nthe average man doesn't know THIS about her cycle 📅\n\nMany women notice higher desire around ovulation, mid-cycle — which is also the most fertile window. Good to know either way.\n\nthe health class you never got, from a nurse 🩺\n\ncomment if you already knew this 😏",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "552360985884236",
-      "type": "music",
-      "title": "Vice City",
-      "artist": "Neon Dust",
-      "link": "https://www.instagram.com/reels/audio/552360985884236/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-08T14:26:08.768709+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgsy3KBBFhg/"
-  },
-  {
-    "id": "fa132ef1",
-    "slot_key": "2026-12-08 16:00",
-    "slot_iso": "2026-12-08T21:00:00+00:00",
-    "slot_label": "Tue Dec 08, 4:00 PM",
-    "post_type": "trial",
-    "item_id": "pr-avg-man-normal",
-    "category": "sex_ed",
-    "clip_id": "clip58",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 6.17,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1129271",
-      "title": "Energy",
-      "creator": "Pokki DJ",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1129271/mp32/",
-      "source": "jamendo",
-      "duration_ms": 230000,
-      "page": "https://www.jamendo.com/track/1129271",
-      "genre": "electronic"
-    },
-    "caption": "follow me if you learned something new today ✅\n\nthe average man thinks lasting THIS long is normal... it's not 👀\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "786348501796071",
-      "type": "music",
-      "title": "It's Beginning To Look A Lot Like Christmas",
-      "artist": "Bing Crosby, London Symphony Orchestra",
-      "link": "https://www.instagram.com/reels/audio/786348501796071/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-08T14:26:08.768709+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgs7Vn5Dfay/"
-  },
-  {
     "id": "0cc140c4",
     "slot_key": "2026-12-08 17:30",
     "slot_iso": "2026-12-08T22:30:00+00:00",
@@ -3967,7 +3889,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 9.77,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1931328",
       "title": "Dreaming of better days",
@@ -3994,7 +3916,8 @@
       "artist": "Don Toliver",
       "link": "https://www.instagram.com/reels/audio/2994700634226503/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-18T21:51:08.315169+00:00"
   },
   {
     "id": "5b10a0c9",
@@ -4082,7 +4005,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 11.13,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-2315299",
       "title": "Sun",
@@ -4105,7 +4028,8 @@
       "artist": "ACE aqugounk",
       "link": "https://www.instagram.com/reels/audio/1619590552945205/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-18T21:51:08.315169+00:00"
   },
   {
     "id": "450c6273",
