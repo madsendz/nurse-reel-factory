@@ -1,43 +1,5 @@
 [
   {
-    "id": "5a27e558",
-    "slot_key": "2026-12-09 12:00",
-    "slot_iso": "2026-12-09T17:00:00+00:00",
-    "slot_label": "Wed Dec 09, 12:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-penetration-alone",
-    "category": "sex_ed",
-    "clip_id": "clip86",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 6.03,
-    "status": "approved",
-    "music": {
-      "id": "jamendo-2037702",
-      "title": "Nostalgia Drive (Lofi Hip-hop)",
-      "creator": "Moonwalk",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/2037702/mp32/",
-      "source": "jamendo",
-      "duration_ms": 294000,
-      "page": "https://www.jamendo.com/track/2037702",
-      "genre": "lounge"
-    },
-    "caption": "follow me if you learned something new today ✅\n\nmost women CAN'T finish from this alone 👀\n\n✔️ the main event by itself\n✔️ only about 1 in 5 women can\n✔️ most need direct clitoral stimulation\n\nthe health class you never got, from a nurse 🩺\n\ncomment the one that surprised you 👇",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "2150999229139277",
-      "type": "music",
-      "title": "My Moon My Man",
-      "artist": "speetha",
-      "link": "https://www.instagram.com/reels/audio/2150999229139277/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-09T16:08:23.323451+00:00"
-  },
-  {
     "id": "69110321",
     "slot_key": "2026-12-09 13:00",
     "slot_iso": "2026-12-09T18:00:00+00:00",
@@ -3886,7 +3848,7 @@
     "slot_key": "2026-12-19 09:30",
     "slot_iso": "2026-12-19T14:30:00+00:00",
     "slot_label": "Sat Dec 19, 9:30 AM",
-    "post_type": "regular",
+    "post_type": "trial",
     "item_id": "pr-average-size",
     "category": "mens_health",
     "clip_id": "clip69b",
@@ -3916,7 +3878,8 @@
       "artist": "Fleet Foxes",
       "link": "https://www.instagram.com/reels/audio/28873916588887821/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-19T17:49:27.339908+00:00"
   },
   {
     "id": "baee5367",
@@ -4001,14 +3964,14 @@
     "slot_key": "2026-12-19 13:00",
     "slot_iso": "2026-12-19T18:00:00+00:00",
     "slot_label": "Sat Dec 19, 1:00 PM",
-    "post_type": "regular",
+    "post_type": "trial",
     "item_id": "nw-cold-shower-bait",
     "category": "health_bait",
     "clip_id": "clip75",
     "cta": 0,
     "mode": "exploit",
     "seconds": 12,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-20231",
       "title": "Ambient Voyager",
@@ -4031,7 +3994,8 @@
       "artist": "1NOVYX",
       "link": "https://www.instagram.com/reels/audio/1958989035018026/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-19T17:49:27.339908+00:00"
   },
   {
     "id": "8e41cbf2",
@@ -4045,7 +4009,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 7.67,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1206517",
       "title": "DJ Smallest - Chill",
@@ -4068,7 +4032,8 @@
       "artist": "Linkin Park",
       "link": "https://www.instagram.com/reels/audio/952888523126223/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-19T17:49:27.339908+00:00"
   },
   {
     "id": "bdc5ef7f",
@@ -4082,7 +4047,7 @@
     "cta": 3,
     "mode": "exploit",
     "seconds": 6.9,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-367026",
       "title": "Drink's Afterhouse",
@@ -4109,7 +4074,8 @@
       "artist": "Gunna",
       "link": "https://www.instagram.com/reels/audio/29681812238070064/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-19T17:49:27.339908+00:00"
   },
   {
     "id": "ad84aab4",
