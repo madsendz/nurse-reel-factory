@@ -1,42 +1,5 @@
 [
   {
-    "id": "9243f805",
-    "slot_key": "2026-12-09 14:30",
-    "slot_iso": "2026-12-09T19:30:00+00:00",
-    "slot_label": "Wed Dec 09, 2:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-steroids-shrink",
-    "category": "mens_health",
-    "clip_id": "clip69b",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 10.0,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1916401",
-      "title": "RnB Chill Trap",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1916401/mp32/",
-      "source": "jamendo",
-      "duration_ms": 123000,
-      "page": "https://www.jamendo.com/track/1916401",
-      "genre": "hiphop"
-    },
-    "caption": "follow me if nobody taught you this in school 📚\n\nmost men don't know steroids do THIS 🥜📉\n\nAnabolic steroids switch off natural testosterone production, so the testicles shrink and sperm production can stall for a long time.\n\nmen's health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "2231187643788000",
-      "type": "music",
-      "title": "Hollaback Girl",
-      "artist": "Gwen Stefani",
-      "link": "https://www.instagram.com/reels/audio/2231187643788000/"
-    },
-    "preview": true
-  },
-  {
     "id": "188620d0",
     "slot_key": "2026-12-09 16:00",
     "slot_iso": "2026-12-09T21:00:00+00:00",
@@ -3934,7 +3897,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 12,
-    "status": "approved",
+    "status": "missed",
     "music": {
       "id": "jamendo-20231",
       "title": "Ambient Voyager",
