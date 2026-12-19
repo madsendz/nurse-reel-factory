@@ -1,42 +1,5 @@
 [
   {
-    "id": "6024697b",
-    "slot_key": "2026-12-09 17:30",
-    "slot_iso": "2026-12-09T22:30:00+00:00",
-    "slot_label": "Wed Dec 09, 5:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-belly-fat-t",
-    "category": "mens_health",
-    "clip_id": "clip39",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 9.03,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-986521",
-      "title": "Springtime",
-      "creator": "Pokki DJ",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/986521/mp32/",
-      "source": "jamendo",
-      "duration_ms": 232000,
-      "page": "https://www.jamendo.com/track/986521",
-      "genre": "dance"
-    },
-    "caption": "follow me if nobody taught you this in school 📚\n\nthe average man thinks his belly is just a belly 👀\n\nFat tissue contains aromatase, the enzyme that converts testosterone to estrogen. Waist size and T levels move in opposite directions.\n\nmen's health facts from a nurse 🩺\n\ncomment if you already knew this 😏",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1451645629792430",
-      "type": "music",
-      "title": "Feel Alright",
-      "artist": "Rema, Wizkid",
-      "link": "https://www.instagram.com/reels/audio/1451645629792430/"
-    },
-    "preview": true
-  },
-  {
     "id": "1f1396b0",
     "slot_key": "2026-12-09 19:30",
     "slot_iso": "2026-12-10T00:30:00+00:00",
