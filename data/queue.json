@@ -1,42 +1,5 @@
 [
   {
-    "id": "cca6a93e",
-    "slot_key": "2026-12-08 19:30",
-    "slot_iso": "2026-12-09T00:30:00+00:00",
-    "slot_label": "Tue Dec 08, 7:30 PM",
-    "post_type": "regular",
-    "item_id": "nw-plan-b-weight",
-    "category": "sex_ed",
-    "clip_id": "clip70",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 12,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-384090",
-      "title": "Manta-dive",
-      "creator": "K4MMERER",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/384090/mp32/",
-      "source": "jamendo",
-      "duration_ms": 197000,
-      "page": "https://www.jamendo.com/track/384090",
-      "genre": "electronic"
-    },
-    "caption": "plan B may not work as well if you weigh THIS 😳\n\nSome research shows levonorgestrel pills lose effectiveness at higher body weights. Ella or a copper IUD are stronger options — ask a pharmacist.\n\nthe health class you never got, from a nurse 🩺\n\ncomment the one that surprised you 👇",
-    "caption_for": "regular",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1063945633300611",
-      "type": "music",
-      "title": "Don’t Chart (from GTAVI: The Album)",
-      "artist": "Cardi B, Grand Theft Auto VI",
-      "link": "https://www.instagram.com/reels/audio/1063945633300611/"
-    },
-    "preview": true
-  },
-  {
     "id": "4fba3c65",
     "slot_key": "2026-12-08 21:30",
     "slot_iso": "2026-12-09T02:30:00+00:00",
