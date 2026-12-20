@@ -726,5 +726,13 @@
     "tries": 2,
     "ratio": 0.27,
     "reason": "2 tries, 0.3x a typical reel"
+  },
+  "nw-ed-diabetes": {
+    "v": 2,
+    "status": "retired",
+    "since": "2026-12-20T13:01:36.849179+00:00",
+    "tries": 2,
+    "ratio": 0.73,
+    "reason": "2 tries, 0.7x a typical reel"
   }
 }
