@@ -31,7 +31,7 @@ Judged reels: **284** · score = views, followers gained, shares/saves
 | stat_men | -0.15 | 35 |
 | what_they_dont_tell | -0.20 | 72 |
 | here_why_she | -0.21 | 15 |
-| warning_sign | -0.23 | 3 |
+| warning_sign | -0.22 | 3 |
 | bait_reveal | -0.26 | 13 |
 
 ## Categories
@@ -117,7 +117,7 @@ Judged reels: **284** · score = views, followers gained, shares/saves
 | clip42 | -0.18 | 5 |
 | clip80 | -0.18 | 4 |
 | clip28 | -0.19 | 2 |
-| clip38 | -0.21 | 3 |
+| clip38 | -0.20 | 3 |
 | clip53 | -0.22 | 1 |
 | clip21 | -0.23 | 4 |
 | clip13 | -0.23 | 4 |
@@ -125,15 +125,15 @@ Judged reels: **284** · score = views, followers gained, shares/saves
 | clip69b | -0.24 | 3 |
 | clip39 | -0.26 | 2 |
 | clip44 | -0.26 | 4 |
-| clip75 | -0.31 | 3 |
+| clip75 | -0.30 | 3 |
 | clip46 | -0.31 | 3 |
 | clip72 | -0.31 | 3 |
 | clip52 | -0.33 | 4 |
 | clip61 | -0.33 | 4 |
 | clip17 | -0.37 | 2 |
 | clip51 | -0.43 | 4 |
-| clip22 | -0.44 | 4 |
 | clip74 | -0.44 | 3 |
+| clip22 | -0.44 | 4 |
 | clip57 | -0.46 | 3 |
 | clip14 | -0.49 | 4 |
 | clip49 | -0.69 | 4 |

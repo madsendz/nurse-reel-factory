@@ -1,42 +1,5 @@
 [
   {
-    "id": "4e9b3983",
-    "slot_key": "2026-12-10 12:00",
-    "slot_iso": "2026-12-10T17:00:00+00:00",
-    "slot_label": "Thu Dec 10, 12:00 PM",
-    "post_type": "trial",
-    "item_id": "nw-chlamydia-silent",
-    "category": "sex_ed",
-    "clip_id": "clip34",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 10.96,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-2193530",
-      "title": "Dream keeper (dreamy version)",
-      "creator": "zero-project",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/2193530/mp32/",
-      "source": "jamendo",
-      "duration_ms": 304000,
-      "page": "https://www.jamendo.com/track/2193530",
-      "genre": "chillout"
-    },
-    "caption": "follow me if you learned something new today ✅\n\n7 in 10 women with THIS have no symptoms 😶\n\nMost chlamydia infections are silent, and untreated ones can cause permanent fertility damage. Testing is simple.\n\nthe health class you never got, from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1507163888001441",
-      "type": "music",
-      "title": "Make Me Proud (feat. Nicki Minaj)",
-      "artist": "Drake",
-      "link": "https://www.instagram.com/reels/audio/1507163888001441/"
-    },
-    "preview": true
-  },
-  {
     "id": "87664ae6",
     "slot_key": "2026-12-10 13:00",
     "slot_iso": "2026-12-10T18:00:00+00:00",
