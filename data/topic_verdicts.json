@@ -49,11 +49,11 @@
   },
   "nw-kegels-men": {
     "v": 2,
-    "status": "winner",
-    "since": "2026-11-22T22:17:05.121631+00:00",
+    "status": "flagged",
+    "since": "2026-12-20T20:07:13.412098+00:00",
     "tries": 2,
-    "ratio": 7.57,
-    "reason": "a reel with 347,074 views"
+    "ratio": 0,
+    "reason": "flagged by Instagram 2 times — reword it"
   },
   "nw-orgasm-gap": {
     "v": 2,
@@ -281,11 +281,11 @@
   },
   "nw-women-solo": {
     "v": 2,
-    "status": "retired",
-    "since": "2026-11-22T22:17:05.121631+00:00",
+    "status": "flagged",
+    "since": "2026-12-20T20:07:13.412098+00:00",
     "tries": 2,
-    "ratio": 0.92,
-    "reason": "2 tries, 0.9x a typical reel"
+    "ratio": 0,
+    "reason": "flagged by Instagram 2 times — reword it"
   },
   "nw-swimmer-nutrients": {
     "v": 2,

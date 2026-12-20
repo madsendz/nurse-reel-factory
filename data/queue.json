@@ -1,82 +1,5 @@
 [
   {
-    "id": "87664ae6",
-    "slot_key": "2026-12-10 13:00",
-    "slot_iso": "2026-12-10T18:00:00+00:00",
-    "slot_label": "Thu Dec 10, 1:00 PM",
-    "post_type": "regular",
-    "item_id": "nw-night-erections",
-    "category": "mens_health",
-    "clip_id": "clip60",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 5.46,
-    "status": "missed",
-    "music": {
-      "id": "jamendo-1930818",
-      "title": "Wonderful Time",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1930818/mp32/",
-      "source": "jamendo",
-      "duration_ms": 132000,
-      "page": "https://www.jamendo.com/track/1930818",
-      "genre": "electronic"
-    },
-    "caption": "men get THIS many erections every night 😴\n\nNighttime erections are your body's maintenance check — 3 to 5 a night is normal. If they stop, it's worth telling a doctor.\n\nmen's health facts from a nurse 🩺\n\nfollow if you'd rather hear it from a nurse 🩺",
-    "caption_for": "regular",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1063945633300611",
-      "type": "music",
-      "title": "Don’t Chart (from GTAVI: The Album)",
-      "artist": "Cardi B, Grand Theft Auto VI",
-      "link": "https://www.instagram.com/reels/audio/1063945633300611/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-10T16:01:23.988877+00:00"
-  },
-  {
-    "id": "ff45155e",
-    "slot_key": "2026-12-10 14:30",
-    "slot_iso": "2026-12-10T19:30:00+00:00",
-    "slot_label": "Thu Dec 10, 2:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-boxers-briefs",
-    "category": "mens_health",
-    "clip_id": "clip35",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 7.35,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1892348",
-      "title": "Georgetown Cafe",
-      "creator": "Popoi",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1892348/mp32/",
-      "source": "jamendo",
-      "duration_ms": 148000,
-      "page": "https://www.jamendo.com/track/1892348",
-      "genre": "hiphop"
-    },
-    "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\nboxers vs briefs actually MATTERS 🩲\n\nlooser underwear keeps the temperature down, which is what sperm production needs. a small swap if you're trying for a baby.\n\nmen's health facts from a nurse 🩺\n\ncomment if you already knew this 😏",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1105832515616055",
-      "type": "music",
-      "title": "Go Easy (from GTAVI: The Album)",
-      "artist": "Dua Lipa, Grand Theft Auto VI",
-      "link": "https://www.instagram.com/reels/audio/1105832515616055/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-10T16:01:23.988877+00:00",
-    "permalink": "https://www.instagram.com/reel/Dgx69E7MkfW/"
-  },
-  {
     "id": "e4e15d54",
     "slot_key": "2026-12-10 16:00",
     "slot_iso": "2026-12-10T21:00:00+00:00",
@@ -3960,7 +3883,8 @@
       "link": "https://www.instagram.com/reels/audio/1451645629792430/"
     },
     "preview": true,
-    "decided_at": "2026-12-20T12:11:06.645205+00:00"
+    "decided_at": "2026-12-20T12:11:06.645205+00:00",
+    "post_now": true
   },
   {
     "id": "fabdc6ea",
@@ -3974,7 +3898,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 9.33,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1926722",
       "title": "Mera - Downtempo version (feat. Dia Yiannopoulou)",
@@ -3997,7 +3921,8 @@
       "artist": "Myuu",
       "link": "https://www.instagram.com/reels/audio/1709843904136723/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-20T20:10:19.601230+00:00"
   },
   {
     "id": "ad2bb0fc",
