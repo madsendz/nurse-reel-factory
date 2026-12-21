@@ -1,15 +1,15 @@
 # Nurse Reel Factory — performance report
 
-Judged reels: **285** · score = views, followers gained, shares/saves
+Judged reels: **286** · score = views, followers gained, shares/saves
 
 ## Top reels
 
 | Score | Type | Follows | Views | Shares | Topic | Clip | Posted |
 |---|---|---|---|---|---|---|---|
 | +3.33 | trial | - | 1443050 | 28913 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
-| +2.66 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
-| +2.35 | regular | - | 455638 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
-| +2.34 | trial | - | 830877 | 106 | [pr-women-secretly-attractive](https://www.instagram.com/reel/DeN6oh_CjOO/) | clip71 | 2026-10-08 |
+| +2.67 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
+| +2.35 | trial | - | 830877 | 106 | [pr-women-secretly-attractive](https://www.instagram.com/reel/DeN6oh_CjOO/) | clip71 | 2026-10-08 |
+| +2.35 | regular | - | 455646 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.17 | trial | - | 292217 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
 | +2.09 | trial | - | 321098 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
 | +1.89 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
@@ -28,7 +28,7 @@ Judged reels: **285** · score = views, followers gained, shares/saves
 | average_man_thinks | -0.02 | 52 |
 | did_you_know | -0.10 | 5 |
 | average_stat | -0.11 | 23 |
-| stat_men | -0.15 | 35 |
+| stat_men | -0.13 | 36 |
 | what_they_dont_tell | -0.20 | 73 |
 | here_why_she | -0.20 | 15 |
 | warning_sign | -0.22 | 3 |
@@ -41,7 +41,7 @@ Judged reels: **285** · score = views, followers gained, shares/saves
 | sexual_wellness | +0.04 | 64 |
 | sex_ed | +0.00 | 73 |
 | mens_health | -0.13 | 126 |
-| anatomy | -0.20 | 5 |
+| anatomy | -0.14 | 6 |
 | health_bait | -0.24 | 17 |
 
 ## Clips
@@ -50,7 +50,7 @@ Judged reels: **285** · score = views, followers gained, shares/saves
 |---|---|---|
 | clip79 | +0.77 | 2 |
 | clip56 | +0.51 | 4 |
-| clip85 | +0.48 | 4 |
+| clip85 | +0.49 | 4 |
 | clip62 | +0.43 | 2 |
 | clip24 | +0.42 | 3 |
 | clip59 | +0.41 | 3 |
@@ -89,7 +89,7 @@ Judged reels: **285** · score = views, followers gained, shares/saves
 | clip18 | -0.02 | 3 |
 | clip09 | -0.04 | 4 |
 | clip64 | -0.04 | 2 |
-| clip36 | -0.04 | 4 |
+| clip36 | -0.05 | 4 |
 | clip16 | -0.05 | 3 |
 | clip11 | -0.05 | 1 |
 | clip48 | -0.05 | 2 |
@@ -102,8 +102,8 @@ Judged reels: **285** · score = views, followers gained, shares/saves
 | clip43 | -0.11 | 2 |
 | clip69c | -0.12 | 3 |
 | clip05 | -0.12 | 1 |
-| clip45 | -0.13 | 3 |
 | clip58 | -0.13 | 5 |
+| clip45 | -0.13 | 3 |
 | clip76 | -0.14 | 2 |
 | clip83 | -0.15 | 4 |
 | clip01 | -0.15 | 1 |
@@ -120,29 +120,29 @@ Judged reels: **285** · score = views, followers gained, shares/saves
 | clip53 | -0.21 | 1 |
 | clip21 | -0.22 | 4 |
 | clip13 | -0.22 | 4 |
+| clip14 | -0.23 | 4 |
 | clip69b | -0.23 | 3 |
 | clip41 | -0.23 | 3 |
-| clip44 | -0.26 | 4 |
 | clip39 | -0.26 | 2 |
+| clip44 | -0.26 | 4 |
 | clip75 | -0.30 | 3 |
-| clip72 | -0.31 | 3 |
 | clip46 | -0.31 | 3 |
-| clip52 | -0.32 | 4 |
+| clip72 | -0.31 | 3 |
 | clip61 | -0.32 | 4 |
-| clip14 | -0.36 | 3 |
+| clip52 | -0.32 | 4 |
 | clip17 | -0.36 | 2 |
 | clip12 | -0.37 | 4 |
 | clip51 | -0.42 | 4 |
 | clip22 | -0.43 | 4 |
 | clip74 | -0.44 | 3 |
 | clip57 | -0.46 | 3 |
-| clip49 | -0.68 | 4 |
+| clip49 | -0.69 | 4 |
 
 ## CTAs
 
 | Value | Strength | Reels |
 |---|---|---|
-| 0 | +0.01 | 92 |
+| 0 | +0.01 | 93 |
 | 5 | -0.00 | 40 |
 | 1 | -0.11 | 74 |
 | 3 | -0.13 | 33 |
@@ -152,5 +152,5 @@ Judged reels: **285** · score = views, followers gained, shares/saves
 ## Weakest recent reels
 
 - nw-women-testosterone (-1.73)
-- nw-online-not-normal (-1.96)
-- nw-vibrators (-2.02)
+- nw-online-not-normal (-1.97)
+- nw-vibrators (-2.03)

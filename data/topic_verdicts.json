@@ -734,5 +734,13 @@
     "tries": 2,
     "ratio": 0.73,
     "reason": "2 tries, 0.7x a typical reel"
+  },
+  "nw-clit-nerves": {
+    "v": 2,
+    "status": "winner",
+    "since": "2026-12-21T00:18:31.087607+00:00",
+    "tries": 1,
+    "ratio": 2.64,
+    "reason": "2.6x a typical reel"
   }
 }
