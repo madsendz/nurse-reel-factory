@@ -49,7 +49,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | Value | Strength | Reels |
 |---|---|---|
 | clip79 | +0.76 | 2 |
-| clip56 | +0.51 | 4 |
+| clip56 | +0.50 | 4 |
 | clip85 | +0.48 | 4 |
 | clip62 | +0.43 | 2 |
 | clip24 | +0.42 | 3 |
