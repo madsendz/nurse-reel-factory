@@ -1,121 +1,5 @@
 [
   {
-    "id": "ce291c68",
-    "slot_key": "2026-12-11 08:00",
-    "slot_iso": "2026-12-11T13:00:00+00:00",
-    "slot_label": "Fri Dec 11, 8:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-size-satisfaction",
-    "category": "mens_health",
-    "clip_id": "clip81",
-    "cta": 2,
-    "mode": "exploit",
-    "seconds": 9.77,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1129271",
-      "title": "Energy",
-      "creator": "Pokki DJ",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1129271/mp32/",
-      "source": "jamendo",
-      "duration_ms": 230000,
-      "page": "https://www.jamendo.com/track/1129271",
-      "genre": "electronic"
-    },
-    "caption": "follow me if you want more nurse-approved facts like this 🩺\n\nthe average man thinks size is what she cares about 👀\n\n✔️ in a survey of 26,000 women, 85% were happy with their partner's size\n✔️ but only 55% of men were happy with their OWN\n✔️ he worries about it way more than she does\n\nmen's health facts from a nurse 🩺\n\ncomment if you already knew this 😏",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1892027292014627",
-      "type": "music",
-      "title": "LUV DAT. ft. Belly Gang Kushington & Breskii.",
-      "artist": "YFN Lucci, Belly Gang Kushington, Breskii",
-      "link": "https://www.instagram.com/reels/audio/1892027292014627/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-11T14:35:43.364174+00:00",
-    "post_now": true,
-    "permalink": "https://www.instagram.com/reel/Dgz9z0MNiiX/"
-  },
-  {
-    "id": "c624e826",
-    "slot_key": "2026-12-11 09:30",
-    "slot_iso": "2026-12-11T14:30:00+00:00",
-    "slot_label": "Fri Dec 11, 9:30 AM",
-    "post_type": "regular",
-    "item_id": "nw-masturbation-t",
-    "category": "mens_health",
-    "clip_id": "clip48",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 7.85,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1342479",
-      "title": "Breathe",
-      "creator": "Axl &amp; Arth",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1342479/mp32/",
-      "source": "jamendo",
-      "duration_ms": 233000,
-      "page": "https://www.jamendo.com/track/1342479",
-      "genre": "electronic"
-    },
-    "caption": "the average man thinks THIS drains his testosterone 👀\n\nmasturbation doesn't drain your testosterone or permanently lower your levels.\n\nmen's health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "regular",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "29681812238070064",
-      "type": "music",
-      "title": "COUNT UP",
-      "artist": "Gunna",
-      "link": "https://www.instagram.com/reels/audio/29681812238070064/"
-    },
-    "preview": true
-  },
-  {
-    "id": "40c6b169",
-    "slot_key": "2026-12-11 11:00",
-    "slot_iso": "2026-12-11T16:00:00+00:00",
-    "slot_label": "Fri Dec 11, 11:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-women-testosterone",
-    "category": "anatomy",
-    "clip_id": "clip63",
-    "cta": 2,
-    "mode": "exploit",
-    "seconds": 9.46,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-2026412",
-      "title": "In For Future Bass",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/2026412/mp32/",
-      "source": "jamendo",
-      "duration_ms": 105000,
-      "page": "https://www.jamendo.com/track/2026412",
-      "genre": "rnb"
-    },
-    "caption": "follow me if nobody taught you this in school 📚\n\nwomen have testosterone too 👀\n\n✔️ way less than men, but it matters\n✔️ it's part of what drives HER desire\n✔️ and it drops with age and some medications\n\nanatomy facts from a nurse 🩺\n\ncomment if you already knew this 😏",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "952888523126223",
-      "type": "music",
-      "title": "Numb",
-      "artist": "Linkin Park",
-      "link": "https://www.instagram.com/reels/audio/952888523126223/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-11T14:35:43.364174+00:00",
-    "permalink": "https://www.instagram.com/reel/Dg0IW4LpLxN/"
-  },
-  {
     "id": "2c038542",
     "slot_key": "2026-12-11 12:00",
     "slot_iso": "2026-12-11T17:00:00+00:00",
@@ -4042,14 +3926,14 @@
     "slot_key": "2026-12-21 09:30",
     "slot_iso": "2026-12-21T14:30:00+00:00",
     "slot_label": "Mon Dec 21, 9:30 AM",
-    "post_type": "regular",
+    "post_type": "trial",
     "item_id": "nw-shaving-sti",
     "category": "sex_ed",
     "clip_id": "clip07",
     "cta": 5,
     "mode": "exploit",
     "seconds": 10.4,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-2275017",
       "title": "La luna",
@@ -4076,7 +3960,8 @@
       "artist": "Fleet Foxes",
       "link": "https://www.instagram.com/reels/audio/28873916588887821/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-21T16:19:06.604552+00:00"
   },
   {
     "id": "767781ad",
@@ -4090,7 +3975,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 7.93,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-451219",
       "title": "cago musica",
@@ -4113,7 +3998,9 @@
       "artist": "Playboi Carti",
       "link": "https://www.instagram.com/reels/audio/960749826827858/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-21T16:19:06.604552+00:00",
+    "post_now": true
   },
   {
     "id": "c13ca62c",
@@ -4127,7 +4014,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 6.5,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1702676",
       "title": "Daydream",
@@ -4154,7 +4041,8 @@
       "artist": "The Kid LAROI",
       "link": "https://www.instagram.com/reels/audio/1913921176646293/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-21T16:22:46.874256+00:00"
   },
   {
     "id": "fd819464",
