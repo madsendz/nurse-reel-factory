@@ -9,7 +9,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | +3.34 | trial | - | 1443050 | 28913 | [pr-period-sex](https://www.instagram.com/reel/DfAIpEVFXGV/) | clip79 | 2026-10-27 |
 | +2.67 | trial | - | 1416154 | 53265 | [pr-period-sex](https://www.instagram.com/reel/DeXeH87jEjE/) | clip56 | 2026-10-11 |
 | +2.35 | trial | - | 830877 | 106 | [pr-women-secretly-attractive](https://www.instagram.com/reel/DeN6oh_CjOO/) | clip71 | 2026-10-08 |
-| +2.34 | regular | - | 455695 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
+| +2.34 | regular | - | 455699 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.18 | trial | - | 292217 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
 | +2.10 | trial | - | 321098 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
 | +1.89 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
@@ -50,7 +50,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 |---|---|---|
 | clip79 | +0.75 | 2 |
 | clip56 | +0.50 | 4 |
-| clip85 | +0.48 | 4 |
+| clip85 | +0.47 | 4 |
 | clip62 | +0.42 | 2 |
 | clip24 | +0.41 | 3 |
 | clip59 | +0.40 | 3 |
@@ -59,7 +59,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip81 | +0.33 | 6 |
 | clip37 | +0.32 | 5 |
 | clip34 | +0.26 | 3 |
-| clip88 | +0.24 | 2 |
+| clip88 | +0.23 | 2 |
 | clip08 | +0.21 | 4 |
 | clip29 | +0.19 | 1 |
 | clip23 | +0.17 | 2 |
@@ -125,7 +125,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip69b | -0.23 | 3 |
 | clip39 | -0.25 | 2 |
 | clip44 | -0.26 | 4 |
-| clip75 | -0.30 | 3 |
+| clip75 | -0.29 | 3 |
 | clip46 | -0.30 | 3 |
 | clip72 | -0.30 | 3 |
 | clip61 | -0.32 | 4 |
@@ -133,7 +133,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip17 | -0.36 | 2 |
 | clip12 | -0.36 | 4 |
 | clip51 | -0.42 | 4 |
-| clip22 | -0.43 | 4 |
+| clip22 | -0.42 | 4 |
 | clip74 | -0.43 | 3 |
 | clip57 | -0.45 | 3 |
 | clip49 | -0.68 | 4 |
