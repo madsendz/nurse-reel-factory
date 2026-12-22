@@ -1,83 +1,5 @@
 [
   {
-    "id": "23d52143",
-    "slot_key": "2026-12-12 08:00",
-    "slot_iso": "2026-12-12T13:00:00+00:00",
-    "slot_label": "Sat Dec 12, 8:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-cycling-numb",
-    "category": "mens_health",
-    "clip_id": "clip38",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 8.88,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1589253",
-      "title": "197-s8rec",
-      "creator": "orangeicebear",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1589253/mp32/",
-      "source": "jamendo",
-      "duration_ms": 688000,
-      "page": "https://www.jamendo.com/track/1589253",
-      "genre": "trap"
-    },
-    "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\ncycling can make THIS go numb 🚴😳\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "29982976461385866",
-      "type": "music",
-      "title": "Burn This Shit Down",
-      "artist": "Travis Scott",
-      "link": "https://www.instagram.com/reels/audio/29982976461385866/"
-    },
-    "preview": true
-  },
-  {
-    "id": "a1d00511",
-    "slot_key": "2026-12-12 09:30",
-    "slot_iso": "2026-12-12T14:30:00+00:00",
-    "slot_label": "Sat Dec 12, 9:30 AM",
-    "post_type": "regular",
-    "item_id": "nw-condom-expiry",
-    "category": "sex_ed",
-    "clip_id": "clip86",
-    "cta": 3,
-    "mode": "exploit",
-    "seconds": 6.03,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1096",
-      "title": "Lullaby",
-      "creator": "Religionnaire",
-      "license": "by",
-      "license_version": "2.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1096/mp32/",
-      "source": "jamendo",
-      "duration_ms": 749000,
-      "page": "https://www.jamendo.com/track/1096",
-      "genre": "electronic"
-    },
-    "caption": "the average man never checks THIS on a condom 👀\n\nfollow for more nurse-approved facts 🩺\n\n#sexed #healthfacts #nursetok",
-    "caption_for": "regular",
-    "hashtags": [
-      "#sexed",
-      "#healthfacts",
-      "#nursetok"
-    ],
-    "audio": {
-      "audio_id": "1772170784474361",
-      "type": "music",
-      "title": "My Moon My Man",
-      "artist": "FINNEAS",
-      "link": "https://www.instagram.com/reels/audio/1772170784474361/"
-    },
-    "preview": true
-  },
-  {
     "id": "0b51d321",
     "slot_key": "2026-12-12 11:00",
     "slot_iso": "2026-12-12T16:00:00+00:00",
@@ -4052,7 +3974,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 12,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-2026412",
       "title": "In For Future Bass",
@@ -4075,7 +3997,8 @@
       "artist": "Travis Scott",
       "link": "https://www.instagram.com/reels/audio/29982976461385866/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-22T15:22:19.237614+00:00"
   },
   {
     "id": "88f09047",
@@ -4089,7 +4012,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 7.67,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1362049",
       "title": "Technology Trap (Underscore)",
@@ -4112,7 +4035,8 @@
       "artist": "Mashify",
       "link": "https://www.instagram.com/reels/audio/1594706651702721/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-22T15:22:19.237614+00:00"
   },
   {
     "id": "495641f3",
@@ -4126,7 +4050,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 6.47,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1370237",
       "title": "fackoff7 -- Incoming Call",
@@ -4149,7 +4073,8 @@
       "artist": "Mashify",
       "link": "https://www.instagram.com/reels/audio/1594706651702721/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-22T15:22:19.237614+00:00"
   },
   {
     "id": "85dab15b",
@@ -4200,7 +4125,7 @@
     "cta": 0,
     "mode": "exploit",
     "seconds": 4.33,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1425067",
       "title": "bugattibughatti",
@@ -4223,7 +4148,8 @@
       "artist": "Neon Dust",
       "link": "https://www.instagram.com/reels/audio/552360985884236/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-22T15:22:19.237614+00:00"
   },
   {
     "id": "f69ad3f6",
@@ -4348,7 +4274,7 @@
     "cta": 4,
     "mode": "exploit",
     "seconds": 10.0,
-    "status": "pending",
+    "status": "skipped",
     "music": {
       "id": "jamendo-2342433",
       "title": "Digitalz Un-Alone by Steven Booth",
@@ -4375,7 +4301,11 @@
       "artist": "Mashify",
       "link": "https://www.instagram.com/reels/audio/1594706651702721/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-22T15:22:19.237614+00:00",
+    "redo": "new_clip",
+    "needs_replacement": false,
+    "replaced_by": "644b2240"
   },
   {
     "id": "9a94c98a",
@@ -5132,5 +5062,43 @@
       "link": "https://www.instagram.com/reels/audio/1892027292014627/"
     },
     "preview": true
+  },
+  {
+    "id": "644b2240",
+    "slot_key": "2026-12-22 21:30",
+    "slot_iso": "2026-12-23T02:30:00+00:00",
+    "slot_label": "Tue Dec 22, 9:30 PM",
+    "post_type": "trial",
+    "item_id": "nw-prostate-21",
+    "category": "mens_health",
+    "clip_id": "clip86",
+    "cta": 0,
+    "mode": "exploit",
+    "seconds": 6.03,
+    "status": "pending",
+    "music": {
+      "id": "jamendo-1476526",
+      "title": "Jazzy Beat",
+      "creator": "Alexander Blu",
+      "license": "by",
+      "license_version": "3.0",
+      "url": "https://prod-1.storage.jamendo.com/download/track/1476526/mp32/",
+      "source": "jamendo",
+      "duration_ms": 163000,
+      "page": "https://www.jamendo.com/track/1476526",
+      "genre": "lounge"
+    },
+    "caption": "follow me if you want more nurse-approved facts like this 🩺\n\ndoing THIS often may lower prostate cancer risk 👀\n\nmen who ejaculated 21 or more times a month had a lower risk of prostate cancer than men who did 4 to 7 times. doctor's orders? 😏\n\nmen's health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
+    "caption_for": "trial",
+    "hashtags": [],
+    "audio": {
+      "audio_id": "786348501796071",
+      "type": "music",
+      "title": "It's Beginning To Look A Lot Like Christmas",
+      "artist": "Bing Crosby, London Symphony Orchestra",
+      "link": "https://www.instagram.com/reels/audio/786348501796071/"
+    },
+    "preview": true,
+    "replaces": "93edc6a9"
   }
 ]
