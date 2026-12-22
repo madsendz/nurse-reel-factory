@@ -21,28 +21,28 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 
 | Value | Strength | Reels |
 |---|---|---|
-| secret_list | +0.34 | 30 |
+| secret_list | +0.33 | 30 |
 | hack_steps | +0.11 | 23 |
-| stat_reveal | +0.09 | 10 |
+| stat_reveal | +0.08 | 10 |
 | myth_vs_fact | +0.02 | 3 |
-| average_man_thinks | -0.01 | 52 |
-| did_you_know | -0.09 | 5 |
+| average_man_thinks | +0.01 | 52 |
+| did_you_know | -0.10 | 5 |
 | average_stat | -0.11 | 23 |
 | stat_men | -0.15 | 37 |
 | what_they_dont_tell | -0.20 | 73 |
 | here_why_she | -0.20 | 15 |
 | warning_sign | -0.21 | 3 |
-| bait_reveal | -0.25 | 13 |
+| bait_reveal | -0.26 | 13 |
 
 ## Categories
 
 | Value | Strength | Reels |
 |---|---|---|
-| sexual_wellness | +0.05 | 64 |
-| sex_ed | +0.00 | 73 |
+| sexual_wellness | +0.04 | 64 |
+| sex_ed | -0.00 | 73 |
+| mens_health | -0.12 | 127 |
 | anatomy | -0.13 | 6 |
-| mens_health | -0.13 | 127 |
-| health_bait | -0.23 | 17 |
+| health_bait | -0.24 | 17 |
 
 ## Clips
 
@@ -51,11 +51,11 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip79 | +0.76 | 2 |
 | clip56 | +0.50 | 4 |
 | clip85 | +0.48 | 4 |
-| clip62 | +0.43 | 2 |
+| clip62 | +0.42 | 2 |
 | clip24 | +0.42 | 3 |
 | clip59 | +0.41 | 3 |
 | clip07 | +0.39 | 3 |
-| clip63 | +0.35 | 4 |
+| clip63 | +0.34 | 4 |
 | clip81 | +0.34 | 6 |
 | clip37 | +0.32 | 5 |
 | clip34 | +0.26 | 3 |
@@ -64,93 +64,93 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip29 | +0.19 | 1 |
 | clip23 | +0.18 | 2 |
 | clip87 | +0.17 | 4 |
-| clip67 | +0.17 | 2 |
-| clip19 | +0.17 | 2 |
+| clip67 | +0.16 | 2 |
+| clip19 | +0.16 | 2 |
 | clip04 | +0.16 | 5 |
-| clip03 | +0.14 | 4 |
+| clip03 | +0.13 | 4 |
 | clip06 | +0.13 | 4 |
 | clip26 | +0.12 | 4 |
 | clip68 | +0.11 | 2 |
 | clip70 | +0.10 | 2 |
 | clip60 | +0.09 | 4 |
-| clip30 | +0.09 | 3 |
+| clip30 | +0.08 | 3 |
 | clip40 | +0.08 | 3 |
-| clip47 | +0.06 | 5 |
 | clip71 | +0.05 | 5 |
-| clip31 | +0.04 | 4 |
-| clip02 | +0.04 | 5 |
+| clip47 | +0.05 | 5 |
+| clip02 | +0.05 | 5 |
 | clip66 | +0.04 | 3 |
+| clip31 | +0.04 | 4 |
 | clip32 | +0.04 | 2 |
-| clip84 | +0.01 | 4 |
+| clip84 | +0.02 | 4 |
+| clip15 | +0.01 | 3 |
 | clip27 | +0.01 | 3 |
-| clip86 | +0.01 | 3 |
+| clip86 | -0.00 | 3 |
 | clip55 | -0.01 | 4 |
 | clip65 | -0.01 | 1 |
 | clip18 | -0.02 | 3 |
 | clip09 | -0.03 | 4 |
 | clip64 | -0.04 | 2 |
-| clip36 | -0.04 | 4 |
-| clip16 | -0.04 | 3 |
+| clip36 | -0.05 | 4 |
+| clip16 | -0.05 | 3 |
 | clip11 | -0.05 | 1 |
 | clip48 | -0.05 | 2 |
 | clip77 | -0.06 | 3 |
 | clip89 | -0.07 | 4 |
 | clip73 | -0.08 | 2 |
 | clip82 | -0.09 | 5 |
-| clip54 | -0.11 | 2 |
+| clip45 | -0.11 | 3 |
 | clip43 | -0.11 | 2 |
-| clip69c | -0.12 | 3 |
+| clip54 | -0.11 | 2 |
 | clip05 | -0.12 | 1 |
+| clip69c | -0.12 | 3 |
 | clip58 | -0.13 | 5 |
-| clip45 | -0.13 | 3 |
-| clip76 | -0.13 | 2 |
-| clip83 | -0.15 | 4 |
+| clip76 | -0.14 | 2 |
 | clip01 | -0.15 | 1 |
+| clip83 | -0.15 | 4 |
 | clip35 | -0.15 | 4 |
-| clip15 | -0.15 | 3 |
-| clip50 | -0.16 | 3 |
 | clip33 | -0.16 | 5 |
+| clip50 | -0.16 | 3 |
 | clip80 | -0.16 | 4 |
-| clip69a | -0.16 | 3 |
-| clip10 | -0.17 | 1 |
+| clip10 | -0.16 | 1 |
 | clip42 | -0.17 | 5 |
+| clip69a | -0.17 | 3 |
+| clip25 | -0.18 | 6 |
 | clip28 | -0.18 | 2 |
-| clip25 | -0.19 | 6 |
 | clip38 | -0.20 | 3 |
+| clip14 | -0.21 | 4 |
 | clip53 | -0.21 | 1 |
 | clip21 | -0.22 | 4 |
 | clip13 | -0.22 | 4 |
-| clip14 | -0.23 | 4 |
 | clip41 | -0.23 | 3 |
 | clip69b | -0.23 | 3 |
-| clip44 | -0.25 | 4 |
 | clip39 | -0.25 | 2 |
+| clip44 | -0.26 | 4 |
 | clip75 | -0.30 | 3 |
 | clip46 | -0.30 | 3 |
 | clip72 | -0.30 | 3 |
 | clip61 | -0.32 | 4 |
 | clip52 | -0.32 | 4 |
-| clip17 | -0.36 | 2 |
 | clip12 | -0.36 | 4 |
+| clip17 | -0.36 | 2 |
 | clip51 | -0.42 | 4 |
 | clip22 | -0.43 | 4 |
 | clip74 | -0.43 | 3 |
 | clip57 | -0.45 | 3 |
-| clip49 | -0.68 | 4 |
+| clip49 | -0.69 | 4 |
 
 ## CTAs
 
 | Value | Strength | Reels |
 |---|---|---|
-| 0 | +0.02 | 93 |
-| 5 | +0.00 | 40 |
+| 0 | +0.03 | 93 |
+| 5 | -0.01 | 40 |
 | 1 | -0.11 | 74 |
 | 3 | -0.15 | 34 |
-| 2 | -0.15 | 38 |
+| 2 | -0.16 | 38 |
 | 4 | -0.28 | 8 |
 
 ## Weakest recent reels
 
 - nw-women-testosterone (-1.73)
-- nw-online-not-normal (-1.97)
-- nw-vibrators (-2.03)
+- nw-online-not-normal (-1.98)
+- nw-vibrators (-2.04)
