@@ -38,7 +38,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 
 | Value | Strength | Reels |
 |---|---|---|
-| sexual_wellness | +0.04 | 64 |
+| sexual_wellness | +0.05 | 64 |
 | sex_ed | -0.00 | 73 |
 | anatomy | -0.12 | 6 |
 | mens_health | -0.12 | 127 |
@@ -58,7 +58,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip63 | +0.33 | 4 |
 | clip81 | +0.33 | 6 |
 | clip37 | +0.32 | 5 |
-| clip34 | +0.26 | 3 |
+| clip34 | +0.27 | 3 |
 | clip88 | +0.23 | 2 |
 | clip08 | +0.20 | 4 |
 | clip29 | +0.19 | 1 |
@@ -66,7 +66,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip87 | +0.17 | 4 |
 | clip67 | +0.16 | 2 |
 | clip19 | +0.16 | 2 |
-| clip04 | +0.16 | 5 |
+| clip04 | +0.15 | 5 |
 | clip06 | +0.14 | 4 |
 | clip03 | +0.13 | 4 |
 | clip26 | +0.11 | 4 |
@@ -136,7 +136,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip22 | -0.42 | 4 |
 | clip74 | -0.42 | 3 |
 | clip57 | -0.44 | 3 |
-| clip49 | -0.68 | 4 |
+| clip49 | -0.67 | 4 |
 
 ## CTAs
 
