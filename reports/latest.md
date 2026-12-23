@@ -108,15 +108,15 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip01 | -0.15 | 1 |
 | clip83 | -0.15 | 4 |
 | clip35 | -0.15 | 4 |
-| clip33 | -0.16 | 5 |
 | clip50 | -0.16 | 3 |
+| clip33 | -0.16 | 5 |
 | clip10 | -0.16 | 1 |
 | clip80 | -0.16 | 4 |
 | clip42 | -0.17 | 5 |
 | clip69a | -0.17 | 3 |
 | clip25 | -0.18 | 6 |
 | clip28 | -0.18 | 2 |
-| clip38 | -0.20 | 3 |
+| clip38 | -0.19 | 3 |
 | clip14 | -0.20 | 4 |
 | clip53 | -0.21 | 1 |
 | clip13 | -0.22 | 4 |
