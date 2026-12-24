@@ -1,124 +1,5 @@
 [
   {
-    "id": "4e02dd3a",
-    "slot_key": "2026-12-14 08:00",
-    "slot_iso": "2026-12-14T13:00:00+00:00",
-    "slot_label": "Mon Dec 14, 8:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-heat-sperm",
-    "category": "mens_health",
-    "clip_id": "clip23",
-    "cta": 2,
-    "mode": "exploit",
-    "seconds": 10.03,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1961617",
-      "title": "Memoirs",
-      "creator": "John Vanick",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1961617/mp32/",
-      "source": "jamendo",
-      "duration_ms": 341000,
-      "page": "https://www.jamendo.com/track/1961617",
-      "genre": "dance"
-    },
-    "caption": "follow me if you want the facts your doctor doesn't have time for 🩺\n\nyour laptop could be hurting your swimmers 😳\n\nsperm production works best a few degrees below body temperature. the good news is it usually bounces back once the heat stops.\n\nmen's health facts from a nurse 🩺\n\ncomment if you already knew this 😏",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "2387834618643651",
-      "type": "music",
-      "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
-      "artist": "Don Toliver",
-      "link": "https://www.instagram.com/reels/audio/2387834618643651/"
-    },
-    "preview": true
-  },
-  {
-    "id": "823d8897",
-    "slot_key": "2026-12-14 09:30",
-    "slot_iso": "2026-12-14T14:30:00+00:00",
-    "slot_label": "Mon Dec 14, 9:30 AM",
-    "post_type": "regular",
-    "item_id": "nw-laughing-bait",
-    "category": "health_bait",
-    "clip_id": "clip06",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 11.7,
-    "status": "posted",
-    "music": {
-      "id": "jamendo-1342479",
-      "title": "Breathe",
-      "creator": "Axl &amp; Arth",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1342479/mp32/",
-      "source": "jamendo",
-      "duration_ms": 233000,
-      "page": "https://www.jamendo.com/track/1342479",
-      "genre": "hiphop"
-    },
-    "caption": "doing THIS with your partner every night is good for your heart ❤️\n\nlaughing together. that's the secret 😂 follow if you had a different idea\n\neveryday health facts from a nurse 🩺\n\nfollow if you'd rather hear it from a nurse 🩺\n\n#nursetok #sexualhealth #nurselexi",
-    "caption_for": "regular",
-    "hashtags": [
-      "#nursetok",
-      "#sexualhealth",
-      "#nurselexi"
-    ],
-    "audio": {
-      "audio_id": "1093137197139233",
-      "type": "music",
-      "title": "OUT OF MY MIND",
-      "artist": "Kanye West, Ye",
-      "link": "https://www.instagram.com/reels/audio/1093137197139233/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-14T16:34:40.513400+00:00",
-    "post_now": true,
-    "permalink": "https://www.instagram.com/reel/Dg8Dx2HxnSS/"
-  },
-  {
-    "id": "54a1b7f5",
-    "slot_key": "2026-12-14 11:00",
-    "slot_iso": "2026-12-14T16:00:00+00:00",
-    "slot_label": "Mon Dec 14, 11:00 AM",
-    "post_type": "trial",
-    "item_id": "nw-refractory-age",
-    "category": "mens_health",
-    "clip_id": "clip54",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 6.48,
-    "status": "approved",
-    "music": {
-      "id": "jamendo-618057",
-      "title": "Bulletproof Feat. J Dog (Original Mix)",
-      "creator": "Pitch Twit",
-      "license": "by",
-      "license_version": "uk",
-      "url": "https://prod-1.storage.jamendo.com/download/track/618057/mp32/",
-      "source": "jamendo",
-      "duration_ms": 201000,
-      "page": "https://www.jamendo.com/track/618057",
-      "genre": "dance"
-    },
-    "caption": "follow me if you learned something new today ✅\n\nthe 'recharge' time after finishing, by age ⏳\n\nThe refractory period gets longer with age — minutes in your 20s, hours in your 40s, sometimes a day or more later on. Normal, not a problem.\n\nmen's health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "269555593582936",
-      "type": "music",
-      "title": "I'm with You",
-      "artist": "Avril Lavigne",
-      "link": "https://www.instagram.com/reels/audio/269555593582936/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-14T16:34:40.513400+00:00"
-  },
-  {
     "id": "a758579f",
     "slot_key": "2026-12-14 12:00",
     "slot_iso": "2026-12-14T17:00:00+00:00",
@@ -3681,7 +3562,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 10.96,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-2324336",
       "title": "Common Sense",
@@ -3704,7 +3585,9 @@
       "artist": "Don Toliver",
       "link": "https://www.instagram.com/reels/audio/1644834587679897/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-24T16:11:19.207174+00:00",
+    "post_now": true
   },
   {
     "id": "5ea3bd70",
@@ -4018,7 +3901,7 @@
     "cta": 5,
     "mode": "exploit",
     "seconds": 12,
-    "status": "pending",
+    "status": "approved",
     "music": {
       "id": "jamendo-1331967",
       "title": "Fascination",
@@ -4041,7 +3924,8 @@
       "artist": "Linkin Park",
       "link": "https://www.instagram.com/reels/audio/952888523126223/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-24T16:11:19.207174+00:00"
   },
   {
     "id": "0ae9b598",
@@ -4085,7 +3969,7 @@
     "slot_key": "2026-12-24 13:00",
     "slot_iso": "2026-12-24T18:00:00+00:00",
     "slot_label": "Thu Dec 24, 1:00 PM",
-    "post_type": "regular",
+    "post_type": "trial",
     "item_id": "nw-sleep-t",
     "category": "mens_health",
     "clip_id": "clip55",
@@ -4115,7 +3999,8 @@
       "artist": "Wham!",
       "link": "https://www.instagram.com/reels/audio/183403658964987/"
     },
-    "preview": true
+    "preview": true,
+    "decided_at": "2026-12-24T16:11:19.207174+00:00"
   },
   {
     "id": "ba0bb3a5",
