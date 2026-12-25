@@ -52,11 +52,11 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip56 | +0.47 | 4 |
 | clip85 | +0.45 | 4 |
 | clip24 | +0.40 | 3 |
-| clip62 | +0.40 | 2 |
+| clip62 | +0.39 | 2 |
 | clip59 | +0.39 | 3 |
 | clip07 | +0.36 | 3 |
-| clip63 | +0.32 | 4 |
 | clip37 | +0.32 | 5 |
+| clip63 | +0.31 | 4 |
 | clip81 | +0.31 | 6 |
 | clip34 | +0.27 | 3 |
 | clip88 | +0.23 | 2 |
@@ -95,8 +95,8 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip48 | -0.05 | 2 |
 | clip25 | -0.05 | 6 |
 | clip16 | -0.06 | 3 |
-| clip36 | -0.06 | 4 |
 | clip73 | -0.06 | 2 |
+| clip36 | -0.06 | 4 |
 | clip77 | -0.07 | 3 |
 | clip89 | -0.09 | 4 |
 | clip82 | -0.10 | 5 |
@@ -105,8 +105,8 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip54 | -0.13 | 2 |
 | clip69c | -0.13 | 3 |
 | clip14 | -0.14 | 4 |
-| clip58 | -0.14 | 5 |
 | clip01 | -0.14 | 1 |
+| clip58 | -0.14 | 5 |
 | clip12 | -0.15 | 4 |
 | clip76 | -0.15 | 2 |
 | clip83 | -0.16 | 4 |
