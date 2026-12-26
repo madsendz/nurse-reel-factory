@@ -324,6 +324,11 @@ def _apply_dashboard_actions(cfg, q, by_id, st, fb) -> None:
             ts = load_json(TOPIC_STATUS_PATH, {})
             ts[a["item_id"]] = "active" if kind == "topic_keep" else "retired"
             save_json(TOPIC_STATUS_PATH, ts)
+            if kind == "topic_keep":  # remember when, so a Keep only beats a retire that came before it
+                kp = TOPIC_STATUS_PATH.with_name("topic_keep_at.json")
+                ka = load_json(kp, {})
+                ka[a["item_id"]] = now.isoformat()
+                save_json(kp, ka)
             print(f"[dashboard] topic {a['item_id']} -> {ts[a['item_id']]}")
             continue
         if kind == "clip_edit" and a.get("clip_id"):  # Clips tab: Nick's permanent settings for a clip
