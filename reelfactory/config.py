@@ -66,7 +66,8 @@ def load_bank() -> list[dict]:
     over = load_json(TOPIC_STATUS_PATH, {})  # keep / toss decisions made on the dashboard
     text = load_json(TOPIC_TEXT_PATH, {})    # edited hook / fact lines: {item_id: {hook, beats, at}}
     from .lifecycle import apply_verdicts, load_verdicts
-    apply_verdicts(items, load_verdicts(), over)  # winner / retired / flagged; Nick's clicks win
+    keep_at = load_json(TOPIC_STATUS_PATH.with_name("topic_keep_at.json"), {})  # when each Keep was clicked
+    apply_verdicts(items, load_verdicts(), over, keep_at)  # winner / retired / flagged; Nick's clicks win
     from . import safety
     cfg = load_yaml(CONFIG_PATH, {})
     for i in items:
