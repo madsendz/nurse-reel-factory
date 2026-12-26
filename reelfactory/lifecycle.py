@@ -36,7 +36,7 @@ def load_verdicts() -> dict:
     return {k: v for k, v in load_json(VERDICTS_PATH, {}).items() if (v or {}).get("v") == VERSION}
 
 
-def apply_verdicts(items: list[dict], verdicts: dict, human: dict) -> None:
+def apply_verdicts(items: list[dict], verdicts: dict, human: dict, keep_at: dict | None = None) -> None:
     """Set item['status'] from the automatic verdicts + Nick's overrides (called by load_bank)."""
     for i in items:
         v = (verdicts.get(i.get("id")) or {}).get("status")
@@ -47,7 +47,10 @@ def apply_verdicts(items: list[dict], verdicts: dict, human: dict) -> None:
             i["status"] = "flagged"
         elif v == "winner":
             i["status"] = "winner"
-        elif h:                       # "Keep" after an automatic retire -> back in play
+        elif v == "retired" and h == "active" and \
+                (keep_at or {}).get(i.get("id"), "") <= ((verdicts.get(i.get("id")) or {}).get("since") or ""):
+            i["status"] = "retired"   # the Keep was the new-topic approval, made BEFORE it failed its tries
+        elif h:                       # "Keep" clicked AFTER an automatic retire -> back in play
             i["status"] = h
         elif v:
             i["status"] = v
