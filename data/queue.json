@@ -1,43 +1,5 @@
 [
   {
-    "id": "53d5441a",
-    "slot_key": "2026-12-16 17:30",
-    "slot_iso": "2026-12-16T22:30:00+00:00",
-    "slot_label": "Wed Dec 16, 5:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-calories",
-    "category": "health_bait",
-    "clip_id": "clip24",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 12,
-    "status": "approved",
-    "music": {
-      "id": "jamendo-1916401",
-      "title": "RnB Chill Trap",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1916401/mp32/",
-      "source": "jamendo",
-      "duration_ms": 123000,
-      "page": "https://www.jamendo.com/track/1916401",
-      "genre": "hiphop"
-    },
-    "caption": "follow me if you learned something new today ✅\n\nhow many calories you actually burn in bed 🔥\n\na study measured it and found about 100 calories for men and about 70 for women in an average session. not a gym replacement, but not nothing 😂\n\neveryday health facts from a nurse 🩺\n\ncomment if you already knew this 😏",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1131276776292967",
-      "type": "music",
-      "title": "Yellow",
-      "artist": "Coldplay",
-      "link": "https://www.instagram.com/reels/audio/1131276776292967/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-16T22:09:55.472525+00:00"
-  },
-  {
     "id": "771e24c7",
     "slot_key": "2026-12-16 19:30",
     "slot_iso": "2026-12-17T00:30:00+00:00",
