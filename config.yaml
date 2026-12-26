@@ -118,7 +118,7 @@ picker:
   trial_explore_rate: 0.60     # trial reels are for testing, so they try new topics more
   topic_cooldown_days: 7       # Nick: never repeat a topic within 7 days
   winner_cooldown_days: 21     # Nick 2026-11-22: winners rest 3 weeks between reposts
-  daily_mix: {winner: 2, new: 1}   # Nick, Dec 26 2026: 3/day = 2 past winners + 1 new topic to try
+  daily_mix: {winner: 1, new: 2}   # Nick, Dec 26 2026: 3/day = 1 past winner + 2 new topics to try
   clip_cooldown_posts: 4       # don't reuse a clip within the last N posts
   max_same_category_in_row: 2
 
