@@ -38,6 +38,17 @@ def list_videos(folder_id: str) -> list[dict]:
             return files
 
 
+def find_font(folder_id: str, name_part: str) -> dict | None:
+    """A font file (.otf/.ttf) in the Drive folder whose name contains `name_part` (Regular preferred)."""
+    resp = _service().files().list(
+        q=f"'{folder_id}' in parents and trashed = false and name contains '{name_part}'",
+        fields="files(id, name)", pageSize=50, supportsAllDrives=True, includeItemsFromAllDrives=True,
+    ).execute()
+    fonts = [f for f in resp.get("files", []) if f["name"].lower().endswith((".otf", ".ttf"))]
+    fonts.sort(key=lambda f: ("regular" not in f["name"].lower(), f["name"]))
+    return fonts[0] if fonts else None
+
+
 def download(file_id: str, name: str) -> Path:
     from googleapiclient.http import MediaIoBaseDownload
 
