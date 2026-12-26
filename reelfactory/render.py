@@ -171,12 +171,34 @@ def _runs(text: str):
     return runs
 
 
+_PRIVATE_FONT: dict = {}
+
+
+def private_font(cfg: dict) -> Path | None:
+    """A bought font (e.g. Advercase) kept in the private Drive clips folder, never in this public repo.
+    render.hook_font_drive = part of the file name. None (-> the free hook_font) if it isn't there."""
+    part = (cfg.get("render") or {}).get("hook_font_drive")
+    if not part:
+        return None
+    if part not in _PRIVATE_FONT:
+        try:
+            from . import drive
+            f = drive.find_font((cfg.get("drive") or {}).get("folder_id"), part)
+            _PRIVATE_FONT[part] = drive.download(f["id"], f["name"]) if f else None
+            print(f"[render] title font: {f['name']} (Drive)" if f else
+                  f"[render] no '{part}' font file in the Drive clips folder - using the free title font")
+        except Exception as ex:
+            _PRIVATE_FONT[part] = None
+            print(f"[render] couldn't get the '{part}' font from Drive ({ex}) - using the free title font")
+    return _PRIVATE_FONT[part]
+
+
 class TitleStyle:
     def __init__(self, cfg: dict, size: int):
         r = cfg["render"]
         self.size = size
-        path = ROOT / r.get("hook_font", "assets/fonts/InstrumentSerif-Regular.ttf")
-        self.font = ImageFont.truetype(str(ensure_font(path)), size)
+        path = private_font(cfg) or ensure_font(ROOT / r.get("hook_font", "assets/fonts/InstrumentSerif-Regular.ttf"))
+        self.font = ImageFont.truetype(str(path), size)
         self.color = _hex(r.get("hook_color", "#FFFFFF"))
         self.outline = max(1, int(size * r.get("hook_outline", 0.075)))
         off = r.get("hook_offset", [0.05, 0.07])
