@@ -1,42 +1,5 @@
 [
   {
-    "id": "8ca0be52",
-    "slot_key": "2026-12-17 21:30",
-    "slot_iso": "2026-12-18T02:30:00+00:00",
-    "slot_label": "Thu Dec 17, 9:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-t-morning",
-    "category": "mens_health",
-    "clip_id": "clip16",
-    "cta": 1,
-    "mode": "exploit",
-    "seconds": 6.9,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-367026",
-      "title": "Drink's Afterhouse",
-      "creator": "Felixjd",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/367026/mp32/",
-      "source": "jamendo",
-      "duration_ms": 404000,
-      "page": "https://www.jamendo.com/track/367026",
-      "genre": "dance"
-    },
-    "caption": "follow me if you'd rather hear it from a nurse than from the internet 💉\n\nyour testosterone is highest at THIS time ⏰\n\ntestosterone follows a daily rhythm, highest in the early morning. that's part of why mornings can feel... different 😏\n\nmen's health facts from a nurse 🩺\n\ncomment the one that surprised you 👇",
-    "caption_for": "trial",
-    "hashtags": [],
-    "audio": {
-      "audio_id": "1772170784474361",
-      "type": "music",
-      "title": "My Moon My Man",
-      "artist": "FINNEAS",
-      "link": "https://www.instagram.com/reels/audio/1772170784474361/"
-    },
-    "preview": true
-  },
-  {
     "id": "78c47edb",
     "slot_key": "2026-12-18 08:00",
     "slot_iso": "2026-12-18T13:00:00+00:00",
