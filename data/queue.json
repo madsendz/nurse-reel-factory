@@ -1,47 +1,5 @@
 [
   {
-    "id": "bdc5ef7f",
-    "slot_key": "2026-12-19 16:00",
-    "slot_iso": "2026-12-19T21:00:00+00:00",
-    "slot_label": "Sat Dec 19, 4:00 PM",
-    "post_type": "trial",
-    "item_id": "pr-morning-wood",
-    "category": "mens_health",
-    "clip_id": "clip05",
-    "cta": 3,
-    "mode": "exploit",
-    "seconds": 6.9,
-    "status": "approved",
-    "music": {
-      "id": "jamendo-367026",
-      "title": "Drink's Afterhouse",
-      "creator": "Felixjd",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/367026/mp32/",
-      "source": "jamendo",
-      "duration_ms": 404000,
-      "page": "https://www.jamendo.com/track/367026",
-      "genre": "dance"
-    },
-    "caption": "follow me if you learned something new today ✅\n\n89% of men misunderstand this one thing about morning 🪵.....\n\nmorning erections are a normal part of male physiology and happen during REM sleep because of changes in the nervous system and blood flow.\n\nmen's health facts from a nurse 🩺\n\ncomment 🩺 if you learned something new\n\n#menshealth #nursetok #healthfacts",
-    "caption_for": "trial",
-    "hashtags": [
-      "#menshealth",
-      "#nursetok",
-      "#healthfacts"
-    ],
-    "audio": {
-      "audio_id": "29681812238070064",
-      "type": "music",
-      "title": "COUNT UP",
-      "artist": "Gunna",
-      "link": "https://www.instagram.com/reels/audio/29681812238070064/"
-    },
-    "preview": true,
-    "decided_at": "2026-12-19T17:49:27.339908+00:00"
-  },
-  {
     "id": "ad84aab4",
     "slot_key": "2026-12-19 17:30",
     "slot_iso": "2026-12-19T22:30:00+00:00",
