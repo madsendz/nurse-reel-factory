@@ -2336,3 +2336,265 @@ items:
   - couples who hug more report less stress
   - follow if you're going to try it tonight 😏
   status: active
+- id: nw-sleep-apnea-ed
+  category: mens_health
+  style: warning_sign
+  source: 'Claude 2026-12-26 batch'
+  hook: if you snore, read this before it hits the bedroom 😴
+  beats:
+  - loud snoring + gasping at night can be sleep apnea
+  - men with sleep apnea are far more likely to have ED
+  - it also drags testosterone down
+  - treating it often helps both, so get a sleep test
+  caption: Sleep apnea cuts oxygen and wrecks deep sleep, and studies link it to erection problems and lower testosterone. A sleep study is the first step.
+  status: review
+  prior: 0.0
+- id: nw-zinc-foods
+  category: mens_health
+  style: secret_list
+  source: 'Claude 2026-12-26 batch'
+  hook: 4 foods that feed your testosterone 🥩
+  beats:
+  - 1. oysters (more zinc than any other food)
+  - 2. beef
+  - 3. pumpkin seeds
+  - 4. lentils + chickpeas
+  - low zinc = lower testosterone. most men can fix it with food
+  caption: Zinc is needed to make testosterone, and being low in it is linked to lower levels. Food first, since too much from pills causes its own problems.
+  status: review
+  prior: 0.0
+- id: nw-uti-why-women
+  category: anatomy
+  style: did_you_know
+  source: 'Claude 2026-12-26 batch'
+  hook: why women get UTIs up to 30x more than men 😳
+  beats:
+  - her urethra is about 1.5 inches long
+  - his is about 8 inches
+  - shorter trip = bacteria reach the bladder faster
+  - that's why peeing after matters so much more for her
+  caption: It comes down to anatomy. A shorter urethra gives bacteria a much shorter path to the bladder, which is why UTIs are so much more common in women.
+  status: review
+  prior: 0.0
+- id: nw-cranberry-myth
+  category: sex_ed
+  style: myth_vs_fact
+  source: 'Claude 2026-12-26 batch'
+  hook: cranberry juice does NOT cure a UTI 🚫
+  beats:
+  - 'myth: drink cranberry juice and it goes away'
+  - 'fact: it can''t treat an infection you already have'
+  - it may help prevent repeat UTIs for some women
+  - burning + urgency = you need antibiotics, not juice
+  caption: Research reviews find cranberry products may lower the odds of repeat UTIs in some women, but they don't treat an active infection.
+  status: review
+  prior: 0.0
+- id: nw-condom-typical-use
+  category: sex_ed
+  style: stat_reveal
+  source: 'Claude 2026-12-26 batch'
+  hook: condoms are 98% effective... but only if you do THIS 👀
+  beats:
+  - 'used perfectly every time: 98%'
+  - 'the way people really use them: about 87%'
+  - 'the gap: putting it on late, wrong size, no room at the tip'
+  - on before ANY contact, pinch the tip, hold the base after
+  caption: CDC numbers. With perfect use about 2 in 100 couples get pregnant in a year, with typical use about 13 in 100. The difference is almost all user error.
+  status: review
+  prior: 0.0
+- id: nw-prep-99
+  category: sex_ed
+  style: stat_reveal
+  source: 'Claude 2026-12-26 batch'
+  hook: there's a pill that cuts HIV risk by 99% 💊
+  beats:
+  - it's called PrEP
+  - taken as prescribed it lowers HIV risk from sex by about 99%
+  - there's also a shot every 2 months
+  - most insurance covers it. ask your doctor
+  caption: According to the CDC, PrEP reduces the risk of getting HIV from sex by about 99% when taken as prescribed. It's for anyone at risk, not one group.
+  status: review
+  prior: 0.0
+- id: nw-undetectable
+  category: sex_ed
+  style: what_they_dont_tell
+  source: 'Claude 2026-12-26 batch'
+  hook: someone with HIV can have ZERO chance of passing it on 🤯
+  beats:
+  - HIV treatment lowers the virus in the blood
+  - when it stays undetectable, it can't be passed through sex
+  - 'doctors call it U=U: undetectable = untransmittable'
+  - that's why testing + treatment matter so much
+  caption: Large studies following thousands of couples found no HIV transmission through sex when the partner with HIV kept an undetectable viral load.
+  status: review
+  prior: 0.0
+- id: nw-self-cleaning
+  category: sexual_wellness
+  style: what_they_dont_tell
+  source: 'Claude 2026-12-26 batch'
+  hook: ladies, stop washing INSIDE 🚿
+  beats:
+  - the vagina cleans itself
+  - douching + scented washes wipe out the good bacteria
+  - that raises the risk of BV and yeast infections
+  - warm water on the outside is all you need
+  caption: Gynecologists advise against douching. It upsets the natural balance of bacteria and is linked to more infections, not fewer.
+  status: review
+  prior: 0.0
+- id: nw-self-check-steps
+  category: mens_health
+  style: hack_steps
+  source: 'Claude 2026-12-26 batch'
+  hook: guys, this 60 second check could save your life 🥜
+  beats:
+  - 'step 1: do it after a warm shower'
+  - 'step 2: roll each one gently between thumb + fingers'
+  - 'step 3: feel for a hard lump or a change in size'
+  - found something? see a doctor this week. it's very treatable
+  caption: Testicular cancer is the most common cancer in young men and one of the most curable when caught early. A monthly self check takes a minute.
+  status: review
+  prior: 0.0
+- id: nw-varicocele
+  category: mens_health
+  style: stat_reveal
+  source: 'Claude 2026-12-26 batch'
+  hook: 1 in 7 men have this and don't know it 😬
+  beats:
+  - it's called a varicocele
+  - enlarged veins in the scrotum, usually on the left
+  - it can feel like a bag of worms
+  - it's a top cause of low sperm count, and it's fixable
+  caption: About 15% of men have a varicocele. Most cause no trouble, but they're one of the most common treatable causes of male fertility problems.
+  status: review
+  prior: 0.0
+- id: nw-low-t-signs
+  category: mens_health
+  style: secret_list
+  source: 'Claude 2026-12-26 batch'
+  hook: 4 signs your testosterone is LOW 📉
+  beats:
+  - 1. your drive has dropped
+  - 2. you're tired no matter how much you sleep
+  - 3. fewer morning erections
+  - 4. losing muscle, gaining belly fat
+  - it's a simple morning blood test. ask for it
+  caption: These are the classic symptoms doctors look for. Low testosterone is confirmed with a morning blood test, usually done twice.
+  status: review
+  prior: 0.0
+- id: nw-pelvic-floor-tight
+  category: sexual_wellness
+  style: what_they_dont_tell
+  source: 'Claude 2026-12-26 batch'
+  hook: kegels can make it WORSE 😳
+  beats:
+  - not every pelvic floor is weak
+  - some are too TIGHT
+  - 'signs: pain during sex, trouble starting to pee, constipation'
+  - a tight one needs relaxing, not squeezing. see a pelvic floor PT
+  caption: Pelvic floor physical therapists see this all the time. An overactive pelvic floor needs relaxation work, and more kegels can add to the pain.
+  status: review
+  prior: 0.0
+- id: nw-vape-ed
+  category: mens_health
+  style: stat_reveal
+  source: 'Claude 2026-12-26 batch'
+  hook: guys who vape are 2x more likely to have THIS problem 💨
+  beats:
+  - a study of 13,000+ men looked at daily vaping
+  - daily vapers were about twice as likely to report ED
+  - even men with no heart problems
+  - nicotine tightens blood vessels. erections need blood flow
+  caption: A 2021 study in the American Journal of Preventive Medicine found daily e-cigarette users were more than twice as likely to report erectile dysfunction.
+  status: review
+  prior: 0.0
+- id: nw-menopause-dryness
+  category: sexual_wellness
+  style: what_they_dont_tell
+  source: 'Claude 2026-12-26 batch'
+  hook: half of women get this after menopause and nobody warns them 🤫
+  beats:
+  - lower estrogen thins + dries the tissue
+  - sex can start to hurt
+  - it does NOT get better on its own
+  - moisturizers, lube + low-dose estrogen all work. ask your doctor
+  caption: Around half of women have vaginal dryness after menopause. Unlike hot flashes it tends to get worse without treatment, and treatment works well.
+  status: review
+  prior: 0.0
+- id: nw-emergency-options
+  category: sex_ed
+  style: secret_list
+  source: 'Claude 2026-12-26 batch'
+  hook: 3 emergency options after unprotected sex, ranked ⏰
+  beats:
+  - '3. Plan B: best within 3 days, no prescription'
+  - '2. ella: works up to 5 days, needs a prescription'
+  - '1. copper IUD: within 5 days, over 99% effective'
+  - the sooner the better for all three
+  caption: All three are emergency contraception, not abortion. A copper IUD placed within 5 days is the most effective option and then keeps working for years.
+  status: review
+  prior: 0.0
+- id: nw-iud-lasts
+  category: sex_ed
+  style: stat_reveal
+  source: 'Claude 2026-12-26 batch'
+  hook: this birth control works for up to 10 YEARS 😮
+  beats:
+  - 'hormonal IUD: up to 8 years'
+  - 'copper IUD: up to 10 years, zero hormones'
+  - both are over 99% effective
+  - take it out any time and fertility comes right back
+  caption: IUDs are among the most effective reversible birth control methods, with fewer than 1 in 100 users getting pregnant in a year.
+  status: review
+  prior: 0.0
+- id: nw-prostate-check-age
+  category: mens_health
+  style: did_you_know
+  source: 'Claude 2026-12-26 batch'
+  hook: the age every man should ask about his prostate 👨‍⚕️
+  beats:
+  - 'most men: start the conversation at 50'
+  - 'Black men or a dad/brother who had it: 45'
+  - it starts with a simple blood test (PSA)
+  - caught early, survival is close to 100%
+  caption: These are the American Cancer Society's ages for talking with your doctor about prostate screening. Earlier if you're at higher risk.
+  status: review
+  prior: 0.0
+- id: nw-men-breast-cancer
+  category: mens_health
+  style: stat_reveal
+  source: 'Claude 2026-12-26 batch'
+  hook: men can get breast cancer too 😳
+  beats:
+  - about 1 in every 100 breast cancers is in a man
+  - 'the sign: a hard painless lump behind the chest'
+  - men get diagnosed later because nobody checks
+  - felt a lump? get it looked at
+  caption: The CDC says about 1 out of every 100 breast cancers diagnosed in the US is found in a man. Men tend to be diagnosed at a later stage.
+  status: review
+  prior: 0.0
+- id: nw-testing-how-often
+  category: sex_ed
+  style: did_you_know
+  source: 'Claude 2026-12-26 batch'
+  hook: how often you should REALLY get tested 🧪
+  beats:
+  - 'everyone: an HIV test at least once in your life'
+  - 'women under 25: chlamydia + gonorrhea every year'
+  - 'new or multiple partners: at least once a year'
+  - most STIs have no symptoms. testing is the only way to know
+  caption: These follow the CDC's screening recommendations. Your doctor may suggest testing more often depending on your situation.
+  status: review
+  prior: 0.0
+- id: nw-antibiotics-pill-myth
+  category: sex_ed
+  style: myth_vs_fact
+  source: 'Claude 2026-12-26 batch'
+  hook: antibiotics do NOT cancel your birth control 💊
+  beats:
+  - 'myth: any antibiotic makes the pill stop working'
+  - 'fact: common antibiotics don''t affect it'
+  - 'the one real exception: rifampin (used for TB)'
+  - throwing up or bad diarrhea CAN make you miss a dose though
+  caption: The CDC and gynecology guidelines agree that the common antibiotics don't make the pill less effective. Rifampin-type drugs are the exception.
+  status: review
+  prior: 0.0
