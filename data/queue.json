@@ -1,46 +1,5 @@
 [
   {
-    "id": "8555f14f",
-    "slot_key": "2026-12-21 16:00",
-    "slot_iso": "2026-12-21T21:00:00+00:00",
-    "slot_label": "Mon Dec 21, 4:00 PM",
-    "post_type": "trial",
-    "item_id": "pr-size-birth-month",
-    "category": "mens_health",
-    "clip_id": "clip39",
-    "cta": 5,
-    "mode": "exploit",
-    "seconds": 9.03,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1922534",
-      "title": "Luxury Hip-Hop",
-      "creator": "Sevennotes",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1922534/mp32/",
-      "source": "jamendo",
-      "duration_ms": 131000,
-      "page": "https://www.jamendo.com/track/1922534",
-      "genre": "hiphop"
-    },
-    "caption": "follow me if nobody taught you this in school 📚\n\nthey say your size is determined by the month you were born 👀\n\nmen, they say your size is determined by the month you're born. what month are you? 😜 (sorry january guys, it's a myth)\n\nmen's health facts from a nurse 🩺\n\ncomment if you already knew this 😏\n\n#menshealth #nurselexi #nursetok",
-    "caption_for": "trial",
-    "hashtags": [
-      "#menshealth",
-      "#nurselexi",
-      "#nursetok"
-    ],
-    "audio": {
-      "audio_id": "1772170784474361",
-      "type": "music",
-      "title": "My Moon My Man",
-      "artist": "FINNEAS",
-      "link": "https://www.instagram.com/reels/audio/1772170784474361/"
-    },
-    "preview": true
-  },
-  {
     "id": "e766b3a3",
     "slot_key": "2026-12-21 17:30",
     "slot_iso": "2026-12-21T22:30:00+00:00",
