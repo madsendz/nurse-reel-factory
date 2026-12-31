@@ -12,8 +12,8 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | +2.32 | regular | - | 455794 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.18 | trial | - | 292217 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
 | +2.10 | trial | - | 321098 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
+| +1.89 | regular | 434.3 | 286958 | 284 | [nw-clit-first-hack](https://www.instagram.com/reel/Dg8wZVuxbMY/) | clip06 | 2026-12-15 |
 | +1.89 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
-| +1.89 | regular | 434.3 | 284160 | 283 | [nw-clit-first-hack](https://www.instagram.com/reel/Dg8wZVuxbMY/) | clip06 | 2026-12-15 |
 | +1.74 | regular | - | 527801 | 5226 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
 | +1.69 | trial | - | 654487 | 490 | [pr-backdoor-refuse](https://www.instagram.com/reel/De2iK24j0EL/) | clip59 | 2026-10-23 |
 
@@ -26,7 +26,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | stat_reveal | +0.06 | 10 |
 | myth_vs_fact | -0.00 | 3 |
 | average_man_thinks | -0.00 | 52 |
-| stat_men | -0.06 | 37 |
+| stat_men | -0.05 | 37 |
 | average_stat | -0.08 | 23 |
 | did_you_know | -0.12 | 5 |
 | warning_sign | -0.16 | 3 |
@@ -51,15 +51,15 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip79 | +0.65 | 2 |
 | clip56 | +0.43 | 4 |
 | clip85 | +0.42 | 4 |
-| clip62 | +0.37 | 2 |
+| clip62 | +0.36 | 2 |
 | clip24 | +0.36 | 3 |
 | clip59 | +0.35 | 3 |
 | clip07 | +0.33 | 3 |
 | clip37 | +0.31 | 5 |
-| clip81 | +0.30 | 6 |
+| clip81 | +0.29 | 6 |
 | clip63 | +0.29 | 4 |
 | clip34 | +0.27 | 3 |
-| clip88 | +0.21 | 2 |
+| clip88 | +0.20 | 2 |
 | clip06 | +0.18 | 4 |
 | clip08 | +0.17 | 4 |
 | clip84 | +0.17 | 4 |
@@ -102,7 +102,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip82 | -0.09 | 5 |
 | clip43 | -0.10 | 2 |
 | clip05 | -0.10 | 1 |
-| clip54 | -0.12 | 2 |
+| clip54 | -0.11 | 2 |
 | clip14 | -0.12 | 4 |
 | clip69c | -0.12 | 3 |
 | clip01 | -0.13 | 1 |
@@ -124,7 +124,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip13 | -0.20 | 4 |
 | clip21 | -0.21 | 4 |
 | clip69b | -0.22 | 3 |
-| clip39 | -0.23 | 2 |
+| clip39 | -0.22 | 2 |
 | clip44 | -0.26 | 4 |
 | clip75 | -0.26 | 3 |
 | clip46 | -0.27 | 3 |
@@ -133,7 +133,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip52 | -0.30 | 4 |
 | clip17 | -0.33 | 2 |
 | clip74 | -0.38 | 3 |
-| clip22 | -0.39 | 4 |
+| clip22 | -0.38 | 4 |
 | clip51 | -0.39 | 4 |
 | clip57 | -0.41 | 3 |
 | clip49 | -0.64 | 4 |
