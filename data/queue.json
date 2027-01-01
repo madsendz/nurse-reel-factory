@@ -1,46 +1,5 @@
 [
   {
-    "id": "cda00f8e",
-    "slot_key": "2026-12-21 21:30",
-    "slot_iso": "2026-12-22T02:30:00+00:00",
-    "slot_label": "Mon Dec 21, 9:30 PM",
-    "post_type": "trial",
-    "item_id": "nw-kegels-women",
-    "category": "sexual_wellness",
-    "clip_id": "clip56",
-    "cta": 0,
-    "mode": "exploit",
-    "seconds": 12,
-    "status": "pending",
-    "music": {
-      "id": "jamendo-1538175",
-      "title": "benz+ (prod.svg)",
-      "creator": "prodbysvg",
-      "license": "by",
-      "license_version": "3.0",
-      "url": "https://prod-1.storage.jamendo.com/download/track/1538175/mp32/",
-      "source": "jamendo",
-      "duration_ms": 137000,
-      "page": "https://www.jamendo.com/track/1538175",
-      "genre": "trap"
-    },
-    "caption": "follow me if you learned something new today ✅\n\nthis tiny exercise can make your O's stronger 🔥\n\nthe pelvic floor muscles are the ones that contract during an orgasm. training them is linked to better sensation and better bladder control too.\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment 🩺 if you learned something new\n\n#sexualwellness #sexualhealth #healthfacts",
-    "caption_for": "trial",
-    "hashtags": [
-      "#sexualwellness",
-      "#sexualhealth",
-      "#healthfacts"
-    ],
-    "audio": {
-      "audio_id": "1507163888001441",
-      "type": "music",
-      "title": "Make Me Proud (feat. Nicki Minaj)",
-      "artist": "Drake",
-      "link": "https://www.instagram.com/reels/audio/1507163888001441/"
-    },
-    "preview": true
-  },
-  {
     "id": "7a274363",
     "slot_key": "2026-12-22 08:00",
     "slot_iso": "2026-12-22T13:00:00+00:00",
@@ -3176,6 +3135,117 @@
       "title": "White Winter Hymnal",
       "artist": "Fleet Foxes",
       "link": "https://www.instagram.com/reels/audio/28873916588887821/"
+    },
+    "preview": true
+  },
+  {
+    "id": "d47034ed",
+    "slot_key": "2027-01-03 09:30",
+    "slot_iso": "2027-01-03T14:30:00+00:00",
+    "slot_label": "Sun Jan 03, 9:30 AM",
+    "post_type": "regular",
+    "item_id": "nw-notice-first",
+    "category": "sexual_wellness",
+    "clip_id": "clip70",
+    "cta": 2,
+    "mode": "exploit",
+    "seconds": 12,
+    "status": "pending",
+    "music": {
+      "id": "jamendo-2036899",
+      "title": "Lofi Soul Chill RnB",
+      "creator": "Sevennotes",
+      "license": "by",
+      "license_version": "3.0",
+      "url": "https://prod-1.storage.jamendo.com/download/track/2036899/mp32/",
+      "source": "jamendo",
+      "duration_ms": 140000,
+      "page": "https://www.jamendo.com/track/2036899",
+      "genre": "hiphop"
+    },
+    "caption": "3 things women notice FIRST about men 🤫\n\nit's usually not what you'd expect 👏\n\nrelationship + wellness facts from a nurse 🩺\n\ncomment if you already knew this 😏",
+    "caption_for": "regular",
+    "hashtags": [],
+    "audio": {
+      "audio_id": "1958989035018026",
+      "type": "music",
+      "title": "Chills",
+      "artist": "1NOVYX",
+      "link": "https://www.instagram.com/reels/audio/1958989035018026/"
+    },
+    "preview": true
+  },
+  {
+    "id": "70458730",
+    "slot_key": "2027-01-03 13:00",
+    "slot_iso": "2027-01-03T18:00:00+00:00",
+    "slot_label": "Sun Jan 03, 1:00 PM",
+    "post_type": "trial",
+    "item_id": "nw-condom-expiry",
+    "category": "sex_ed",
+    "clip_id": "clip70",
+    "cta": 5,
+    "mode": "exploit",
+    "seconds": 12,
+    "status": "pending",
+    "music": {
+      "id": "jamendo-1525358",
+      "title": "FAS - Ariel",
+      "creator": "FAS",
+      "license": "by",
+      "license_version": "3.0",
+      "url": "https://prod-1.storage.jamendo.com/download/track/1525358/mp32/",
+      "source": "jamendo",
+      "duration_ms": 179000,
+      "page": "https://www.jamendo.com/track/1525358",
+      "genre": "trap"
+    },
+    "caption": "follow me if you'd rather hear it from a nurse than from the internet 💉\n\nthe average man never checks THIS on a condom 👀\n\ncomment if you already knew this 😏",
+    "caption_for": "trial",
+    "hashtags": [],
+    "audio": {
+      "audio_id": "1709843904136723",
+      "type": "music",
+      "title": "Living in the Dark",
+      "artist": "Myuu",
+      "link": "https://www.instagram.com/reels/audio/1709843904136723/"
+    },
+    "preview": true
+  },
+  {
+    "id": "ab10da4c",
+    "slot_key": "2027-01-03 19:30",
+    "slot_iso": "2027-01-04T00:30:00+00:00",
+    "slot_label": "Sun Jan 03, 7:30 PM",
+    "post_type": "regular",
+    "item_id": "nw-chlamydia-silent",
+    "category": "sex_ed",
+    "clip_id": "clip67",
+    "cta": 3,
+    "mode": "exploit",
+    "seconds": 8.2,
+    "status": "pending",
+    "music": {
+      "id": "jamendo-1129271",
+      "title": "Energy",
+      "creator": "Pokki DJ",
+      "license": "by",
+      "license_version": "3.0",
+      "url": "https://prod-1.storage.jamendo.com/download/track/1129271/mp32/",
+      "source": "jamendo",
+      "duration_ms": 230000,
+      "page": "https://www.jamendo.com/track/1129271",
+      "genre": "dance"
+    },
+    "caption": "7 in 10 women with THIS have no symptoms 😶\n\nMost chlamydia infections are silent, and untreated ones can cause permanent fertility damage. Testing is simple.\n\nthe health class you never got, from a nurse 🩺\n\nfollow for more nurse-approved facts 🩺",
+    "caption_for": "regular",
+    "hashtags": [],
+    "audio": {
+      "audio_id": "1820145085937053",
+      "type": "music",
+      "title": "Overboard",
+      "artist": "Noctura Band",
+      "link": "https://www.instagram.com/reels/audio/1820145085937053/"
     },
     "preview": true
   }
