@@ -12,7 +12,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | +2.31 | regular | - | 455794 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.17 | trial | - | 292217 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
 | +2.10 | trial | - | 321098 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
-| +1.91 | regular | 434.3 | 295700 | 289 | [nw-clit-first-hack](https://www.instagram.com/reel/Dg8wZVuxbMY/) | clip06 | 2026-12-15 |
+| +1.91 | regular | 434.3 | 296325 | 289 | [nw-clit-first-hack](https://www.instagram.com/reel/Dg8wZVuxbMY/) | clip06 | 2026-12-15 |
 | +1.89 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
 | +1.73 | regular | - | 527801 | 5226 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
 | +1.69 | trial | - | 654487 | 490 | [pr-backdoor-refuse](https://www.instagram.com/reel/De2iK24j0EL/) | clip59 | 2026-10-23 |
@@ -28,7 +28,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | average_man_thinks | -0.00 | 52 |
 | stat_men | -0.05 | 37 |
 | average_stat | -0.08 | 23 |
-| did_you_know | -0.12 | 5 |
+| did_you_know | -0.11 | 5 |
 | warning_sign | -0.16 | 3 |
 | what_they_dont_tell | -0.19 | 73 |
 | here_why_she | -0.20 | 15 |
@@ -51,9 +51,9 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip79 | +0.63 | 2 |
 | clip56 | +0.42 | 4 |
 | clip85 | +0.41 | 4 |
-| clip62 | +0.36 | 2 |
+| clip62 | +0.35 | 2 |
 | clip24 | +0.35 | 3 |
-| clip59 | +0.35 | 3 |
+| clip59 | +0.34 | 3 |
 | clip07 | +0.32 | 3 |
 | clip37 | +0.30 | 5 |
 | clip81 | +0.29 | 6 |
@@ -123,7 +123,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip41 | -0.20 | 3 |
 | clip13 | -0.20 | 4 |
 | clip21 | -0.20 | 4 |
-| clip69b | -0.22 | 3 |
+| clip69b | -0.21 | 3 |
 | clip39 | -0.22 | 2 |
 | clip44 | -0.25 | 4 |
 | clip75 | -0.26 | 3 |
