@@ -12,7 +12,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | +2.31 | regular | - | 455794 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.17 | trial | - | 292217 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
 | +2.10 | trial | - | 321098 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
-| +1.91 | regular | 434.3 | 294884 | 289 | [nw-clit-first-hack](https://www.instagram.com/reel/Dg8wZVuxbMY/) | clip06 | 2026-12-15 |
+| +1.91 | regular | 434.3 | 295700 | 289 | [nw-clit-first-hack](https://www.instagram.com/reel/Dg8wZVuxbMY/) | clip06 | 2026-12-15 |
 | +1.89 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
 | +1.73 | regular | - | 527801 | 5226 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
 | +1.69 | trial | - | 654487 | 490 | [pr-backdoor-refuse](https://www.instagram.com/reel/De2iK24j0EL/) | clip59 | 2026-10-23 |
@@ -48,11 +48,11 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 
 | Value | Strength | Reels |
 |---|---|---|
-| clip79 | +0.64 | 2 |
-| clip56 | +0.43 | 4 |
+| clip79 | +0.63 | 2 |
+| clip56 | +0.42 | 4 |
 | clip85 | +0.41 | 4 |
 | clip62 | +0.36 | 2 |
-| clip24 | +0.36 | 3 |
+| clip24 | +0.35 | 3 |
 | clip59 | +0.35 | 3 |
 | clip07 | +0.32 | 3 |
 | clip37 | +0.30 | 5 |
@@ -73,8 +73,8 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip03 | +0.10 | 4 |
 | clip26 | +0.09 | 4 |
 | clip68 | +0.08 | 2 |
-| clip70 | +0.08 | 2 |
 | clip60 | +0.08 | 4 |
+| clip70 | +0.08 | 2 |
 | clip40 | +0.07 | 3 |
 | clip30 | +0.07 | 3 |
 | clip71 | +0.06 | 5 |
@@ -103,7 +103,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip05 | -0.10 | 1 |
 | clip43 | -0.10 | 2 |
 | clip54 | -0.11 | 2 |
-| clip14 | -0.12 | 4 |
+| clip14 | -0.11 | 4 |
 | clip69c | -0.12 | 3 |
 | clip01 | -0.13 | 1 |
 | clip58 | -0.13 | 5 |
@@ -122,14 +122,14 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip69a | -0.18 | 3 |
 | clip41 | -0.20 | 3 |
 | clip13 | -0.20 | 4 |
-| clip21 | -0.21 | 4 |
+| clip21 | -0.20 | 4 |
 | clip69b | -0.22 | 3 |
 | clip39 | -0.22 | 2 |
 | clip44 | -0.25 | 4 |
 | clip75 | -0.26 | 3 |
 | clip46 | -0.26 | 3 |
 | clip72 | -0.27 | 3 |
-| clip61 | -0.28 | 4 |
+| clip61 | -0.27 | 4 |
 | clip52 | -0.29 | 4 |
 | clip17 | -0.32 | 2 |
 | clip74 | -0.37 | 3 |
