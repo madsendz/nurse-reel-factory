@@ -12,7 +12,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | +2.31 | regular | - | 455794 | 113 | [nw-lube-types](https://www.instagram.com/reel/DffXMc7CEmw/) | clip62 | 2026-11-08 |
 | +2.17 | trial | - | 292217 | 136 | [nw-kegels-men](https://www.instagram.com/reel/DfNp4tFigid/) | clip63 | 2026-11-01 |
 | +2.10 | trial | - | 321098 | 167 | [nw-faked-it](https://www.instagram.com/reel/DfDQZtiEkIn/) | clip37 | 2026-10-28 |
-| +1.92 | regular | 434.3 | 296949 | 289 | [nw-clit-first-hack](https://www.instagram.com/reel/Dg8wZVuxbMY/) | clip06 | 2026-12-15 |
+| +1.92 | regular | 434.3 | 298555 | 292 | [nw-clit-first-hack](https://www.instagram.com/reel/Dg8wZVuxbMY/) | clip06 | 2026-12-15 |
 | +1.89 | trial | - | 350131 | 40 | [pr-small-normal](https://www.instagram.com/reel/DefyUWAgF2C/) | clip82 | 2026-10-15 |
 | +1.73 | regular | - | 527801 | 5226 | [pr-period-sex](https://www.instagram.com/reel/Det9Z_YgBvZ/) | clip34 | 2026-10-20 |
 | +1.69 | trial | - | 654487 | 490 | [pr-backdoor-refuse](https://www.instagram.com/reel/De2iK24j0EL/) | clip59 | 2026-10-23 |
@@ -29,7 +29,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | stat_men | -0.05 | 37 |
 | average_stat | -0.08 | 23 |
 | did_you_know | -0.11 | 5 |
-| warning_sign | -0.16 | 3 |
+| warning_sign | -0.15 | 3 |
 | what_they_dont_tell | -0.19 | 73 |
 | here_why_she | -0.20 | 15 |
 | bait_reveal | -0.28 | 13 |
@@ -63,7 +63,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip06 | +0.19 | 4 |
 | clip08 | +0.17 | 4 |
 | clip84 | +0.17 | 4 |
-| clip29 | +0.16 | 1 |
+| clip29 | +0.15 | 1 |
 | clip87 | +0.14 | 4 |
 | clip23 | +0.14 | 2 |
 | clip04 | +0.13 | 5 |
@@ -114,7 +114,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip35 | -0.15 | 4 |
 | clip42 | -0.15 | 5 |
 | clip33 | -0.15 | 5 |
-| clip50 | -0.16 | 3 |
+| clip50 | -0.15 | 3 |
 | clip80 | -0.16 | 4 |
 | clip28 | -0.17 | 2 |
 | clip38 | -0.17 | 3 |
@@ -133,7 +133,7 @@ Judged reels: **287** · score = views, followers gained, shares/saves
 | clip52 | -0.29 | 4 |
 | clip17 | -0.32 | 2 |
 | clip74 | -0.37 | 3 |
-| clip22 | -0.38 | 4 |
+| clip22 | -0.37 | 4 |
 | clip51 | -0.38 | 4 |
 | clip57 | -0.40 | 3 |
 | clip49 | -0.63 | 4 |
